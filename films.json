@@ -5037,7 +5037,7 @@
   "imdbID": "tt0100260",
   "imdbSource": "imdb",
   "format": "VHS",
-  "note": "",
+  "note": "Har også DVD-udgave",
   "cover": "covers/f297.jpg"
  },
  {
@@ -5356,5 +5356,224 @@
   "format": "VHS",
   "note": "",
   "cover": null
+ },
+ {
+  "id": "f317",
+  "title": "Ransom",
+  "englishTitle": "Ransom",
+  "year": 1996,
+  "director": "Ron Howard",
+  "genres": [
+   "Thriller",
+   "Krimi"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0117438",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f317.jpg"
+ },
+ {
+  "id": "f318",
+  "title": "The Hole",
+  "englishTitle": "The Hole",
+  "year": 2001,
+  "director": "Nick Hamm",
+  "genres": [
+   "Thriller",
+   "Gys"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0242527",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f318.jpg"
+ },
+ {
+  "id": "f319",
+  "title": "Spy Game",
+  "englishTitle": "Spy Game",
+  "year": 2001,
+  "director": "Tony Scott",
+  "genres": [
+   "Thriller",
+   "Action"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0266987",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f319.jpg"
+ },
+ {
+  "id": "f320",
+  "title": "Switchback",
+  "englishTitle": "Switchback",
+  "year": 1997,
+  "director": "Jeb Stuart",
+  "genres": [
+   "Thriller",
+   "Krimi"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0119210",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f320.jpg"
+ },
+ {
+  "id": "f321",
+  "title": "Harry and the Hendersons",
+  "englishTitle": "Harry and the Hendersons",
+  "year": 1987,
+  "director": "William Dear",
+  "genres": [
+   "Komedie",
+   "Familie"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt0093148",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f321.jpg"
+ },
+ {
+  "id": "f322",
+  "title": "Trees Lounge",
+  "englishTitle": "Trees Lounge",
+  "year": 1996,
+  "director": "Steve Buscemi",
+  "genres": [
+   "Komedie",
+   "Drama"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0117958",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f322.jpg"
+ },
+ {
+  "id": "f323",
+  "title": "The Cycle",
+  "englishTitle": "The Cycle",
+  "year": 2026,
+  "director": "Jordan Downey",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": null,
+  "imdbID": "tt32358390",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f323.jpg"
+ },
+ {
+  "id": "f324",
+  "title": "Demolition Man",
+  "englishTitle": "Demolition Man",
+  "year": 1993,
+  "director": "Marco Brambilla",
+  "genres": [
+   "Action",
+   "Sci-fi"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0106697",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f324.jpg"
+ },
+ {
+  "id": "f325",
+  "title": "Escape Plan",
+  "englishTitle": "Escape Plan",
+  "year": 2013,
+  "director": "Mikael Håfström",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt1211956",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f325.jpg"
+ },
+ {
+  "id": "f326",
+  "title": "En simpel plan",
+  "englishTitle": "A Simple Plan",
+  "year": 1999,
+  "director": "Sam Raimi",
+  "genres": [
+   "Krimi",
+   "Thriller",
+   "Drama"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt0120324",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f326.jpg"
+ },
+ {
+  "id": "f327",
+  "title": "Hardware",
+  "englishTitle": "Hardware",
+  "year": 1990,
+  "director": "Richard Stanley",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 6.0,
+  "imdbID": "tt0099740",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f327.jpg"
+ },
+ {
+  "id": "f328",
+  "title": "V/H/S/2",
+  "englishTitle": "V/H/S/2",
+  "year": 2013,
+  "director": "Simon Barrett, Jason Eisener, Gareth Evans",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.0,
+  "imdbID": "tt2450186",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f328.jpg"
+ },
+ {
+  "id": "f329",
+  "title": "Masters of Horror: Pick Me Up",
+  "englishTitle": "Pick Me Up",
+  "year": 2006,
+  "director": "Larry Cohen",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": null,
+  "imdbID": "tt0643110",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-afsnit af Masters of Horror",
+  "cover": "covers/f329.jpg"
  }
 ]
