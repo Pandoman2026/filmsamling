@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filmsamling</title>
+<meta name="theme-color" content="#14062b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Bungee+Shade&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#14062b;--card:#1f0d3d;--ink:#f7f2ff;--mute:#b9a8d9;--pink:#ff2bd6;--cyan:#00e5ff;--yel:#f8ff3a;--lime:#7dff4a;--line:#4a2a7a;--red:#ff2bd6;--red2:#ff6b8a}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg) radial-gradient(circle at 1px 1px,#ffffff14 1px,transparent 1.5px) 0 0/22px 22px;color:var(--ink);font:16px/1.5 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+header{color:#fff;border-bottom:6px solid var(--yel);
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160' opacity='.45'%3E%3Cpath d='M10 30q15-20 30 0t30 0 30 0' stroke='%23f8ff3a' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Cpath d='M150 20l25 40h-50z' fill='none' stroke='%2300e5ff' stroke-width='6' stroke-linejoin='round'/%3E%3Ccircle cx='205' cy='110' r='14' fill='%2300e5ff'/%3E%3Cpath d='M40 120l14 14M54 120l-14 14' stroke='%23f8ff3a' stroke-width='6' stroke-linecap='round'/%3E%3Crect x='95' y='100' width='26' height='26' fill='none' stroke='%237dff4a' stroke-width='6' transform='rotate(20 108 113)'/%3E%3Ccircle cx='215' cy='35' r='4' fill='%23fff'/%3E%3Ccircle cx='70' cy='75' r='4' fill='%23fff'/%3E%3C/svg%3E") 0 0/240px 160px,
+ linear-gradient(120deg,#ff2bd6 0%,#8a2be2 55%,#3a0ca3 100%)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:end;justify-content:space-between;padding:34px 0 24px}
+h1{font:400 clamp(40px,8vw,72px)/1 "Bungee Shade","Bungee",Impact,sans-serif;margin:0;color:var(--yel);text-shadow:4px 4px 0 #3a0ca3,-2px -2px 0 var(--cyan)}
+.stats{display:flex;gap:12px;flex-wrap:wrap}
+.stat{background:#14062bcc;border:3px solid var(--cyan);border-radius:4px;padding:8px 14px;box-shadow:4px 4px 0 var(--yel)}
+.stat b{display:block;font:400 30px/1 Bungee,Impact,sans-serif;color:var(--cyan)}
+.stat span{font-size:13px;font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:10px;padding:0 0 24px;align-items:center}
+.bar input[type=search]{flex:1 1 260px;min-height:48px;border:3px solid #14062b;border-radius:4px;padding:0 14px;background:#fff;color:#14062b;box-shadow:4px 4px 0 #14062b}
+.add{min-height:48px;border:3px solid #14062b;border-radius:4px;padding:0 20px;background:var(--yel);color:#14062b;font:400 16px Bungee,Impact,sans-serif;box-shadow:4px 4px 0 #14062b}
+.add:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #14062b}
+.filters{position:sticky;top:0;z-index:5;background:#14062bf2;border-bottom:3px solid var(--pink);box-shadow:0 0 18px #ff2bd666}
+.filters .wrap{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding-block:12px}
+.chip{min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--cyan);background:transparent;color:var(--cyan);font-weight:600}
+.chip[aria-pressed=true]{background:var(--cyan);color:#14062b;box-shadow:0 0 12px var(--cyan)}
+select{min-height:40px;border-radius:4px;border:2px solid var(--pink);background:var(--card);padding:0 10px;color:var(--ink)}
+.count{margin-left:auto;color:var(--yel);font-size:14px;font-weight:600}
+.genres{display:flex;gap:6px;overflow-x:auto;padding:0 20px 12px;scrollbar-width:thin}
+.genres .chip{flex:none;min-height:36px;font-size:14px;border-color:var(--pink);color:var(--pink)}
+.genres .chip[aria-pressed=true]{background:var(--pink);color:#fff;box-shadow:0 0 12px var(--pink)}
+main{padding:26px 20px 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:24px 18px}
+.film{background:none;border:0;padding:0;text-align:left;display:flex;flex-direction:column;gap:8px;color:var(--ink)}
+.cov{position:relative;aspect-ratio:2/3;border-radius:4px;overflow:hidden;background:#2a1050;border:3px solid #ffffff22;transition:border-color .15s,box-shadow .15s,transform .15s}
+.film:hover .cov,.film:focus-visible .cov{border-color:var(--pink);box-shadow:0 0 16px var(--pink),6px 6px 0 var(--cyan);transform:translate(-2px,-2px)}
+.cov img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;color:#fff;font:400 18px/1.1 Bungee,Impact,sans-serif;word-break:break-word}
+.ph small{font:600 12px "Space Grotesk",sans-serif;opacity:.85;margin-top:6px}
+.fmt{position:absolute;top:8px;left:8px;font:400 11px Bungee,sans-serif;padding:3px 7px;border-radius:3px;border:2px solid #14062b}
+.fmt.dvd{background:var(--cyan);color:#14062b}.fmt.vhs{background:var(--yel);color:#14062b}.fmt.br{background:#3d6bff;color:#fff}
+.rt{position:absolute;bottom:8px;right:8px;font-weight:700;font-size:13px;padding:2px 7px;border-radius:3px;background:var(--pink);color:#fff;border:2px solid #14062b}
+.rt.g::after{content:"*";margin-left:1px}
+.film h3{margin:0;font-size:15px;line-height:1.25;font-weight:700}
+.film p{margin:0;color:var(--mute);font-size:13px}
+.empty{padding:60px 0;text-align:center;color:var(--mute)}
+.more{display:block;margin:30px auto 0;min-height:48px;padding:0 24px;border-radius:4px;border:3px solid var(--cyan);background:transparent;color:var(--cyan);font:400 15px Bungee,sans-serif}
+.note{color:var(--mute);font-size:13px;margin-top:28px}
+dialog{border:3px solid var(--pink);border-radius:6px;padding:0;width:min(760px,calc(100vw - 24px));max-height:calc(100vh - 40px);background:var(--card);color:var(--ink);box-shadow:8px 8px 0 var(--cyan),0 0 30px #ff2bd655}
+dialog::backdrop{background:rgb(10 0 25/.75)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:3px solid var(--line);position:sticky;top:0;background:var(--card);z-index:1}
+.dh h2{margin:0;font:400 20px Bungee,sans-serif;color:var(--yel)}
+.x{min-width:44px;min-height:44px;border:0;background:none;font-size:26px;color:var(--pink)}
+.db{padding:20px}
+.tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+input[type=text],input[type=number],textarea,.db select{width:100%;min-height:44px;border:2px solid var(--line);border-radius:4px;padding:8px 10px;background:#14062b;color:var(--ink)}
+textarea{min-height:140px}
+.drop{border:3px dashed var(--cyan);border-radius:6px;padding:26px;text-align:center;color:var(--mute)}
+.drop input{display:block;margin:10px auto 0}
+.btn{min-height:44px;padding:0 18px;border-radius:4px;border:2px solid #14062b;background:var(--pink);color:#fff;font-weight:700;box-shadow:3px 3px 0 var(--cyan)}
+.btn.alt{background:none;border:2px solid var(--line);color:var(--ink);box-shadow:none}
+.btn:disabled{opacity:.5;cursor:default}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0 12px}
+.status{margin:12px 0;font-size:14px;color:var(--mute)}
+.status.err{color:var(--red2)}
+.rev{display:grid;gap:10px;margin-top:14px}
+.ri{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;border:2px solid var(--line);border-radius:4px;padding:10px}
+.ri input[type=checkbox]{width:22px;height:22px;margin-top:10px;accent-color:var(--pink)}
+.ri .f{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr) minmax(0,1fr);gap:8px}
+.ri .f input{min-height:40px}
+.ri .meta{grid-column:1/-1;font-size:13px;color:var(--mute)}
+.ri .low{color:var(--yel);font-weight:600}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;justify-content:flex-end}
+.det{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:20px}
+@media(max-width:560px){.det{grid-template-columns:1fr}.det .cov{max-width:200px}.ri .f{grid-template-columns:1fr 1fr}.ri .f input:first-child{grid-column:1/-1}}
+.gl{display:flex;flex-wrap:wrap;gap:6px}
+.gl label{display:flex;align-items:center;gap:6px;margin:0;font-weight:500;border:2px solid var(--line);border-radius:999px;padding:4px 10px;font-size:14px}
+.gl input{accent-color:var(--pink)}
+a{color:var(--cyan)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top"><h1>Filmsamling</h1><div class="stats" id="stats"></div></div>
+  <div class="bar"><input type="search" id="q" placeholder="Søg efter titel, instruktør eller år" aria-label="Søg"></div>
+ </div>
+</header>
+<div class="filters">
+ <div class="wrap">
+  <button class="chip" data-f="alle" aria-pressed="true">Alle</button>
+  <button class="chip" data-f="DVD" aria-pressed="false">DVD</button>
+  <button class="chip" data-f="VHS" aria-pressed="false">VHS</button>
+  <button class="chip" data-f="Blu-ray" aria-pressed="false">Blu-ray</button>
+  <select id="sort" aria-label="Sortér">
+   <option value="title">Titel A–Å</option><option value="imdb">Højeste IMDb</option>
+   <option value="year">Nyeste først</option><option value="yearAsc">Ældste først</option>
+  </select>
+  <select id="minr" aria-label="Mindste bedømmelse">
+   <option value="0">Alle bedømmelser</option><option value="6">6+</option><option value="7">7+</option><option value="8">8+</option>
+  </select>
+  <span class="count" id="count"></span>
+ </div>
+ <div class="wrap genres" id="genres"></div>
+</div>
+<main class="wrap">
+ <div class="grid" id="grid"></div>
+ <div class="empty" id="empty" hidden></div>
+ <button class="more" id="more" hidden>Vis flere</button>
+ <p class="note">IMDb-tal og covers fra IMDb via OMDb. * betyder at tallet ikke er slået op endnu.</p>
+</main>
+<dialog id="detDlg">
+ <div class="dh"><h2 id="dTitle">Film</h2><button class="x" data-close aria-label="Luk">×</button></div>
+ <div class="db det"><div><div class="cov" id="dCov"></div></div><div id="dInfo"></div></div>
+</dialog>
+<script>
+{
+const GENRES=["Action","Eventyr","Animation","Børn","Komedie","Krimi","Dokumentar","Drama","Familie","Fantasy","Gys","Krig","Musical","Mysterie","Romantik","Sci-fi","Thriller","Western"];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const PH=["#3a2f5b","#1f5f5b","#6b2d1f","#2b4a6f","#5b4a1f","#4a1f4a","#244d2c","#6f2b46"];
+const hash=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)};
+let films=[],fmt="alle",genre=null,shown=120;
+const fmtCls=f=>f.format==="VHS"?"vhs":f.format==="Blu-ray"?"br":"dvd";
+function cover(f){
+ const r=f.imdb!=null?`<span class="rt${f.imdbSource==="imdb"?"":" g"}">${esc(Number(f.imdb).toFixed(1))}</span>`:"";
+ const t=`<span class="fmt ${fmtCls(f)}">${esc(f.format)}</span>`;
+ if(f.cover)return `<img loading="lazy" alt="" src="${esc(f.cover)}">${t}${r}`;
+ return `<div class="ph" style="background:${PH[hash(f.title||"")%PH.length]}">${esc(f.title)}<small>${esc(f.year||"")}</small></div>${t}${r}`;
+}
+function list(){
+ const q=$("q").value.trim().toLowerCase(),min=+$("minr").value,s=$("sort").value;
+ const a=films.filter(f=>(fmt==="alle"||f.format===fmt)&&(!genre||f.genres.includes(genre))&&(!min||(f.imdb||0)>=min)
+  &&(!q||[f.title,f.englishTitle,f.director,f.year].join(" ").toLowerCase().includes(q)));
+ const by={title:(x,y)=>(x.title||"").localeCompare(y.title||"","da"),imdb:(x,y)=>(y.imdb||0)-(x.imdb||0),year:(x,y)=>(y.year||0)-(x.year||0),yearAsc:(x,y)=>(x.year||9999)-(y.year||9999)};
+ return a.sort(by[s]);
+}
+function render(){
+ const a=list();
+ $("grid").innerHTML=a.slice(0,shown).map(f=>`<button class="film" data-id="${esc(f.id)}"><div class="cov">${cover(f)}</div><div><h3>${esc(f.title)}</h3><p>${esc([f.year,f.genres.slice(0,2).join(", ")].filter(Boolean).join(" · "))}</p></div></button>`).join("");
+ $("more").hidden=a.length<=shown;
+ $("count").textContent=`${a.length} af ${films.length} film`;
+ $("empty").hidden=a.length>0;$("empty").textContent="Ingen film passer til filtrene.";
+ const cnt=x=>films.filter(f=>f.format===x).length,rated=films.filter(f=>f.imdb!=null);
+ const avg=rated.length?(rated.reduce((s,f)=>s+f.imdb,0)/rated.length).toFixed(1):"–";
+ $("stats").innerHTML=[[cnt("DVD"),"DVD"],[cnt("Blu-ray"),"Blu-ray"],[cnt("VHS"),"VHS"],[avg,"snit på IMDb"]].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b><span>${l}</span></div>`).join("");
+ const used=GENRES.filter(g=>films.some(f=>f.genres.includes(g)));
+ $("genres").innerHTML=[`<button class="chip" data-g="" aria-pressed="${!genre}">Alle genrer</button>`,...used.map(g=>`<button class="chip" data-g="${esc(g)}" aria-pressed="${genre===g}">${esc(g)} <span style="opacity:.6">${films.filter(f=>f.genres.includes(g)).length}</span></button>`)].join("");
+}
+$("q").addEventListener("input",()=>{shown=120;render()});
+$("sort").addEventListener("change",render);$("minr").addEventListener("change",render);
+$("more").addEventListener("click",()=>{shown+=120;render()});
+document.querySelectorAll("[data-f]").forEach(b=>b.addEventListener("click",()=>{fmt=b.dataset.f;document.querySelectorAll("[data-f]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()}));
+$("genres").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;genre=b.dataset.g||null;render()});
+document.querySelector("[data-close]").addEventListener("click",()=>$("detDlg").close());
+$("grid").addEventListener("click",e=>{const b=e.target.closest(".film");if(!b)return;const f=films.find(x=>x.id===b.dataset.id);if(!f)return;
+ $("dTitle").textContent=f.title;$("dCov").innerHTML=cover(f);
+ const rows=[["Engelsk titel",f.englishTitle!==f.title?f.englishTitle:""],["År",f.year],["Instruktør",f.director],["Genrer",f.genres.join(", ")],["IMDb",f.imdb!=null?Number(f.imdb).toFixed(1):""],["Format",f.format],["Note",f.note]].filter(r=>r[1]);
+ $("dInfo").innerHTML=rows.map(([k,v])=>`<p><b>${k}:</b> ${esc(v)}</p>`).join("")+(/^tt\d+$/.test(f.imdbID||"")?`<p><a href="https://www.imdb.com/title/${f.imdbID}/">Se filmen på IMDb</a></p>`:"");
+ $("detDlg").showModal()});
+fetch("films.json").then(r=>r.json()).then(d=>{films=d.map(f=>({...f,genres:f.genres||[]}));render()}).catch(()=>{$("empty").hidden=false;$("empty").textContent="Kunne ikke hente samlingen."});
+}
+</script>
+</body>
+</html>
