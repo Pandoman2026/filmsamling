@@ -13,6 +13,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "TV-serie, 8 bind",
+  "top": false,
+  "lent": false,
+  "coverId": "24378e6aaa1b0abfc2c665fe5d5ac77f",
   "cover": "covers/f001.jpg"
  },
  {
@@ -29,6 +32,9 @@
   "imdbSource": "anslået",
   "format": "VHS",
   "note": "Kunne ikke afgøre hvilken film",
+  "top": false,
+  "lent": false,
+  "coverId": null,
   "cover": null
  },
  {
@@ -45,6 +51,9 @@
   "imdbSource": "anslået",
   "format": "VHS",
   "note": "Kunne ikke afgøre hvilken film",
+  "top": false,
+  "lent": false,
+  "coverId": null,
   "cover": null
  },
  {
@@ -61,6 +70,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f9ffcb127f6e93eda4b2fa56986c78e7",
   "cover": "covers/f004.jpg"
  },
  {
@@ -77,6 +89,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2dcc47deec1532f763bd9649e531f3cc",
   "cover": "covers/f005.jpg"
  },
  {
@@ -93,6 +108,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0059829ec0aba02197bb70d05925569f",
   "cover": "covers/f006.jpg"
  },
  {
@@ -109,6 +127,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e1c3840d395b9cf8b272df6e9c411dbd",
   "cover": "covers/f007.jpg"
  },
  {
@@ -125,6 +146,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b90beda9ce9b25b069cc4007bc74a062",
   "cover": "covers/f008.jpg"
  },
  {
@@ -141,6 +165,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2c650e70062284ddd6853295a0fb379b",
   "cover": "covers/f009.jpg"
  },
  {
@@ -157,6 +184,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "175e979d0e7582c140ef2a7006ba25ef",
   "cover": "covers/f010.jpg"
  },
  {
@@ -173,6 +203,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "Tjek: kan være en anden Elm Street-film",
+  "top": false,
+  "lent": false,
+  "coverId": "913e6ea11e2b21e18387c085949b6bba",
   "cover": "covers/f011.jpg"
  },
  {
@@ -189,6 +222,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "2 udgaver på hylden",
+  "top": false,
+  "lent": false,
+  "coverId": "56a37a83abf3a946d61e9a177ad7415a",
   "cover": "covers/f012.jpg"
  },
  {
@@ -206,6 +242,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "317bb853bcec45f11274dc708fdfada4",
   "cover": "covers/f013.jpg"
  },
  {
@@ -222,6 +261,9 @@
   "imdbSource": "anslået",
   "format": "VHS",
   "note": "Kunne ikke afgøre hvilken film",
+  "top": false,
+  "lent": false,
+  "coverId": null,
   "cover": null
  },
  {
@@ -239,6 +281,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "48c9d8f5fd6720d0891278196df5b569",
   "cover": "covers/f015.jpg"
  },
  {
@@ -255,6 +300,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4f732da047443b7487f9e46ff805d59d",
   "cover": "covers/f016.jpg"
  },
  {
@@ -272,6 +320,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b1932cfe73a36996c65ddf5b7ff0b5a9",
   "cover": "covers/f017.jpg"
  },
  {
@@ -289,6 +340,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "00f1b5a466f874fc22925c2075a74306",
   "cover": "covers/f018.jpg"
  },
  {
@@ -306,6 +360,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3ff0dd337d22f60727f5a56a12e060a7",
   "cover": "covers/f019.jpg"
  },
  {
@@ -323,6 +380,9 @@
   "imdbSource": "anslået",
   "format": "VHS",
   "note": "Bud Spencer-film, kunne ikke finde den præcise titel",
+  "top": false,
+  "lent": false,
+  "coverId": null,
   "cover": null
  },
  {
@@ -340,6 +400,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b22193dad566ccaf1bf2bd03196a67ad",
   "cover": "covers/f021.jpg"
  },
  {
@@ -357,6 +420,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7cc3a8d3c6e95760ddb67990f81eb374",
   "cover": "covers/f022.jpg"
  },
  {
@@ -374,6 +440,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "10b88dbdf201507cb1320fce42911161",
   "cover": "covers/f023.jpg"
  },
  {
@@ -391,6 +460,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "Tjek titlen",
+  "top": false,
+  "lent": false,
+  "coverId": "ea7fd1bad6d107f6241c0c6561be8096",
   "cover": "covers/f024.jpg"
  },
  {
@@ -407,6 +479,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "abb39dacd743db0ecbca5008ae141278",
   "cover": "covers/f025.jpg"
  },
  {
@@ -424,6 +499,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "Har også DVD-udgave",
+  "top": false,
+  "lent": false,
+  "coverId": "48b0f646e30788a101c0cb732febc2df",
   "cover": "covers/f026.jpg"
  },
  {
@@ -440,6 +518,9 @@
   "imdbSource": "anslået",
   "format": "VHS",
   "note": "Kunne ikke afgøre hvilken film",
+  "top": false,
+  "lent": false,
+  "coverId": null,
   "cover": null
  },
  {
@@ -458,6 +539,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cb5c14d3c13a686ce849d46118fb53e5",
   "cover": "covers/f028.jpg"
  },
  {
@@ -476,6 +560,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "90f7c1d10f90794269cd04f0f8299a80",
   "cover": "covers/f029.jpg"
  },
  {
@@ -493,6 +580,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c33292f3b6c3658aeb4316fd29e2b600",
   "cover": "covers/f030.jpg"
  },
  {
@@ -511,6 +601,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cb4fc83152e84d92200513b644020238",
   "cover": "covers/f031.jpg"
  },
  {
@@ -528,6 +621,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "37ea1b5783816ba7028e6c340447e57f",
   "cover": "covers/f032.jpg"
  },
  {
@@ -544,6 +640,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b2f55371c5038cbf13a1b7fc58ca8156",
   "cover": "covers/f033.jpg"
  },
  {
@@ -560,6 +659,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": null,
   "cover": null
  },
  {
@@ -576,6 +678,9 @@
   "imdbSource": "anslået",
   "format": "VHS",
   "note": "Kunne ikke afgøre hvilken film",
+  "top": false,
+  "lent": false,
+  "coverId": null,
   "cover": null
  },
  {
@@ -594,6 +699,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "bdf1d0bdf999a1c12bc9792f326693fd",
   "cover": "covers/f036.jpg"
  },
  {
@@ -611,6 +719,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6976c8749e1c66e69d96754862f956fa",
   "cover": "covers/f037.jpg"
  },
  {
@@ -628,6 +739,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "098fa5b804e53e084deac0a8ae557d8b",
   "cover": "covers/f038.jpg"
  },
  {
@@ -645,6 +759,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c52dffaf5cce20555c63563405012b3f",
   "cover": "covers/f039.jpg"
  },
  {
@@ -662,6 +779,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8c92ddd5342f1c32a9f2d6859d20b859",
   "cover": "covers/f040.jpg"
  },
  {
@@ -679,6 +799,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1de1bd7d8c1ef8dc07d970030b4ad85c",
   "cover": "covers/f041.jpg"
  },
  {
@@ -697,6 +820,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8d97ad54c8496de430b14d1c31c11930",
   "cover": "covers/f042.jpg"
  },
  {
@@ -714,6 +840,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "40d7645600776a7899ec8c037fbf5b76",
   "cover": "covers/f043.jpg"
  },
  {
@@ -731,6 +860,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ce3c170b1ca327d7818fdb85b529ef74",
   "cover": "covers/f044.jpg"
  },
  {
@@ -748,6 +880,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f1fba46f009a41335c70d7b5b547af2d",
   "cover": "covers/f045.jpg"
  },
  {
@@ -764,6 +899,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2657c23549d6be14c06ca7dbf830aae5",
   "cover": "covers/f046.jpg"
  },
  {
@@ -782,6 +920,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e3a6dfc8f872017359cac814520af3fc",
   "cover": "covers/f047.jpg"
  },
  {
@@ -798,6 +939,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7b6a06ea0a1b94eb6878010c9e6ed3ac",
   "cover": "covers/f048.jpg"
  },
  {
@@ -814,6 +958,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d651a7481d085a4624cbd5b381a84257",
   "cover": "covers/f049.jpg"
  },
  {
@@ -831,6 +978,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0f8dd425569bafadcc36ad66af58639e",
   "cover": "covers/f050.jpg"
  },
  {
@@ -848,6 +998,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6b6e489a74fc091cac3580fd307524b9",
   "cover": "covers/f051.jpg"
  },
  {
@@ -865,6 +1018,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "03eec4990781990bdfca5b6ed23dabc4",
   "cover": "covers/f052.jpg"
  },
  {
@@ -881,6 +1037,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2818bb925a465f4f4c0bfcce44b0ce50",
   "cover": "covers/f053.jpg"
  },
  {
@@ -898,6 +1057,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1306ed3c4c0824f4297a2a39c1a87bca",
   "cover": "covers/f054.jpg"
  },
  {
@@ -915,6 +1077,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8b5f3657f96c85ce55f1a40c8385f451",
   "cover": "covers/f055.jpg"
  },
  {
@@ -932,6 +1097,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d62135ff7572817bc99849f5b7fa5d27",
   "cover": "covers/f056.jpg"
  },
  {
@@ -949,6 +1117,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "037fc5be658d6657aba2f07e641d0ca2",
   "cover": "covers/f057.jpg"
  },
  {
@@ -966,6 +1137,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6d7574dc4a8b54dee09ea03e7bb1f328",
   "cover": "covers/f058.jpg"
  },
  {
@@ -983,6 +1157,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b2f4687242cf391c0b24ef0d0988a83e",
   "cover": "covers/f059.jpg"
  },
  {
@@ -1000,6 +1177,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "be8d37dd5ca408a3e45cb7d69a627254",
   "cover": "covers/f060.jpg"
  },
  {
@@ -1018,6 +1198,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ecbfdd6ace248122ee1ef03ceee7f868",
   "cover": "covers/f061.jpg"
  },
  {
@@ -1036,6 +1219,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f96d2954f34f86b2c833c5c0f2fbad19",
   "cover": "covers/f062.jpg"
  },
  {
@@ -1052,6 +1238,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3698220dd54001cda4a3df8c01f1c3dc",
   "cover": "covers/f063.jpg"
  },
  {
@@ -1069,6 +1258,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "80942be3999e557c09a95d700f67c442",
   "cover": "covers/f064.jpg"
  },
  {
@@ -1086,6 +1278,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "325202306210f5ba89bc640efc4f0944",
   "cover": "covers/f065.jpg"
  },
  {
@@ -1103,6 +1298,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "537bf4e4ee908c80aa1f42f0a6c664e2",
   "cover": "covers/f066.jpg"
  },
  {
@@ -1120,6 +1318,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f97dde3d7f7bfe18894eeb576dcc422e",
   "cover": "covers/f067.jpg"
  },
  {
@@ -1138,6 +1339,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "040906250a54e4cd3b434fcf7ffe5f9e",
   "cover": "covers/f068.jpg"
  },
  {
@@ -1156,6 +1360,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ad1d44fa0741eb0bc08fd71dc06f50cb",
   "cover": "covers/f069.jpg"
  },
  {
@@ -1174,6 +1381,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8fe9e1683aaa7d9e87881919518a58a2",
   "cover": "covers/f070.jpg"
  },
  {
@@ -1190,6 +1400,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "aab4f6b6121f118a0726e193ef4e8716",
   "cover": "covers/f071.jpg"
  },
  {
@@ -1207,6 +1420,9 @@
   "imdbSource": "imdb",
   "format": "Blu-ray",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "37b33ed6f6a5759ee3ea90ea65ce5b20",
   "cover": "covers/f072.jpg"
  },
  {
@@ -1224,6 +1440,9 @@
   "imdbSource": "imdb",
   "format": "Blu-ray",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7d22a96002b00c4a3dab40510520ec49",
   "cover": "covers/f073.jpg"
  },
  {
@@ -1242,6 +1461,9 @@
   "imdbSource": "imdb",
   "format": "Blu-ray",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": null,
   "cover": null
  },
  {
@@ -1259,6 +1481,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e51f84ac46bc377fceaec4a74fa5a9e0",
   "cover": "covers/f075.jpg"
  },
  {
@@ -1276,6 +1501,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e56b397b004e459501b157d821ad2b04",
   "cover": "covers/f076.jpg"
  },
  {
@@ -1292,6 +1520,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9cd6a410932ae223a5392f9d48aa8b3a",
   "cover": "covers/f077.jpg"
  },
  {
@@ -1310,6 +1541,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1f0347dbea7435d3e40892bb8135d1d6",
   "cover": "covers/f078.jpg"
  },
  {
@@ -1327,6 +1561,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e3efec197bb244110f7cc12c1b5983d2",
   "cover": "covers/f079.jpg"
  },
  {
@@ -1345,6 +1582,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "118321d9549d325a14f2cf12cf144141",
   "cover": "covers/f080.jpg"
  },
  {
@@ -1363,6 +1603,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b68ece5a9970e9f3e059008bd458ed05",
   "cover": "covers/f081.jpg"
  },
  {
@@ -1380,6 +1623,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9b77940be50022bbb426789a53d08a36",
   "cover": "covers/f082.jpg"
  },
  {
@@ -1397,6 +1643,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "aac3a7d83a59cedcaa75eaef268745ad",
   "cover": "covers/f083.jpg"
  },
  {
@@ -1413,6 +1662,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8a5666c5434267ed6ff9b02f625653d3",
   "cover": "covers/f084.jpg"
  },
  {
@@ -1430,6 +1682,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d0251c073dd605212d07a39e69e8146f",
   "cover": "covers/f085.jpg"
  },
  {
@@ -1448,6 +1703,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c6d3cffc5f068ee9ee3f045c9def1342",
   "cover": "covers/f086.jpg"
  },
  {
@@ -1466,6 +1724,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "826451239f399d372ead2e177b2ea950",
   "cover": "covers/f087.jpg"
  },
  {
@@ -1484,6 +1745,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "acd3f87a3d979fc9a63479b2db071004",
   "cover": "covers/f088.jpg"
  },
  {
@@ -1502,6 +1766,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "59694187fd636b2cf77a4217243e4443",
   "cover": "covers/f089.jpg"
  },
  {
@@ -1518,6 +1785,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c09ffff20bf5945351575d867d5f7afd",
   "cover": "covers/f090.jpg"
  },
  {
@@ -1535,6 +1805,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a7a90ba729456dcdee80ee952eacf2db",
   "cover": "covers/f091.jpg"
  },
  {
@@ -1551,6 +1824,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f676671553043ac9128664cfcd9999cf",
   "cover": "covers/f092.jpg"
  },
  {
@@ -1568,6 +1844,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "Har også VHS-udgave",
+  "top": false,
+  "lent": false,
+  "coverId": "5fab6715b11657adab7a6879d61b7dad",
   "cover": "covers/f093.jpg"
  },
  {
@@ -1584,6 +1863,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "84068b786e061001e35d6bb0f44893b6",
   "cover": "covers/f094.jpg"
  },
  {
@@ -1600,6 +1882,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "31a2ef8273185fa86dd29136d1417b3d",
   "cover": "covers/f095.jpg"
  },
  {
@@ -1618,6 +1903,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "51dd9675d6bd5833f2d9ab1d360e3f13",
   "cover": "covers/f096.jpg"
  },
  {
@@ -1636,6 +1924,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0d135fe253b6f6ca54ad661eee84330a",
   "cover": "covers/f097.jpg"
  },
  {
@@ -1653,6 +1944,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "Har også VHS-udgave (En fremmed uden navn)",
+  "top": false,
+  "lent": false,
+  "coverId": "8d91779f5a6720fbda1570ed68c63cb8",
   "cover": "covers/f098.jpg"
  },
  {
@@ -1670,6 +1964,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "Har den også på VHS",
+  "top": false,
+  "lent": false,
+  "coverId": "10b88dbdf201507cb1320fce42911161",
   "cover": "covers/f099.jpg"
  },
  {
@@ -1687,6 +1984,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "997861867e01abbb298905116861e97c",
   "cover": "covers/f100.jpg"
  },
  {
@@ -1705,6 +2005,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4a0dd3d64d57db040fb1a131d31d2471",
   "cover": "covers/f101.jpg"
  },
  {
@@ -1722,6 +2025,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "Boks med alle fire Alien-film",
+  "top": false,
+  "lent": false,
+  "coverId": "5b85c9c7e7a4c2c40162791a7293015e",
   "cover": "covers/f102.jpg"
  },
  {
@@ -1740,6 +2046,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "TV-serie",
+  "top": false,
+  "lent": false,
+  "coverId": "111d33c48ce75da64b361fe8fad4aab9",
   "cover": "covers/f103.jpg"
  },
  {
@@ -1757,6 +2066,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "fcceab0da333d1dc610fdea8a24a15b1",
   "cover": "covers/f104.jpg"
  },
  {
@@ -1774,6 +2086,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b50f362812845713e84c7d1d41b88609",
   "cover": "covers/f105.jpg"
  },
  {
@@ -1791,6 +2106,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "407a614537053d07ddd0f68421e0ea0d",
   "cover": "covers/f106.jpg"
  },
  {
@@ -1809,6 +2127,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9c893ba357829d72e0696906b840f166",
   "cover": "covers/f107.jpg"
  },
  {
@@ -1827,6 +2148,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "35bf8d51491c8def4fb26207d07c6267",
   "cover": "covers/f108.jpg"
  },
  {
@@ -1845,6 +2169,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "279fc8a2e63e3aa3422168a82d640ff5",
   "cover": "covers/f109.jpg"
  },
  {
@@ -1863,6 +2190,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5dda30f9597717de3c49573fd4b26f78",
   "cover": "covers/f110.jpg"
  },
  {
@@ -1881,6 +2211,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e025c442b339058c7ea53637089488b8",
   "cover": "covers/f111.jpg"
  },
  {
@@ -1898,6 +2231,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6a79abef9a89c06e9b8f7487bbbc183e",
   "cover": "covers/f112.jpg"
  },
  {
@@ -1914,6 +2250,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0ee2332991a5c48852ce016bea9f156d",
   "cover": "covers/f113.jpg"
  },
  {
@@ -1931,6 +2270,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9a409dc55242398f77c51e124cdb4a8b",
   "cover": "covers/f114.jpg"
  },
  {
@@ -1948,6 +2290,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "154f783c691b34a895a949e68c5dbeab",
   "cover": "covers/f115.jpg"
  },
  {
@@ -1966,6 +2311,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cdebc3b35a55dbede60f1a3c1a6f0850",
   "cover": "covers/f116.jpg"
  },
  {
@@ -1984,6 +2332,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "88e59dbd1e3588e398ebc6f800f246a1",
   "cover": "covers/f117.jpg"
  },
  {
@@ -2001,6 +2352,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2e8f290c3017582f8364d5afac34f833",
   "cover": "covers/f118.jpg"
  },
  {
@@ -2019,6 +2373,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "72bd8d20a8f52a4e78147cca13fd874e",
   "cover": "covers/f119.jpg"
  },
  {
@@ -2035,6 +2392,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "48b0b328b80e72ea80403a8920be385a",
   "cover": "covers/f120.jpg"
  },
  {
@@ -2052,6 +2412,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "688133efdeccbbca6ced4e4cce9a1e2c",
   "cover": "covers/f121.jpg"
  },
  {
@@ -2069,6 +2432,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ae1c32121a3cc2b6316a272b063ca891",
   "cover": "covers/f122.jpg"
  },
  {
@@ -2086,6 +2452,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d054e46a58985cc1666cd07992a65201",
   "cover": "covers/f123.jpg"
  },
  {
@@ -2102,6 +2471,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9112488eba862df4753ea657384651a2",
   "cover": "covers/f124.jpg"
  },
  {
@@ -2120,6 +2492,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "85f70d280167bc79d8113fe5be8cbb55",
   "cover": "covers/f125.jpg"
  },
  {
@@ -2137,6 +2512,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "dce52210ddd492b05e9c004a5c775990",
   "cover": "covers/f126.jpg"
  },
  {
@@ -2154,6 +2532,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8e9c4346a8517e4c046dbe616fc6e2ec",
   "cover": "covers/f127.jpg"
  },
  {
@@ -2172,6 +2553,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "156005af2a3b44caa95455a66c285308",
   "cover": "covers/f128.jpg"
  },
  {
@@ -2189,6 +2573,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "63378c6e21ee016083764b7c59580621",
   "cover": "covers/f129.jpg"
  },
  {
@@ -2207,6 +2594,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "08310364bd2bc9ede04b0bf5b9bb8029",
   "cover": "covers/f130.jpg"
  },
  {
@@ -2225,6 +2615,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f987b398698c2ffef3ddb8e72aa7607a",
   "cover": "covers/f131.jpg"
  },
  {
@@ -2242,6 +2635,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1b8c2ef8e5ccbb4b73ba0d0b7e4e3fd3",
   "cover": "covers/f132.jpg"
  },
  {
@@ -2260,6 +2656,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6f456bdce8d6e181cf552204c38beeb9",
   "cover": "covers/f133.jpg"
  },
  {
@@ -2278,6 +2677,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a9cbed7e29ea4b11b7a378c3e55d53f6",
   "cover": "covers/f134.jpg"
  },
  {
@@ -2296,6 +2698,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9249a327b753dd5d3fd97d45e4304421",
   "cover": "covers/f135.jpg"
  },
  {
@@ -2312,6 +2717,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6ee5ad1ab58d01ead04f86a781357bea",
   "cover": "covers/f136.jpg"
  },
  {
@@ -2329,6 +2737,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "31f4d3301e690bdb80f58f1eb0043d45",
   "cover": "covers/f137.jpg"
  },
  {
@@ -2346,6 +2757,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "Har den også på VHS",
+  "top": false,
+  "lent": false,
+  "coverId": "a23d914b7803fb86af19367ede836245",
   "cover": "covers/f138.jpg"
  },
  {
@@ -2363,6 +2777,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d29615f12e142d09ea286f804c0dd956",
   "cover": "covers/f139.jpg"
  },
  {
@@ -2380,6 +2797,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "504520fb658840e9069a88b3831afaef",
   "cover": "covers/f140.jpg"
  },
  {
@@ -2398,6 +2818,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8a797ef4a41a7e4011831411af493a68",
   "cover": "covers/f141.jpg"
  },
  {
@@ -2415,6 +2838,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e36ac48c34db8308dcd76160f204e9c1",
   "cover": "covers/f142.jpg"
  },
  {
@@ -2431,6 +2857,9 @@
   "imdbSource": "anslået",
   "format": "DVD",
   "note": "Boks",
+  "top": false,
+  "lent": false,
+  "coverId": null,
   "cover": null
  },
  {
@@ -2449,6 +2878,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5a48ecf5974e535caa5fb3a6343c7810",
   "cover": "covers/f144.jpg"
  },
  {
@@ -2467,6 +2899,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "126b5b723291e371e3eb06141fbb0f02",
   "cover": "covers/f145.jpg"
  },
  {
@@ -2484,6 +2919,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "254b9ee06cbc1449fe2fc5966f5c0d3d",
   "cover": "covers/f146.jpg"
  },
  {
@@ -2502,6 +2940,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f3c4d4507228bf6f365af630d215954d",
   "cover": "covers/f147.jpg"
  },
  {
@@ -2520,6 +2961,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ccb34381049cb5e9a1c2cf9a14cfa8d7",
   "cover": "covers/f148.jpg"
  },
  {
@@ -2538,6 +2982,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2a2cc03350f584a82076718924dfa3f5",
   "cover": "covers/f149.jpg"
  },
  {
@@ -2556,6 +3003,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b2b1d0e2e5c4b88139429c28b9b1aa43",
   "cover": "covers/f150.jpg"
  },
  {
@@ -2574,6 +3024,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "bbb88f61442d76b024cc0b6e4c114cd6",
   "cover": "covers/f151.jpg"
  },
  {
@@ -2592,6 +3045,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5ade512b07c784063cc8e9bb29fb6d78",
   "cover": "covers/f152.jpg"
  },
  {
@@ -2609,6 +3065,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "dc7d1a81a326916b6f127d23da7441f9",
   "cover": "covers/f153.jpg"
  },
  {
@@ -2627,6 +3086,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "40b8348602d28fc7a0dd24af303aa9b6",
   "cover": "covers/f154.jpg"
  },
  {
@@ -2643,6 +3105,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "Har også VHS-udgave (Det handler om penge)",
+  "top": false,
+  "lent": false,
+  "coverId": "953c34be514076f6f96879eeaf1de4fd",
   "cover": "covers/f155.jpg"
  },
  {
@@ -2660,6 +3125,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5509e74f50fe9a2ec4b0097f4a876e04",
   "cover": "covers/f156.jpg"
  },
  {
@@ -2677,6 +3145,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4fbd91b84c08f01c9a7c8fa5d849c2a1",
   "cover": "covers/f157.jpg"
  },
  {
@@ -2694,6 +3165,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a66a149929f5607bfe90ec662c735225",
   "cover": "covers/f158.jpg"
  },
  {
@@ -2711,6 +3185,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e50ae36281f8d608d53b63ce611f06a9",
   "cover": "covers/f159.jpg"
  },
  {
@@ -2729,6 +3206,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cd76e318e5fa92549d2d177c46476bea",
   "cover": "covers/f160.jpg"
  },
  {
@@ -2747,6 +3227,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "db9bd42c585d39305ddc6e97d85b1d5c",
   "cover": "covers/f161.jpg"
  },
  {
@@ -2765,6 +3248,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c0bd5444e048e27d2c08b304cdc8635a",
   "cover": "covers/f162.jpg"
  },
  {
@@ -2781,6 +3267,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2964fd1a83f6cb8e3e8e13abfb240cf4",
   "cover": "covers/f163.jpg"
  },
  {
@@ -2799,6 +3288,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c19340f7c869fdab75562686b5966c34",
   "cover": "covers/f164.jpg"
  },
  {
@@ -2817,6 +3309,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c1f28e4b7331bc76cb06c403631ecc3c",
   "cover": "covers/f165.jpg"
  },
  {
@@ -2835,6 +3330,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b0fabc88c61e06a9143ff2a4b001cd61",
   "cover": "covers/f166.jpg"
  },
  {
@@ -2852,6 +3350,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "95fd0496670b75bebfc65e03f7b6494e",
   "cover": "covers/f167.jpg"
  },
  {
@@ -2870,6 +3371,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "042fe3331bf80f7226b1869b6f99b13c",
   "cover": "covers/f168.jpg"
  },
  {
@@ -2888,6 +3392,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "55f14cd29d1cf66adcf3edd6ea03253a",
   "cover": "covers/f169.jpg"
  },
  {
@@ -2904,6 +3411,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1d178323721d4402643e2351b87fcea7",
   "cover": "covers/f170.jpg"
  },
  {
@@ -2922,6 +3432,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9e50db9ca58e732c5a65332d5b33e773",
   "cover": "covers/f171.jpg"
  },
  {
@@ -2940,6 +3453,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "27dde99cda2c2fd12a72a54af032949f",
   "cover": "covers/f172.jpg"
  },
  {
@@ -2957,6 +3473,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e4e34c16ba0d85bf8fbf4af3749823f2",
   "cover": "covers/f173.jpg"
  },
  {
@@ -2974,6 +3493,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "82d5321e797311d6520eb2117198fc90",
   "cover": "covers/f174.jpg"
  },
  {
@@ -2991,6 +3513,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "51e28a093f509d829336fca86ef18e4c",
   "cover": "covers/f175.jpg"
  },
  {
@@ -3008,6 +3533,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d9a5553906ab583daf6891c9d5f42cf4",
   "cover": "covers/f176.jpg"
  },
  {
@@ -3026,6 +3554,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "32fc1a3288957693b43c0145098d4dc9",
   "cover": "covers/f177.jpg"
  },
  {
@@ -3044,6 +3575,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1f981c9f8183c852ccd54ec4af8b108d",
   "cover": "covers/f178.jpg"
  },
  {
@@ -3061,6 +3595,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "35c3ec195d777b1f7f5a02137452417d",
   "cover": "covers/f179.jpg"
  },
  {
@@ -3079,6 +3616,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "097c4f637c7b41d39334edb70c458970",
   "cover": "covers/f180.jpg"
  },
  {
@@ -3096,6 +3636,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c54f1b03eabfad00dbcf0e1f2fedb8ea",
   "cover": "covers/f181.jpg"
  },
  {
@@ -3113,6 +3656,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b69234d45125f7f30d648d381578c579",
   "cover": "covers/f182.jpg"
  },
  {
@@ -3131,6 +3677,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "dfe828754e2e61074710906db98d24b0",
   "cover": "covers/f183.jpg"
  },
  {
@@ -3149,6 +3698,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "Boks med alle 8 film",
+  "top": false,
+  "lent": false,
+  "coverId": "67e6c3740adb9b7015da440075347f7d",
   "cover": "covers/f184.jpg"
  },
  {
@@ -3165,6 +3717,9 @@
   "imdbSource": "imdb",
   "format": "Blu-ray",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a50eead2d9ac77ea88ae8859728260f3",
   "cover": "covers/f185.jpg"
  },
  {
@@ -3183,6 +3738,9 @@
   "imdbSource": "imdb",
   "format": "Blu-ray",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2d4cec70ed65c0a4b1bfc389b0b8f450",
   "cover": "covers/f186.jpg"
  },
  {
@@ -3199,6 +3757,9 @@
   "imdbSource": "imdb",
   "format": "Blu-ray",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b61333f4a9c640f6133d3ac3e65cd685",
   "cover": "covers/f187.jpg"
  },
  {
@@ -3215,6 +3776,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4889524a482a684f71761808bfccfd51",
   "cover": "covers/f188.jpg"
  },
  {
@@ -3227,11 +3791,14 @@
    "Action",
    "Drama"
   ],
-  "imdb": 7.0,
+  "imdb": 7,
   "imdbID": "tt0106770",
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2a68ad65d544d6e9a59a45757c9baec0",
   "cover": "covers/f189.jpg"
  },
  {
@@ -3249,6 +3816,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "43330b5e0135908d1601f54cd7b49303",
   "cover": "covers/f190.jpg"
  },
  {
@@ -3266,6 +3836,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "23a7329d6e6c62533d2dd3a84a73711f",
   "cover": "covers/f191.jpg"
  },
  {
@@ -3278,11 +3851,14 @@
    "Komedie",
    "Fantasy"
   ],
-  "imdb": 6.0,
+  "imdb": 6,
   "imdbID": "tt0091129",
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "95fe32bf5385d659e5df01bc598bfa20",
   "cover": "covers/f192.jpg"
  },
  {
@@ -3300,6 +3876,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9dbd4ebd30f288609d2da1e6b870e60c",
   "cover": "covers/f193.jpg"
  },
  {
@@ -3317,6 +3896,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "bdc623e8834b834c6aef674769dd89e4",
   "cover": "covers/f194.jpg"
  },
  {
@@ -3333,6 +3915,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "80b1c44ed62747686d259a4f3a7f0c3f",
   "cover": "covers/f195.jpg"
  },
  {
@@ -3350,6 +3935,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9cf8c669d79f33b9c246f62d558c4dff",
   "cover": "covers/f196.jpg"
  },
  {
@@ -3367,6 +3955,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d1b30c1de83e0b1f5bb2aeeed8a09fb0",
   "cover": "covers/f197.jpg"
  },
  {
@@ -3383,6 +3974,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e222248e355838632cf2011272af8f90",
   "cover": "covers/f198.jpg"
  },
  {
@@ -3400,6 +3994,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "efb603a0460ddfb6836a2dfec71d5757",
   "cover": "covers/f199.jpg"
  },
  {
@@ -3416,6 +4013,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f7ec73164d1cc2ae0a1743f02f59bf52",
   "cover": "covers/f200.jpg"
  },
  {
@@ -3428,11 +4028,14 @@
    "Action",
    "Drama"
   ],
-  "imdb": 7.0,
+  "imdb": 7,
   "imdbID": "tt0092099",
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f3ef8ee7b8fafcf4b33e8d9c77c5fd80",
   "cover": "covers/f201.jpg"
  },
  {
@@ -3450,6 +4053,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4c3d8ca1ac087b17aa7332cbc7dbcabf",
   "cover": "covers/f202.jpg"
  },
  {
@@ -3467,6 +4073,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "38f98819c2cdc0b765076806d23b2277",
   "cover": "covers/f203.jpg"
  },
  {
@@ -3484,6 +4093,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "TV-serie, sæson 3",
+  "top": false,
+  "lent": false,
+  "coverId": "766a296b6805d928727402c569b7e9cd",
   "cover": "covers/f204.jpg"
  },
  {
@@ -3501,6 +4113,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "07ca451534684e2a661979c4fc5595b7",
   "cover": "covers/f205.jpg"
  },
  {
@@ -3518,6 +4133,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f171139ceef8e8c608627262c219b73c",
   "cover": "covers/f206.jpg"
  },
  {
@@ -3535,6 +4153,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "22af7d8f378f6a037cea5f609a9afb4a",
   "cover": "covers/f207.jpg"
  },
  {
@@ -3547,11 +4168,14 @@
    "Action",
    "Sci-fi"
   ],
-  "imdb": 8.0,
+  "imdb": 8,
   "imdbID": "tt0848228",
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "fa3efe1798886d50bc69d8e655f70f42",
   "cover": "covers/f208.jpg"
  },
  {
@@ -3569,6 +4193,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "TV-serie, sæson 1",
+  "top": false,
+  "lent": false,
+  "coverId": "cbe5c6e9778eaaed967f10cef8c68584",
   "cover": "covers/f209.jpg"
  },
  {
@@ -3585,6 +4212,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ae92b365c57fa16161787ce9f304f432",
   "cover": "covers/f210.jpg"
  },
  {
@@ -3602,6 +4232,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0070e864182da0d065c407cc9aacb56e",
   "cover": "covers/f211.jpg"
  },
  {
@@ -3618,6 +4251,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "018cc94d7f3ae55b550a5c370ba9a98b",
   "cover": "covers/f212.jpg"
  },
  {
@@ -3635,6 +4271,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f64d7a9486d516c3d04a8b61345e6be6",
   "cover": "covers/f213.jpg"
  },
  {
@@ -3652,6 +4291,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "06c8af019d1e139df00aa2fbe01e58ea",
   "cover": "covers/f214.jpg"
  },
  {
@@ -3669,6 +4311,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c4f82f99b9dcdfbe465d3ad7e6661029",
   "cover": "covers/f215.jpg"
  },
  {
@@ -3686,6 +4331,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "TV-serie",
+  "top": false,
+  "lent": false,
+  "coverId": "e90a0c4211a4bd95510061a3ac85c108",
   "cover": "covers/f216.jpg"
  },
  {
@@ -3702,6 +4350,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7af1dd9ba7a61b8f517e1b13d4793103",
   "cover": "covers/f217.jpg"
  },
  {
@@ -3718,6 +4369,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "TV-serie, sæson 1-2",
+  "top": false,
+  "lent": false,
+  "coverId": "a4d4ac73a55f72606986532697922806",
   "cover": "covers/f218.jpg"
  },
  {
@@ -3735,6 +4389,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "00104ea7b11eebd8044bc21dac3732ff",
   "cover": "covers/f219.jpg"
  },
  {
@@ -3752,6 +4409,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b6c8ac517350a2d9bd898221ad2ee2c2",
   "cover": "covers/f220.jpg"
  },
  {
@@ -3770,6 +4430,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d4265a7073d5e3c1fbc6f172d1dc5cf2",
   "cover": "covers/f221.jpg"
  },
  {
@@ -3786,6 +4449,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "421cee35588f2a16b4905246d1ef1ce9",
   "cover": "covers/f222.jpg"
  },
  {
@@ -3803,6 +4469,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d72a79dc0b981754c5cd77c4536cc08c",
   "cover": "covers/f223.jpg"
  },
  {
@@ -3820,6 +4489,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f694661e4fb564377e3e3710944c364d",
   "cover": "covers/f224.jpg"
  },
  {
@@ -3837,6 +4509,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4fc7b1948e4cbf786c2397bb37e9815b",
   "cover": "covers/f225.jpg"
  },
  {
@@ -3853,6 +4528,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a27ff8d580678f53df6c2278cb3623d8",
   "cover": "covers/f226.jpg"
  },
  {
@@ -3869,6 +4547,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "81cd1f5f4328e79249a29fa1cc40b977",
   "cover": "covers/f227.jpg"
  },
  {
@@ -3886,6 +4567,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f5a2436962cc53b9971c8972943a6dee",
   "cover": "covers/f228.jpg"
  },
  {
@@ -3903,6 +4587,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4ad13e491b32dfeaa922cf79cad76874",
   "cover": "covers/f229.jpg"
  },
  {
@@ -3919,6 +4606,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "U2-dokumentar",
+  "top": false,
+  "lent": false,
+  "coverId": "9b1aae8eaef5a7870bf09725173cb20e",
   "cover": "covers/f230.jpg"
  },
  {
@@ -3935,6 +4625,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3bbf3c7090ab1358f26e244e89c5cae1",
   "cover": "covers/f231.jpg"
  },
  {
@@ -3952,6 +4645,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a715ef40aed658deb60bd9b63f7fc567",
   "cover": "covers/f232.jpg"
  },
  {
@@ -3969,6 +4665,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2fa6bdb3a981629f7edd39ebae52c8ba",
   "cover": "covers/f233.jpg"
  },
  {
@@ -3986,6 +4685,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "390e11a6ad62d3da26c7d2cd264e7456",
   "cover": "covers/f234.jpg"
  },
  {
@@ -4002,6 +4704,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3422642b8a48eeafa3f8975277e64e47",
   "cover": "covers/f235.jpg"
  },
  {
@@ -4013,11 +4718,14 @@
   "genres": [
    "Komedie"
   ],
-  "imdb": 7.0,
+  "imdb": 7,
   "imdbID": "tt0113749",
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2f09f367b2a3240577f141e76c65b8b6",
   "cover": "covers/f236.jpg"
  },
  {
@@ -4034,6 +4742,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "abbbb8fb3d61ce66028e3064c05dd6d8",
   "cover": "covers/f237.jpg"
  },
  {
@@ -4050,6 +4761,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1df2d8adef92c6932a462ec44757a2e5",
   "cover": "covers/f238.jpg"
  },
  {
@@ -4066,6 +4780,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2f47f1ff5349a7f3f9a8fd889f084f56",
   "cover": "covers/f239.jpg"
  },
  {
@@ -4082,6 +4799,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "Boks: Bænken, Arven, Drabet",
+  "top": false,
+  "lent": false,
+  "coverId": "0238d509751d1793298db8294fe25d08",
   "cover": "covers/f240.jpg"
  },
  {
@@ -4094,11 +4814,14 @@
    "Action",
    "Drama"
   ],
-  "imdb": 7.0,
+  "imdb": 7,
   "imdbID": "tt0072308",
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c689debb8f2531ac3ca5cb4f87beb5fb",
   "cover": "covers/f241.jpg"
  },
  {
@@ -4116,6 +4839,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5ce6a0bf37249f8527e43ab178715243",
   "cover": "covers/f242.jpg"
  },
  {
@@ -4132,6 +4858,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "651eb7bd51982c44a73b62e10be0a5ff",
   "cover": "covers/f243.jpg"
  },
  {
@@ -4149,6 +4878,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4f304271605b78814540ab9e5304f972",
   "cover": "covers/f244.jpg"
  },
  {
@@ -4165,6 +4897,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7dc58f7634f3de8093c94af19809e338",
   "cover": "covers/f245.jpg"
  },
  {
@@ -4182,6 +4917,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "636fc7af3be8727474163b3fdd29001a",
   "cover": "covers/f246.jpg"
  },
  {
@@ -4198,6 +4936,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8204928dbba25774287dfa430a6e5ba2",
   "cover": "covers/f247.jpg"
  },
  {
@@ -4214,6 +4955,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1615564019b3ab36c62e2639581bcf57",
   "cover": "covers/f248.jpg"
  },
  {
@@ -4231,6 +4975,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": null,
   "cover": null
  },
  {
@@ -4247,6 +4994,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "33624f3fbddacb9370942957628bf330",
   "cover": "covers/f250.jpg"
  },
  {
@@ -4263,6 +5013,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "932258e02a9b62a1c16e4c05a4c2d819",
   "cover": "covers/f251.jpg"
  },
  {
@@ -4280,6 +5033,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "dcfb9e26e5ad592fa64cf1eebcf21425",
   "cover": "covers/f252.jpg"
  },
  {
@@ -4296,6 +5052,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4f03dcb6fd07747fa90b6f0e2451bae8",
   "cover": "covers/f253.jpg"
  },
  {
@@ -4313,6 +5072,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "741f7694ea139d31bf7ea84d0e066274",
   "cover": "covers/f254.jpg"
  },
  {
@@ -4329,6 +5091,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cd2407056a0ffb9beea1549e96a7cca0",
   "cover": "covers/f255.jpg"
  },
  {
@@ -4346,6 +5111,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3f02a130ce92b220754eb3e5c337e7b7",
   "cover": "covers/f256.jpg"
  },
  {
@@ -4363,6 +5131,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c9c418a6c5f5ae08595e5e8f2069d65d",
   "cover": "covers/f257.jpg"
  },
  {
@@ -4375,11 +5146,14 @@
    "Drama",
    "Krig"
   ],
-  "imdb": 9.0,
+  "imdb": 9,
   "imdbID": "tt0108052",
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0a81076ba060ff1c15ce981ce01a3aca",
   "cover": "covers/f258.jpg"
  },
  {
@@ -4397,6 +5171,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "02083c6cf8484fd823c4ac0708af2aa4",
   "cover": "covers/f259.jpg"
  },
  {
@@ -4414,6 +5191,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e6733093ba39db65ab133aa8a1c7d925",
   "cover": "covers/f260.jpg"
  },
  {
@@ -4431,6 +5211,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2d02c3b4cb31859c61c3e9a47215d944",
   "cover": "covers/f261.jpg"
  },
  {
@@ -4448,6 +5231,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "877d5bea89dd7046d95c83e8a4167afb",
   "cover": "covers/f262.jpg"
  },
  {
@@ -4465,6 +5251,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6ba18f4418d213b62eacbb831ea7a2ea",
   "cover": "covers/f263.jpg"
  },
  {
@@ -4482,6 +5271,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e23a1ba6afb00df02f2815e92096bf31",
   "cover": "covers/f264.jpg"
  },
  {
@@ -4499,6 +5291,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4e14199abde69d0278f47bd9080e7e66",
   "cover": "covers/f265.jpg"
  },
  {
@@ -4516,6 +5311,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0ec350eeda056a77ce3a4c5533f78c16",
   "cover": "covers/f266.jpg"
  },
  {
@@ -4533,6 +5331,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "46e463795aa537fe6d194178de5d5892",
   "cover": "covers/f267.jpg"
  },
  {
@@ -4550,6 +5351,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "25c9e18c63c35a1b502530efa35e550d",
   "cover": "covers/f268.jpg"
  },
  {
@@ -4567,6 +5371,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "05efeced0ca9e29f71264d33bc8bbe60",
   "cover": "covers/f269.jpg"
  },
  {
@@ -4584,6 +5391,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "18834bec715476ffcb5f4619f0eeaca0",
   "cover": "covers/f270.jpg"
  },
  {
@@ -4601,6 +5411,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "819398773c7b877e2a8dcf3949ec1656",
   "cover": "covers/f271.jpg"
  },
  {
@@ -4618,6 +5431,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "12d0e858af0e6737e7f3d241b6132096",
   "cover": "covers/f272.jpg"
  },
  {
@@ -4634,6 +5450,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b225b95ab4f4238990c2c26f7b17fb91",
   "cover": "covers/f273.jpg"
  },
  {
@@ -4651,6 +5470,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "adfb453b35b2a914b8578c0daffc7dc1",
   "cover": "covers/f274.jpg"
  },
  {
@@ -4668,6 +5490,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "06b845d927e1bc7cafb5ab64ae2b1fe6",
   "cover": "covers/f275.jpg"
  },
  {
@@ -4685,6 +5510,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d32d247e773e9805245a46116b7d4ff2",
   "cover": "covers/f276.jpg"
  },
  {
@@ -4702,6 +5530,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6ab12b7a2dd6a8bfcea87231301f597e",
   "cover": "covers/f277.jpg"
  },
  {
@@ -4718,6 +5549,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "42436ea2b67be0e500c165027ac17d98",
   "cover": "covers/f278.jpg"
  },
  {
@@ -4735,6 +5569,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6ef1c1367f13663697de2c4a5843daaa",
   "cover": "covers/f279.jpg"
  },
  {
@@ -4752,6 +5589,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "da28e9ec8c68c98723182cf06ee36266",
   "cover": "covers/f280.jpg"
  },
  {
@@ -4769,6 +5609,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "53f0c25722c33e8baed0e981a6cec015",
   "cover": "covers/f281.jpg"
  },
  {
@@ -4786,6 +5629,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5b4d49ee6718a12d9ae4dbf943dde248",
   "cover": "covers/f282.jpg"
  },
  {
@@ -4803,6 +5649,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2751904f182b653fd0552a202e7fbfdd",
   "cover": "covers/f283.jpg"
  },
  {
@@ -4819,6 +5668,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5753365d7059ca46ca63a5d2c61e73ab",
   "cover": "covers/f284.jpg"
  },
  {
@@ -4836,6 +5688,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9043af3022eb663ebb515d51fe68036b",
   "cover": "covers/f285.jpg"
  },
  {
@@ -4848,11 +5703,14 @@
    "Gys",
    "Sci-fi"
   ],
-  "imdb": 4.0,
+  "imdb": 4,
   "imdbID": "tt0084090",
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f901fd049b5a5fbddd7e4ecf04bffa7e",
   "cover": "covers/f286.jpg"
  },
  {
@@ -4869,6 +5727,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "31cbb0d996d12f5e3c01f354061627fc",
   "cover": "covers/f287.jpg"
  },
  {
@@ -4886,6 +5747,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "df18fb8bd2e86a35824aa40f0f3bf2a0",
   "cover": "covers/f288.jpg"
  },
  {
@@ -4904,6 +5768,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "553153e916743e8a0db3788ce34b6330",
   "cover": "covers/f289.jpg"
  },
  {
@@ -4921,6 +5788,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6bf3f21b84490545ce36acc0abdfad85",
   "cover": "covers/f290.jpg"
  },
  {
@@ -4937,6 +5807,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "609e83b6147bca9089e47c0f46c7cb75",
   "cover": "covers/f291.jpg"
  },
  {
@@ -4954,6 +5827,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "78da97014dce27823bd7eb82ac99f38c",
   "cover": "covers/f292.jpg"
  },
  {
@@ -4971,6 +5847,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d4ff99a011fc7869be64b90e105b45bc",
   "cover": "covers/f293.jpg"
  },
  {
@@ -4988,6 +5867,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3dfdfd2e7fb63ffc0d4990f0dca5099e",
   "cover": "covers/f294.jpg"
  },
  {
@@ -5005,6 +5887,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "19d072ddf761fcb2b1d49ab4081a5509",
   "cover": "covers/f295.jpg"
  },
  {
@@ -5021,6 +5906,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0d8247acf204b1e84d1ffa08fd54c286",
   "cover": "covers/f296.jpg"
  },
  {
@@ -5038,6 +5926,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "Har også DVD-udgave",
+  "top": false,
+  "lent": false,
+  "coverId": "d8503d1587deef5c47006b164e6545bf",
   "cover": "covers/f297.jpg"
  },
  {
@@ -5054,6 +5945,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "034d8587a619d3395cb002d7ef483a17",
   "cover": "covers/f298.jpg"
  },
  {
@@ -5071,6 +5965,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3546332b14b96b21a436bd04e7e58d7c",
   "cover": "covers/f299.jpg"
  },
  {
@@ -5088,6 +5985,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "fe33d0ba41452391f9f637ba0e6e19a5",
   "cover": "covers/f300.jpg"
  },
  {
@@ -5104,6 +6004,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "148050aefd1e1c4e73758757b92ed159",
   "cover": "covers/f301.jpg"
  },
  {
@@ -5120,6 +6023,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "af99529b049ffb260da68b5c1781795c",
   "cover": "covers/f302.jpg"
  },
  {
@@ -5137,6 +6043,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "dc447eb215dfacad88ed3a0527e3487e",
   "cover": "covers/f303.jpg"
  },
  {
@@ -5153,6 +6062,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4c788ddce22c953600722d84a88b01ec",
   "cover": "covers/f304.jpg"
  },
  {
@@ -5169,6 +6081,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0d521d08f6d1d2659ca15d1bdac2be93",
   "cover": "covers/f305.jpg"
  },
  {
@@ -5186,6 +6101,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f9b61d58869c1ea83922de1b40a8d9aa",
   "cover": "covers/f306.jpg"
  },
  {
@@ -5202,6 +6120,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "01deff24e26535a92a8030ad6e746d31",
   "cover": "covers/f307.jpg"
  },
  {
@@ -5219,6 +6140,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d84331f736fa9729a995dae571515702",
   "cover": "covers/f308.jpg"
  },
  {
@@ -5237,6 +6161,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d52fc4b4a4f8352f6d6c70f5ce9909c9",
   "cover": "covers/f309.jpg"
  },
  {
@@ -5254,6 +6181,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "43e65dc1e2a3c685a35a39ae1f727092",
   "cover": "covers/f310.jpg"
  },
  {
@@ -5272,6 +6202,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0707f3cc098abae1aa600e1e08417a56",
   "cover": "covers/f311.jpg"
  },
  {
@@ -5290,6 +6223,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "508d4a72a22f3520b8e00b7a7d75a611",
   "cover": "covers/f312.jpg"
  },
  {
@@ -5306,6 +6242,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f58db0fdd65aa8d5037eee0b7bc6c9b5",
   "cover": "covers/f313.jpg"
  },
  {
@@ -5323,6 +6262,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6f0402d9cee36f8c826cc8950ae1ac71",
   "cover": "covers/f314.jpg"
  },
  {
@@ -5339,6 +6281,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "fa8492433bdcda50aeda9302f79fc158",
   "cover": "covers/f315.jpg"
  },
  {
@@ -5355,6 +6300,9 @@
   "imdbSource": "imdb",
   "format": "VHS",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": null,
   "cover": null
  },
  {
@@ -5372,6 +6320,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "37621997aface08b34c86939047a56d8",
   "cover": "covers/f317.jpg"
  },
  {
@@ -5389,6 +6340,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "53912d7dabaa4540e4d430b26ccd2cdb",
   "cover": "covers/f318.jpg"
  },
  {
@@ -5406,6 +6360,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7474b23beef858a05783b3c772cedcd3",
   "cover": "covers/f319.jpg"
  },
  {
@@ -5423,6 +6380,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a350a8dc481938975989fc31a0094d63",
   "cover": "covers/f320.jpg"
  },
  {
@@ -5440,6 +6400,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5eeeae1c7bf96d80dfa095a6f3a9de7b",
   "cover": "covers/f321.jpg"
  },
  {
@@ -5457,6 +6420,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8f0685f4998469474f9b1caff179c0ce",
   "cover": "covers/f322.jpg"
  },
  {
@@ -5473,6 +6439,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8039a0c1103392e005e2ba310d0c455c",
   "cover": "covers/f323.jpg"
  },
  {
@@ -5490,6 +6459,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "16370b092631e3faa0e0613eb8ccec98",
   "cover": "covers/f324.jpg"
  },
  {
@@ -5507,6 +6479,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0e2f4522650f3c7a8a69a61740b226ee",
   "cover": "covers/f325.jpg"
  },
  {
@@ -5525,6 +6500,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "56e6c3fbb7cf78368417af8230d6f6ac",
   "cover": "covers/f326.jpg"
  },
  {
@@ -5537,11 +6515,14 @@
    "Gys",
    "Sci-fi"
   ],
-  "imdb": 6.0,
+  "imdb": 6,
   "imdbID": "tt0099740",
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5542a70edb554465dfc365f8bdd3e834",
   "cover": "covers/f327.jpg"
  },
  {
@@ -5553,11 +6534,14 @@
   "genres": [
    "Gys"
   ],
-  "imdb": 6.0,
+  "imdb": 6,
   "imdbID": "tt2450186",
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ae4576d109a8ad277f909f4a6570d4c7",
   "cover": "covers/f328.jpg"
  },
  {
@@ -5574,6 +6558,9 @@
   "imdbSource": "imdb",
   "format": "DVD",
   "note": "TV-afsnit af Masters of Horror",
+  "top": false,
+  "lent": false,
+  "coverId": "59f56ce2132b5ddab63e8be8f447abcb",
   "cover": "covers/f329.jpg"
  }
 ]

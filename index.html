@@ -89,6 +89,13 @@ textarea{min-height:140px}
 .gl label{display:flex;align-items:center;gap:6px;margin:0;font-weight:500;border:2px solid var(--line);border-radius:999px;padding:4px 10px;font-size:14px}
 .gl input{accent-color:var(--pink)}
 a{color:var(--cyan)}
+.top-b{position:absolute;bottom:8px;left:8px;font-size:15px;line-height:1;padding:3px 6px;border-radius:3px;background:var(--yel);color:#14062b;border:2px solid #14062b}
+.lent{position:absolute;top:38px;left:0;right:0;text-align:center;font:400 11px Bungee,sans-serif;background:var(--lime);color:#14062b;padding:3px 4px;transform:rotate(-6deg);border-block:2px solid #14062b}
+.chip.v{border-color:var(--yel);color:var(--yel)}.chip.v[aria-pressed=true]{background:var(--yel);color:#14062b;box-shadow:0 0 12px var(--yel)}
+.add.alt{background:var(--cyan)}
+.pick{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px;align-items:start}.pick h3{font:400 24px/1.15 Bungee,sans-serif;color:var(--yel);margin:0 0 8px}.pick p{margin:4px 0;color:var(--mute)}
+@media(max-width:560px){.pick{grid-template-columns:1fr}.pick .cov{max-width:200px}}
+.wl{display:grid;gap:8px}.wi{border:2px solid var(--line);border-radius:4px;padding:8px 12px}.wi b{display:block}.wi small{color:var(--mute)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -96,7 +103,7 @@ a{color:var(--cyan)}
 <header>
  <div class="wrap">
   <div class="top"><h1>Filmsamling</h1><div class="stats" id="stats"></div></div>
-  <div class="bar"><input type="search" id="q" placeholder="Søg efter titel, instruktør eller år" aria-label="Søg"></div>
+  <div class="bar"><input type="search" id="q" placeholder="Søg efter titel, instruktør eller år" aria-label="Søg"><button class="add alt" id="randBtn" type="button">🎲 Hvad skal vi se?</button><button class="add alt" id="wishBtn" type="button">Ønskeliste</button></div>
  </div>
 </header>
 <div class="filters">
@@ -105,6 +112,7 @@ a{color:var(--cyan)}
   <button class="chip" data-f="DVD" aria-pressed="false">DVD</button>
   <button class="chip" data-f="VHS" aria-pressed="false">VHS</button>
   <button class="chip" data-f="Blu-ray" aria-pressed="false">Blu-ray</button>
+  <button class="chip v" data-v="top" aria-pressed="false">★ Mine anbefalinger</button>
   <select id="sort" aria-label="Sortér">
    <option value="title">Titel A–Å</option><option value="imdb">Bedste IMDb først</option><option value="imdbAsc">Dårligste IMDb først</option>
    <option value="year">Nyeste først</option><option value="yearAsc">Ældste først</option>
@@ -122,6 +130,14 @@ a{color:var(--cyan)}
  <button class="more" id="more" hidden>Vis flere</button>
  <p class="note">IMDb-tal og covers fra IMDb via OMDb. * betyder at tallet ikke er slået op endnu.</p>
 </main>
+<dialog id="pickDlg">
+ <div class="dh"><h2>Aftenens film</h2><button class="x" data-close aria-label="Luk">×</button></div>
+ <div class="db"><div class="pick" id="pickBody"></div><div class="acts"><button type="button" class="btn" id="pickAgain">🎲 Træk en ny</button></div></div>
+</dialog>
+<dialog id="wishDlg">
+ <div class="dh"><h2>Ønskeliste</h2><button class="x" data-close aria-label="Luk">×</button></div>
+ <div class="db"><div class="wl" id="wList"></div></div>
+</dialog>
 <dialog id="detDlg">
  <div class="dh"><h2 id="dTitle">Film</h2><button class="x" data-close aria-label="Luk">×</button></div>
  <div class="db det"><div><div class="cov" id="dCov"></div></div><div id="dInfo"></div></div>
@@ -133,17 +149,18 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const PH=["#3a2f5b","#1f5f5b","#6b2d1f","#2b4a6f","#5b4a1f","#4a1f4a","#244d2c","#6f2b46"];
 const hash=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)};
-let films=[],fmt="alle",genre=null,shown=120;
+let films=[],wish=[],fmt="alle",genre=null,shown=120,view=null,pickId=null;
 const fmtCls=f=>f.format==="VHS"?"vhs":f.format==="Blu-ray"?"br":"dvd";
 function cover(f){
  const r=f.imdb!=null?`<span class="rt${f.imdbSource==="imdb"?"":" g"}">${esc(Number(f.imdb).toFixed(1))}</span>`:"";
  const t=`<span class="fmt ${fmtCls(f)}">${esc(f.format)}</span>`;
- if(f.cover)return `<img loading="lazy" alt="" src="${esc(f.cover)}">${t}${r}`;
- return `<div class="ph" style="background:${PH[hash(f.title||"")%PH.length]}">${esc(f.title)}<small>${esc(f.year||"")}</small></div>${t}${r}`;
+ const x=(f.top?`<span class="top-b" title="Anbefalet">★</span>`:"")+(f.lent?`<span class="lent">Udlånt</span>`:"");
+ if(f.cover)return `<img loading="lazy" alt="" src="${esc(f.cover)}">${t}${r}${x}`;
+ return `<div class="ph" style="background:${PH[hash(f.title||"")%PH.length]}">${esc(f.title)}<small>${esc(f.year||"")}</small></div>${t}${r}${x}`;
 }
 function list(){
  const q=$("q").value.trim().toLowerCase(),min=+$("minr").value,s=$("sort").value;
- const a=films.filter(f=>(fmt==="alle"||f.format===fmt)&&(!genre||f.genres.includes(genre))&&(!min||(f.imdb||0)>=min)
+ const a=films.filter(f=>(fmt==="alle"||f.format===fmt)&&(view!=="top"||f.top)&&(!genre||f.genres.includes(genre))&&(!min||(f.imdb||0)>=min)
   &&(!q||[f.title,f.englishTitle,f.director,f.year].join(" ").toLowerCase().includes(q)));
  const by={title:(x,y)=>(x.title||"").localeCompare(y.title||"","da"),imdb:(x,y)=>(y.imdb??-1)-(x.imdb??-1),imdbAsc:(x,y)=>(x.imdb??99)-(y.imdb??99),year:(x,y)=>(y.year||0)-(x.year||0),yearAsc:(x,y)=>(x.year||9999)-(y.year||9999)};
  return a.sort(by[s]);
@@ -165,12 +182,22 @@ $("sort").addEventListener("change",render);$("minr").addEventListener("change",
 $("more").addEventListener("click",()=>{shown+=120;render()});
 document.querySelectorAll("[data-f]").forEach(b=>b.addEventListener("click",()=>{fmt=b.dataset.f;document.querySelectorAll("[data-f]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()}));
 $("genres").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;genre=b.dataset.g||null;render()});
-document.querySelector("[data-close]").addEventListener("click",()=>$("detDlg").close());
+document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",()=>b.closest("dialog").close()));
+document.querySelectorAll("[data-v]").forEach(b=>b.addEventListener("click",()=>{view=view===b.dataset.v?null:b.dataset.v;b.setAttribute("aria-pressed",view===b.dataset.v);shown=120;render()}));
+function pick(){let all=list().filter(f=>!f.lent);if(all.length>1)all=all.filter(f=>f.id!==pickId);
+ if(!all.length){$("pickBody").innerHTML="<p>Ingen film passer til dine filtre. Fjern et filter og prøv igen.</p>";return}
+ const f=all[Math.floor(Math.random()*all.length)];pickId=f.id;
+ $("pickBody").innerHTML=`<div class="cov">${cover(f)}</div><div><h3>${esc(f.title)}</h3><p>${esc([f.year,f.director].filter(Boolean).join(" · "))}</p><p>${esc(f.genres.join(", "))}</p><p>${f.imdb!=null?"IMDb "+esc(Number(f.imdb).toFixed(1)):""}</p>${/^tt\d+$/.test(f.imdbID||"")?`<p><a href="https://www.imdb.com/title/${f.imdbID}/">Se filmen på IMDb</a></p>`:""}<p style="margin-top:14px;font-size:13px">Trukket blandt ${all.length} film, der passer til dine filtre.</p></div>`}
+$("randBtn").addEventListener("click",()=>{pickId=null;pick();$("pickDlg").showModal()});
+$("pickAgain").addEventListener("click",pick);
+$("wishBtn").addEventListener("click",()=>{const L=[...wish].sort((a,b)=>(a.title||"").localeCompare(b.title||"","da"));
+ $("wList").innerHTML=L.length?L.map(w=>`<div class="wi"><b>${esc(w.title)}${w.year?" ("+esc(w.year)+")":""}</b>${w.note?`<small>${esc(w.note)}</small>`:""}</div>`).join(""):`<p class="status">Ønskelisten er tom.</p>`;$("wishDlg").showModal()});
 $("grid").addEventListener("click",e=>{const b=e.target.closest(".film");if(!b)return;const f=films.find(x=>x.id===b.dataset.id);if(!f)return;
  $("dTitle").textContent=f.title;$("dCov").innerHTML=cover(f);
- const rows=[["Engelsk titel",f.englishTitle!==f.title?f.englishTitle:""],["År",f.year],["Instruktør",f.director],["Genrer",f.genres.join(", ")],["IMDb",f.imdb!=null?Number(f.imdb).toFixed(1):""],["Format",f.format],["Note",f.note]].filter(r=>r[1]);
- $("dInfo").innerHTML=rows.map(([k,v])=>`<p><b>${k}:</b> ${esc(v)}</p>`).join("")+(/^tt\d+$/.test(f.imdbID||"")?`<p><a href="https://www.imdb.com/title/${f.imdbID}/">Se filmen på IMDb</a></p>`:"");
+ const rows=[["Engelsk titel",f.englishTitle!==f.title?f.englishTitle:""],["År",f.year],["Instruktør",f.director],["Genrer",f.genres.join(", ")],["IMDb",f.imdb!=null?Number(f.imdb).toFixed(1):""],["Format",f.format],["Note",f.note],["Status",f.lent?"Udlånt lige nu":""],["",f.top?"★ På mine anbefalinger":""]].filter(r=>r[1]);
+ $("dInfo").innerHTML=rows.map(([k,v])=>k?`<p><b>${k}:</b> ${esc(v)}</p>`:`<p><b>${esc(v)}</b></p>`).join("")+(/^tt\d+$/.test(f.imdbID||"")?`<p><a href="https://www.imdb.com/title/${f.imdbID}/">Se filmen på IMDb</a></p>`:"");
  $("detDlg").showModal()});
+fetch("wishlist.json").then(r=>r.ok?r.json():[]).then(d=>wish=d).catch(()=>{});
 fetch("films.json").then(r=>r.json()).then(d=>{films=d.map(f=>({...f,genres:f.genres||[]}));render()}).catch(()=>{$("empty").hidden=false;$("empty").textContent="Kunne ikke hente samlingen."});
 }
 </script>
