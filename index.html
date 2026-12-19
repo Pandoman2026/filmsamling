@@ -106,7 +106,7 @@ a{color:var(--cyan)}
   <button class="chip" data-f="VHS" aria-pressed="false">VHS</button>
   <button class="chip" data-f="Blu-ray" aria-pressed="false">Blu-ray</button>
   <select id="sort" aria-label="Sortér">
-   <option value="title">Titel A–Å</option><option value="imdb">Højeste IMDb</option>
+   <option value="title">Titel A–Å</option><option value="imdb">Bedste IMDb først</option><option value="imdbAsc">Dårligste IMDb først</option>
    <option value="year">Nyeste først</option><option value="yearAsc">Ældste først</option>
   </select>
   <select id="minr" aria-label="Mindste bedømmelse">
@@ -145,7 +145,7 @@ function list(){
  const q=$("q").value.trim().toLowerCase(),min=+$("minr").value,s=$("sort").value;
  const a=films.filter(f=>(fmt==="alle"||f.format===fmt)&&(!genre||f.genres.includes(genre))&&(!min||(f.imdb||0)>=min)
   &&(!q||[f.title,f.englishTitle,f.director,f.year].join(" ").toLowerCase().includes(q)));
- const by={title:(x,y)=>(x.title||"").localeCompare(y.title||"","da"),imdb:(x,y)=>(y.imdb||0)-(x.imdb||0),year:(x,y)=>(y.year||0)-(x.year||0),yearAsc:(x,y)=>(x.year||9999)-(y.year||9999)};
+ const by={title:(x,y)=>(x.title||"").localeCompare(y.title||"","da"),imdb:(x,y)=>(y.imdb??-1)-(x.imdb??-1),imdbAsc:(x,y)=>(x.imdb??99)-(y.imdb??99),year:(x,y)=>(y.year||0)-(x.year||0),yearAsc:(x,y)=>(x.year||9999)-(y.year||9999)};
  return a.sort(by[s]);
 }
 function render(){
