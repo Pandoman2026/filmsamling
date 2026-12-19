@@ -69,7 +69,7 @@
   "imdbID": "tt0083972",
   "imdbSource": "imdb",
   "format": "VHS",
-  "note": "",
+  "note": "Har også Blu-ray (Friday the 13th 1-8 boks)",
   "top": false,
   "lent": false,
   "coverId": "f9ffcb127f6e93eda4b2fa56986c78e7",
@@ -88,7 +88,7 @@
   "imdbID": "tt0087298",
   "imdbSource": "imdb",
   "format": "VHS",
-  "note": "",
+  "note": "Har også Blu-ray (Friday the 13th 1-8 boks)",
   "top": false,
   "lent": false,
   "coverId": "2dcc47deec1532f763bd9649e531f3cc",
@@ -107,7 +107,7 @@
   "imdbID": "tt0095179",
   "imdbSource": "imdb",
   "format": "VHS",
-  "note": "",
+  "note": "Har også Blu-ray (Friday the 13th 1-8 boks)",
   "top": false,
   "lent": false,
   "coverId": "0059829ec0aba02197bb70d05925569f",
@@ -2817,7 +2817,7 @@
   "imdbID": "tt0059646",
   "imdbSource": "imdb",
   "format": "DVD",
-  "note": "",
+  "note": "Har også udgave med dansk titel Chok",
   "top": false,
   "lent": false,
   "coverId": "8a797ef4a41a7e4011831411af493a68",
@@ -6644,26 +6644,6 @@
   "cover": "covers/f333.jpg"
  },
  {
-  "id": "f334",
-  "title": "Skyggen",
-  "englishTitle": "Skyggen",
-  "year": 1998,
-  "director": null,
-  "genres": [
-   "Thriller",
-   "Sci-fi"
-  ],
-  "imdb": null,
-  "imdbID": null,
-  "imdbSource": "anslået",
-  "format": "DVD",
-  "note": "",
-  "top": false,
-  "lent": false,
-  "coverId": null,
-  "cover": null
- },
- {
   "id": "f335",
   "title": "Death and the Maiden",
   "englishTitle": "Death and the Maiden",
@@ -9149,7 +9129,7 @@
   "imdbID": "tt1139328",
   "imdbSource": "imdb",
   "format": "DVD",
-  "note": "",
+  "note": "Dansk titel: Skyggen",
   "top": false,
   "lent": false,
   "coverId": "b6a58be5c9f57957220906719c2a903a",
@@ -12554,5 +12534,497 @@
   "lent": false,
   "coverId": null,
   "cover": null
+ },
+ {
+  "id": "f632",
+  "title": "Revenge",
+  "englishTitle": "Revenge",
+  "year": 1990,
+  "director": "Tony Scott",
+  "genres": [
+   "Thriller",
+   "Romantik"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0100485",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c7dad2ea3215b907b9e2d6e3e857b2be",
+  "cover": "covers/f632.jpg"
+ },
+ {
+  "id": "f633",
+  "title": "Crash",
+  "englishTitle": "Crash",
+  "year": 2005,
+  "director": "Paul Haggis",
+  "genres": [
+   "Drama",
+   "Krimi"
+  ],
+  "imdb": 7.7,
+  "imdbID": "tt0375679",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cb4e65c17832a9ed0e9b5e63242a8322",
+  "cover": "covers/f633.jpg"
+ },
+ {
+  "id": "f634",
+  "title": "Invasion of the Body Snatchers",
+  "englishTitle": "Invasion of the Body Snatchers",
+  "year": 1978,
+  "director": "Philip Kaufman",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0077745",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ce27f44b471e42202b5fa1c1643344c4",
+  "cover": "covers/f634.jpg"
+ },
+ {
+  "id": "f635",
+  "title": "Dawn of the Dead",
+  "englishTitle": "Dawn of the Dead",
+  "year": 2004,
+  "director": "Zack Snyder",
+  "genres": [
+   "Gys",
+   "Action"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt0363547",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "fe88555cfe0adcc367926983be331069",
+  "cover": "covers/f635.jpg"
+ },
+ {
+  "id": "f636",
+  "title": "Black Christmas",
+  "englishTitle": "Black Christmas",
+  "year": 1974,
+  "director": "Bob Clark",
+  "genres": [
+   "Gys",
+   "Mysterie"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0071222",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9087abc80e1f83bea3cbd67deee6aa04",
+  "cover": "covers/f636.jpg"
+ },
+ {
+  "id": "f637",
+  "title": "The Last House on the Left",
+  "englishTitle": "The Last House on the Left",
+  "year": 1972,
+  "director": "Wes Craven",
+  "genres": [
+   "Gys",
+   "Thriller"
+  ],
+  "imdb": 5.8,
+  "imdbID": "tt0068833",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7f89f76c01579840c3c409ed831f5f0e",
+  "cover": "covers/f637.jpg"
+ },
+ {
+  "id": "f638",
+  "title": "Lord of the Flies",
+  "englishTitle": "Lord of the Flies",
+  "year": 1990,
+  "director": "Harry Hook",
+  "genres": [
+   "Drama",
+   "Eventyr"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0100054",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5a9d2e491e519b319059f546041f7796",
+  "cover": "covers/f638.jpg"
+ },
+ {
+  "id": "f639",
+  "title": "Piranha 3D",
+  "englishTitle": "Piranha 3D",
+  "year": 2010,
+  "director": "Alexandre Aja",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 5.5,
+  "imdbID": "tt0464154",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "84d9070f4bf227b56065cf6f3da3f10b",
+  "cover": "covers/f639.jpg"
+ },
+ {
+  "id": "f640",
+  "title": "Halloween",
+  "englishTitle": "Halloween",
+  "year": 2007,
+  "director": "Rob Zombie",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt0373883",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Rob Zombie-versionen",
+  "top": false,
+  "lent": false,
+  "coverId": "dac7148e27d89d373da91f19b424f1b1",
+  "cover": "covers/f640.jpg"
+ },
+ {
+  "id": "f641",
+  "title": "Halloween 4: The Return of Michael Myers",
+  "englishTitle": "Halloween 4: The Return of Michael Myers",
+  "year": 1988,
+  "director": "Dwight H. Little",
+  "genres": [
+   "Gys",
+   "Thriller"
+  ],
+  "imdb": 5.8,
+  "imdbID": "tt0095271",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9c73359c37e6805c62f8effd3310cfe9",
+  "cover": "covers/f641.jpg"
+ },
+ {
+  "id": "f642",
+  "title": "Death Race 2000",
+  "englishTitle": "Death Race 2000",
+  "year": 1975,
+  "director": "Paul Bartel",
+  "genres": [
+   "Action",
+   "Sci-fi",
+   "Komedie"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0072856",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d29be4f37bed7618571bd43102c049be",
+  "cover": "covers/f642.jpg"
+ },
+ {
+  "id": "f643",
+  "title": "House",
+  "englishTitle": "House",
+  "year": 1986,
+  "director": "Steve Miner",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt0091223",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: House I-IV",
+  "top": false,
+  "lent": false,
+  "coverId": "3b90be2f78b4f427bad04870010cc43f",
+  "cover": "covers/f643.jpg"
+ },
+ {
+  "id": "f644",
+  "title": "House II: The Second Story",
+  "englishTitle": "House II: The Second Story",
+  "year": 1987,
+  "director": "Ethan Wiley",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 5.4,
+  "imdbID": "tt0093220",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: House I-IV",
+  "top": false,
+  "lent": false,
+  "coverId": "38f340cb6924e50c8f804f5cc4e95a91",
+  "cover": "covers/f644.jpg"
+ },
+ {
+  "id": "f645",
+  "title": "House III: The Horror Show",
+  "englishTitle": "House III: The Horror Show",
+  "year": 1989,
+  "director": "James Isaac, David Blyth",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 5.2,
+  "imdbID": "tt0097527",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: House I-IV",
+  "top": false,
+  "lent": false,
+  "coverId": "c1eec319b5ff1828967a7cccb393c52c",
+  "cover": "covers/f645.jpg"
+ },
+ {
+  "id": "f646",
+  "title": "House IV",
+  "englishTitle": "House IV",
+  "year": 1992,
+  "director": "Lewis Abernathy",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 3.9,
+  "imdbID": "tt0104449",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: House I-IV",
+  "top": false,
+  "lent": false,
+  "coverId": "d7401fcc0d0a87d0547200a08a0cc3a7",
+  "cover": "covers/f646.jpg"
+ },
+ {
+  "id": "f647",
+  "title": "Zombie Flesh Eaters",
+  "englishTitle": "Zombie Flesh Eaters",
+  "year": 1979,
+  "director": "Lucio Fulci",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0080057",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Lucio Fulci",
+  "top": false,
+  "lent": false,
+  "coverId": "44605fe5c932102106d0e88fddc74648",
+  "cover": "covers/f647.jpg"
+ },
+ {
+  "id": "f648",
+  "title": "Leg med døden",
+  "englishTitle": "Flatliners",
+  "year": 1990,
+  "director": "Joel Schumacher",
+  "genres": [
+   "Thriller",
+   "Sci-fi",
+   "Drama"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0099582",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b1aa2fe7dcf7a7d2b12d3c5fe9813120",
+  "cover": "covers/f648.jpg"
+ },
+ {
+  "id": "f649",
+  "title": "En fremmed flytter ind",
+  "englishTitle": "Pacific Heights",
+  "year": 1990,
+  "director": "John Schlesinger",
+  "genres": [
+   "Thriller"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0100318",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Tysk udgave: Fremde Schatten",
+  "top": false,
+  "lent": false,
+  "coverId": "fe7a293c207cf834e7e1af3bf23a7e65",
+  "cover": "covers/f649.jpg"
+ },
+ {
+  "id": "f650",
+  "title": "Rocket Brothers",
+  "englishTitle": "Rocket Brothers",
+  "year": 2003,
+  "director": "Kasper Torsting",
+  "genres": [
+   "Dokumentar"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0386752",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Om bandet Kashmir",
+  "top": false,
+  "lent": false,
+  "coverId": "fac8d8c74c37228b0887bc2fdb60a7a3",
+  "cover": "covers/f650.jpg"
+ },
+ {
+  "id": "f651",
+  "title": "He-Man and She-Ra: A Christmas Special",
+  "englishTitle": "He-Man and She-Ra: A Christmas Special",
+  "year": 1985,
+  "director": "Bill Reed, Ernie Schmidt",
+  "genres": [
+   "Animation",
+   "Børn",
+   "Familie"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0276016",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f5dc19463796449bdfcc368771e55e0b",
+  "cover": "covers/f651.jpg"
+ },
+ {
+  "id": "f652",
+  "title": "Friday the 13th",
+  "englishTitle": "Friday the 13th",
+  "year": 1980,
+  "director": "Sean S. Cunningham",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt0080761",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "Boks: Friday the 13th 1-8",
+  "top": false,
+  "lent": false,
+  "coverId": "4a82004d0a98225a22c200416c4b9eb0",
+  "cover": "covers/f652.jpg"
+ },
+ {
+  "id": "f653",
+  "title": "Friday the 13th: Part 2",
+  "englishTitle": "Friday the 13th: Part 2",
+  "year": 1981,
+  "director": "Steve Miner",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt0082418",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "Boks: Friday the 13th 1-8",
+  "top": false,
+  "lent": false,
+  "coverId": "57c3d03d6923137e21562891bcc65399",
+  "cover": "covers/f653.jpg"
+ },
+ {
+  "id": "f654",
+  "title": "Friday the 13th: A New Beginning",
+  "englishTitle": "Friday the 13th: A New Beginning",
+  "year": 1985,
+  "director": "Danny Steinmann",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 4.8,
+  "imdbID": "tt0089173",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "Boks: Friday the 13th 1-8",
+  "top": false,
+  "lent": false,
+  "coverId": "d13fe5279cd7353856db96abe3b3153c",
+  "cover": "covers/f654.jpg"
+ },
+ {
+  "id": "f655",
+  "title": "Friday the 13th Part VI: Jason Lives",
+  "englishTitle": "Friday the 13th Part VI: Jason Lives",
+  "year": 1986,
+  "director": "Tom McLoughlin",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6,
+  "imdbID": "tt0091080",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "Boks: Friday the 13th 1-8",
+  "top": false,
+  "lent": false,
+  "coverId": "c662f3014596ebf3b941566fcb898337",
+  "cover": "covers/f655.jpg"
+ },
+ {
+  "id": "f656",
+  "title": "Friday the 13th Part VIII: Jason Takes Manhattan",
+  "englishTitle": "Friday the 13th Part VIII: Jason Takes Manhattan",
+  "year": 1989,
+  "director": "Rob Hedden",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 4.5,
+  "imdbID": "tt0097388",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "Boks: Friday the 13th 1-8",
+  "top": false,
+  "lent": false,
+  "coverId": "20263ed020028407d0e70aa48f8d9f55",
+  "cover": "covers/f656.jpg"
  }
 ]
