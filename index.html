@@ -96,6 +96,26 @@ a{color:var(--cyan)}
 .pick{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px;align-items:start}.pick h3{font:400 24px/1.15 Bungee,sans-serif;color:var(--yel);margin:0 0 8px}.pick p{margin:4px 0;color:var(--mute)}
 @media(max-width:560px){.pick{grid-template-columns:1fr}.pick .cov{max-width:200px}}
 .wl{display:grid;gap:8px}.wi{border:2px solid var(--line);border-radius:4px;padding:8px 12px}.wi b{display:block}.wi small{color:var(--mute)}
+.totop{position:fixed;right:14px;bottom:16px;z-index:40;min-height:48px;padding:0 16px;border-radius:999px;border:3px solid #14062b;background:var(--yel);color:#14062b;font:400 14px Bungee,sans-serif;box-shadow:3px 3px 0 var(--pink)}
+@media(max-width:700px){
+ .top{padding:20px 0 14px;gap:12px}
+ h1{font-size:34px}
+ .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;width:100%}
+ .stat{padding:6px 6px;box-shadow:2px 2px 0 var(--yel);border-width:2px}
+ .stat b{font-size:20px}.stat span{font-size:11px;line-height:1.2;display:block}
+ .bar{gap:8px;padding-bottom:16px}
+ .bar input[type=search]{flex:1 1 100%;min-height:44px}
+ .add{flex:1 1 0;min-height:44px;padding:0 8px;font-size:12px;box-shadow:3px 3px 0 #14062b}
+ .filters{position:static;box-shadow:none}
+ .filters .wrap{flex-wrap:nowrap;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+ .filters .wrap::-webkit-scrollbar,.genres::-webkit-scrollbar{display:none}
+ .filters .chip,.filters select{flex:none;min-height:38px;font-size:14px}
+ .count{flex:none;margin-left:4px;white-space:nowrap}
+ .genres{flex-wrap:nowrap!important;overflow-x:auto;padding:0 20px 10px!important;scrollbar-width:none}
+ .genres .chip{flex:none}
+ main{padding:18px 14px 80px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -144,6 +164,9 @@ a{color:var(--cyan)}
 </dialog>
 <script>
 {
+const tt=document.createElement("button");tt.type="button";tt.className="totop";tt.hidden=true;tt.textContent="↑ Filtre";tt.addEventListener("click",()=>scrollTo({top:0,behavior:"smooth"}));document.body.appendChild(tt);
+addEventListener("scroll",()=>{tt.hidden=scrollY<600},{passive:true});
+
 const GENRES=["Action","Eventyr","Animation","Børn","Komedie","Krimi","Dokumentar","Drama","Familie","Fantasy","Gys","Krig","Musical","Mysterie","Romantik","Sci-fi","Thriller","Western"];
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
