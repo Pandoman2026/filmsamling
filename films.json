@@ -5255,5 +5255,106 @@
   "format": "VHS",
   "note": "",
   "cover": "covers/f310.jpg"
+ },
+ {
+  "id": "f311",
+  "title": "Beowulf",
+  "englishTitle": "Beowulf",
+  "year": 1999,
+  "director": "Graham Baker",
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Sci-fi"
+  ],
+  "imdb": 4.1,
+  "imdbID": "tt0120604",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f311.jpg"
+ },
+ {
+  "id": "f312",
+  "title": "Beowulf",
+  "englishTitle": "Beowulf",
+  "year": 2007,
+  "director": "Robert Zemeckis",
+  "genres": [
+   "Animation",
+   "Fantasy",
+   "Eventyr"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt0442933",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f312.jpg"
+ },
+ {
+  "id": "f313",
+  "title": "Night of the Living Dead",
+  "englishTitle": "Night of the Living Dead",
+  "year": 1968,
+  "director": "George A. Romero",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 7.8,
+  "imdbID": "tt0063350",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "cover": "covers/f313.jpg"
+ },
+ {
+  "id": "f314",
+  "title": "Cat People",
+  "englishTitle": "Cat People",
+  "year": 1982,
+  "director": "Paul Schrader",
+  "genres": [
+   "Gys",
+   "Fantasy"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0083722",
+  "imdbSource": "imdb",
+  "format": "VHS",
+  "note": "",
+  "cover": "covers/f314.jpg"
+ },
+ {
+  "id": "f315",
+  "title": "Dracula",
+  "englishTitle": "Dracula",
+  "year": 1931,
+  "director": "Tod Browning, Karl Freund",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0021814",
+  "imdbSource": "imdb",
+  "format": "VHS",
+  "note": "",
+  "cover": "covers/f315.jpg"
+ },
+ {
+  "id": "f316",
+  "title": "The Uninvited",
+  "englishTitle": "The Uninvited",
+  "year": 1987,
+  "director": "Greydon Clark",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 4.3,
+  "imdbID": "tt0096341",
+  "imdbSource": "imdb",
+  "format": "VHS",
+  "note": "",
+  "cover": null
  }
 ]
