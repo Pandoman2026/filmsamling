@@ -13445,5 +13445,26 @@
   "lent": false,
   "coverId": null,
   "cover": null
+ },
+ {
+  "id": "f679",
+  "title": "Cool as Ice",
+  "englishTitle": "Cool as Ice",
+  "year": 1991,
+  "director": "David Kellogg",
+  "genres": [
+   "Drama",
+   "Romantik",
+   "Musical"
+  ],
+  "imdb": 3.0,
+  "imdbID": "tt0101615",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "Har også DVD-udgave",
+  "top": false,
+  "lent": false,
+  "coverId": "30dd53fe8e1749a6ab7bd7f577a833d7",
+  "cover": "covers/f679.jpg"
  }
 ]
