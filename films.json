@@ -13047,5 +13047,404 @@
   "lent": false,
   "coverId": "181fcc5a245ef26d3880d8b27cbb4daf",
   "cover": "covers/f657.jpg"
+ },
+ {
+  "id": "f658",
+  "title": "The Usual Suspects",
+  "englishTitle": "The Usual Suspects",
+  "year": 1995,
+  "director": "Bryan Singer",
+  "genres": [
+   "Krimi",
+   "Thriller",
+   "Mysterie"
+  ],
+  "imdb": 8.5,
+  "imdbID": "tt0114814",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": true,
+  "coverId": "f9af6ac9d664e6fe5985f60c3c2b3211",
+  "cover": "covers/f658.jpg"
+ },
+ {
+  "id": "f659",
+  "title": "Hot Fuzz",
+  "englishTitle": "Hot Fuzz",
+  "year": 2007,
+  "director": "Edgar Wright",
+  "genres": [
+   "Komedie",
+   "Action",
+   "Krimi"
+  ],
+  "imdb": 7.8,
+  "imdbID": "tt0425112",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": true,
+  "coverId": "be9337e129537230f0021b62fcdc92c4",
+  "cover": "covers/f659.jpg"
+ },
+ {
+  "id": "f660",
+  "title": "The 'Burbs",
+  "englishTitle": "The 'Burbs",
+  "year": 1989,
+  "director": "Joe Dante",
+  "genres": [
+   "Komedie",
+   "Gys"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0096734",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": true,
+  "coverId": "379165b61326946520471b8a3530b6ae",
+  "cover": "covers/f660.jpg"
+ },
+ {
+  "id": "f661",
+  "title": "Kickboxer 2: The Road Back",
+  "englishTitle": "Kickboxer 2: The Road Back",
+  "year": 1991,
+  "director": "Albert Pyun",
+  "genres": [
+   "Action"
+  ],
+  "imdb": 4.6,
+  "imdbID": "tt0102202",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "480d41fd5d1be9b4e3bdf0ddf2ba0ad0",
+  "cover": "covers/f661.jpg"
+ },
+ {
+  "id": "f662",
+  "title": "Kickboxer 3: The Art of War",
+  "englishTitle": "Kickboxer 3: The Art of War",
+  "year": 1992,
+  "director": "Rick King",
+  "genres": [
+   "Action"
+  ],
+  "imdb": 4.3,
+  "imdbID": "tt0104609",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "30be475a9cf21e64031e6a14bcd98a64",
+  "cover": "covers/f662.jpg"
+ },
+ {
+  "id": "f663",
+  "title": "Kickboxer 4: The Aggressor",
+  "englishTitle": "Kickboxer 4: The Aggressor",
+  "year": 1994,
+  "director": "Albert Pyun",
+  "genres": [
+   "Action"
+  ],
+  "imdb": 4.1,
+  "imdbID": "tt0110255",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0123cb65a991ddac4c19444f72092874",
+  "cover": "covers/f663.jpg"
+ },
+ {
+  "id": "f664",
+  "title": "Blinkende lygter",
+  "englishTitle": "Flickering Lights",
+  "year": 2000,
+  "director": "Anders Thomas Jensen",
+  "genres": [
+   "Komedie",
+   "Krimi"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt0236027",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e00385e1a179a45ba4b5529b67407ca5",
+  "cover": "covers/f664.jpg"
+ },
+ {
+  "id": "f665",
+  "title": "Oldboy",
+  "englishTitle": "Oldboy",
+  "year": 2003,
+  "director": "Park Chan-wook",
+  "genres": [
+   "Thriller",
+   "Mysterie",
+   "Drama"
+  ],
+  "imdb": 8.3,
+  "imdbID": "tt0364569",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7506c605729d70a9e0f044327bb4ccfa",
+  "cover": "covers/f665.jpg"
+ },
+ {
+  "id": "f666",
+  "title": "Magic",
+  "englishTitle": "Magic",
+  "year": 1978,
+  "director": "Richard Attenborough",
+  "genres": [
+   "Gys",
+   "Thriller",
+   "Drama"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0077889",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "36cc4ce6268a38cdcc3009e437019b33",
+  "cover": "covers/f666.jpg"
+ },
+ {
+  "id": "f667",
+  "title": "Riddick",
+  "englishTitle": "Riddick",
+  "year": 2013,
+  "director": "David Twohy",
+  "genres": [
+   "Sci-fi",
+   "Action",
+   "Thriller"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt1411250",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "af8d61b00fbaf58b2942bd4601bf6e3f",
+  "cover": "covers/f667.jpg"
+ },
+ {
+  "id": "f668",
+  "title": "Wolf Creek",
+  "englishTitle": "Wolf Creek",
+  "year": 2005,
+  "director": "Greg McLean",
+  "genres": [
+   "Gys",
+   "Thriller"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0416315",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3581db28ff115038c9ee6cf4ca947115",
+  "cover": "covers/f668.jpg"
+ },
+ {
+  "id": "f669",
+  "title": "Frantic",
+  "englishTitle": "Frantic",
+  "year": 1988,
+  "director": "Roman Polanski",
+  "genres": [
+   "Thriller",
+   "Mysterie"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0095174",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ff40fb424c725f88f092f987c5bef7ec",
+  "cover": "covers/f669.jpg"
+ },
+ {
+  "id": "f670",
+  "title": "The Room",
+  "englishTitle": "The Room",
+  "year": 2003,
+  "director": "Tommy Wiseau",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 3.6,
+  "imdbID": "tt0368226",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e3b790ea19ae7649477d7339e14bfcbb",
+  "cover": "covers/f670.jpg"
+ },
+ {
+  "id": "f671",
+  "title": "Chairman of the Board",
+  "englishTitle": "Chairman of the Board",
+  "year": 1997,
+  "director": "Alex Zamm",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 2.3,
+  "imdbID": "tt0118836",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e986d1acf5fdd9f97ad6941b97f1eb01",
+  "cover": "covers/f671.jpg"
+ },
+ {
+  "id": "f672",
+  "title": "Nick Fury: Agent of Shield",
+  "englishTitle": "Nick Fury: Agent of Shield",
+  "year": 1998,
+  "director": "Rod Hardy",
+  "genres": [
+   "Action",
+   "Sci-fi"
+  ],
+  "imdb": 3.7,
+  "imdbID": "tt0119781",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d3a003c09265afd58b29540c4ea48325",
+  "cover": "covers/f672.jpg"
+ },
+ {
+  "id": "f673",
+  "title": "Maniac Cop 2",
+  "englishTitle": "Maniac Cop 2",
+  "year": 1990,
+  "director": "William Lustig",
+  "genres": [
+   "Gys",
+   "Action",
+   "Krimi"
+  ],
+  "imdb": 5.9,
+  "imdbID": "tt0100107",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b274e623b1cebf7aae26b38497da79c7",
+  "cover": "covers/f673.jpg"
+ },
+ {
+  "id": "f674",
+  "title": "Sputnik",
+  "englishTitle": "Sputnik",
+  "year": 2020,
+  "director": "Egor Abramenko",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt11905962",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1cee327bc68fb443ac2356ee3ff1f661",
+  "cover": "covers/f674.jpg"
+ },
+ {
+  "id": "f675",
+  "title": "Nocturnal Animals",
+  "englishTitle": "Nocturnal Animals",
+  "year": 2016,
+  "director": "Tom Ford",
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt4550098",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f9ed0a01993bd6f6af75da643cd0d2e7",
+  "cover": "covers/f675.jpg"
+ },
+ {
+  "id": "f676",
+  "title": "Perfect Days",
+  "englishTitle": "Perfect Days",
+  "year": 2023,
+  "director": "Wim Wenders",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 7.9,
+  "imdbID": "tt27503384",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2b638573fe793d24fefa41ad799c5e76",
+  "cover": "covers/f676.jpg"
+ },
+ {
+  "id": "f677",
+  "title": "Elefantmanden",
+  "englishTitle": "The Elephant Man",
+  "year": 1980,
+  "director": "David Lynch",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 8.2,
+  "imdbID": "tt0080678",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4ebe26e6f39f46faea17543e9330bf78",
+  "cover": "covers/f677.jpg"
  }
 ]
