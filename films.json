@@ -13026,5 +13026,26 @@
   "lent": false,
   "coverId": "20263ed020028407d0e70aa48f8d9f55",
   "cover": "covers/f656.jpg"
+ },
+ {
+  "id": "f657",
+  "title": "CSI: Grave Danger",
+  "englishTitle": "CSI: Crime Scene Investigation - Grave Danger",
+  "year": 2005,
+  "director": "Quentin Tarantino",
+  "genres": [
+   "Krimi",
+   "Drama",
+   "Thriller"
+  ],
+  "imdb": 8.5,
+  "imdbID": "tt0534695",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-afsnit i to dele (sæson 5, afsnit 24-25)",
+  "top": false,
+  "lent": false,
+  "coverId": "181fcc5a245ef26d3880d8b27cbb4daf",
+  "cover": "covers/f657.jpg"
  }
 ]
