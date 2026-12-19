@@ -126,7 +126,7 @@
   "imdbID": "tt0107254",
   "imdbSource": "imdb",
   "format": "VHS",
-  "note": "",
+  "note": "Har også DVD-udgave",
   "top": false,
   "lent": false,
   "coverId": "e1c3840d395b9cf8b272df6e9c411dbd",
@@ -145,7 +145,7 @@
   "imdbID": "tt0329101",
   "imdbSource": "imdb",
   "format": "VHS",
-  "note": "",
+  "note": "Har også DVD-udgave",
   "top": false,
   "lent": false,
   "coverId": "b90beda9ce9b25b069cc4007bc74a062",
@@ -1419,7 +1419,7 @@
   "imdbID": "tt1074638",
   "imdbSource": "imdb",
   "format": "Blu-ray",
-  "note": "",
+  "note": "Har også DVD-udgave",
   "top": false,
   "lent": false,
   "coverId": "37b33ed6f6a5759ee3ea90ea65ce5b20",
@@ -2045,7 +2045,7 @@
   "imdbID": "tt2356777",
   "imdbSource": "imdb",
   "format": "DVD",
-  "note": "TV-serie",
+  "note": "TV-serie. Har også Blu-ray (sæson 1-2)",
   "top": false,
   "lent": false,
   "coverId": "111d33c48ce75da64b361fe8fad4aab9",
@@ -3226,7 +3226,7 @@
   "imdbID": "tt0289043",
   "imdbSource": "imdb",
   "format": "DVD",
-  "note": "",
+  "note": "Har også Blu-ray-udgave",
   "top": false,
   "lent": false,
   "coverId": "db9bd42c585d39305ddc6e97d85b1d5c",
@@ -3716,7 +3716,7 @@
   "imdbID": "tt1637725",
   "imdbSource": "imdb",
   "format": "Blu-ray",
-  "note": "",
+  "note": "Har også DVD-udgave",
   "top": false,
   "lent": false,
   "coverId": "a50eead2d9ac77ea88ae8859728260f3",
@@ -5667,7 +5667,7 @@
   "imdbID": "tt0079714",
   "imdbSource": "imdb",
   "format": "VHS",
-  "note": "",
+  "note": "Har også DVD-udgave",
   "top": false,
   "lent": false,
   "coverId": "5753365d7059ca46ca63a5d2c61e73ab",
@@ -5746,7 +5746,7 @@
   "imdbID": "tt0086610",
   "imdbSource": "imdb",
   "format": "VHS",
-  "note": "",
+  "note": "Har også DVD-boks med Xtro II og III",
   "top": false,
   "lent": false,
   "coverId": "df18fb8bd2e86a35824aa40f0f3bf2a0",
@@ -5806,7 +5806,7 @@
   "imdbID": "tt0104083",
   "imdbSource": "imdb",
   "format": "VHS",
-  "note": "",
+  "note": "Har også DVD-udgave",
   "top": false,
   "lent": false,
   "coverId": "609e83b6147bca9089e47c0f46c7cb75",
@@ -6042,7 +6042,7 @@
   "imdbID": "tt0137523",
   "imdbSource": "imdb",
   "format": "VHS",
-  "note": "",
+  "note": "Har også DVD-udgave",
   "top": false,
   "lent": false,
   "coverId": "dc447eb215dfacad88ed3a0527e3487e",
@@ -6562,5 +6562,5997 @@
   "lent": false,
   "coverId": "59f56ce2132b5ddab63e8be8f447abcb",
   "cover": "covers/f329.jpg"
+ },
+ {
+  "id": "f330",
+  "title": "Before Sunrise",
+  "englishTitle": "Before Sunrise",
+  "year": 1995,
+  "director": "Richard Linklater",
+  "genres": [
+   "Romantik",
+   "Drama"
+  ],
+  "imdb": 8.1,
+  "imdbID": "tt0112471",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks med Before Sunset",
+  "top": false,
+  "lent": false,
+  "coverId": "375b44f19713dc8b7e51c74c1bd1cbf2",
+  "cover": "covers/f330.jpg"
+ },
+ {
+  "id": "f331",
+  "title": "Before Sunset",
+  "englishTitle": "Before Sunset",
+  "year": 2004,
+  "director": "Richard Linklater",
+  "genres": [
+   "Romantik",
+   "Drama"
+  ],
+  "imdb": 8.1,
+  "imdbID": "tt0381681",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks med Before Sunrise",
+  "top": false,
+  "lent": false,
+  "coverId": "4fcf33567380e276bec50b275b6d8852",
+  "cover": "covers/f331.jpg"
+ },
+ {
+  "id": "f332",
+  "title": "Das Experiment",
+  "englishTitle": "Das Experiment",
+  "year": 2001,
+  "director": "Oliver Hirschbiegel",
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "imdb": 7.7,
+  "imdbID": "tt0250258",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "fc8429170fa943677977f0506428301e",
+  "cover": "covers/f332.jpg"
+ },
+ {
+  "id": "f333",
+  "title": "Corpse Bride",
+  "englishTitle": "Corpse Bride",
+  "year": 2005,
+  "director": "Tim Burton, Mike Johnson",
+  "genres": [
+   "Animation",
+   "Fantasy"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0121164",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "21821c92b54f17539bf9f4b64a6e6538",
+  "cover": "covers/f333.jpg"
+ },
+ {
+  "id": "f334",
+  "title": "Skyggen",
+  "englishTitle": "Skyggen",
+  "year": 1998,
+  "director": null,
+  "genres": [
+   "Thriller",
+   "Sci-fi"
+  ],
+  "imdb": null,
+  "imdbID": null,
+  "imdbSource": "anslået",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": null,
+  "cover": null
+ },
+ {
+  "id": "f335",
+  "title": "Death and the Maiden",
+  "englishTitle": "Death and the Maiden",
+  "year": 1994,
+  "director": "Roman Polanski",
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt0109579",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ac47782eda8d8b80c4daa4a7760932f5",
+  "cover": "covers/f335.jpg"
+ },
+ {
+  "id": "f336",
+  "title": "QT8: The First Eight",
+  "englishTitle": "QT8: The First Eight",
+  "year": 2019,
+  "director": "Tara Wood",
+  "genres": [
+   "Dokumentar"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt4329810",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9d7dddb26374208618bfcf18b792a912",
+  "cover": "covers/f336.jpg"
+ },
+ {
+  "id": "f337",
+  "title": "In the Mouth of Madness",
+  "englishTitle": "In the Mouth of Madness",
+  "year": 1995,
+  "director": "John Carpenter",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0113409",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e6dbda228d27526b48902e4de832c0a0",
+  "cover": "covers/f337.jpg"
+ },
+ {
+  "id": "f338",
+  "title": "Halloween: 25 Years of Terror",
+  "englishTitle": "Halloween: 25 Years of Terror",
+  "year": 2006,
+  "director": "Stefan Hutchinson",
+  "genres": [
+   "Dokumentar",
+   "Gys"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt0469093",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c7d8a592bc00688c4533b219f9ee5d5f",
+  "cover": "covers/f338.jpg"
+ },
+ {
+  "id": "f339",
+  "title": "Masters of Horror: Cigarette Burns",
+  "englishTitle": "Cigarette Burns",
+  "year": 2005,
+  "director": "John Carpenter",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt0643109",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-afsnit af Masters of Horror",
+  "top": false,
+  "lent": false,
+  "coverId": "f8e6ffe9a9d0348b4753d8acea711b3a",
+  "cover": "covers/f339.jpg"
+ },
+ {
+  "id": "f340",
+  "title": "V for Vendetta",
+  "englishTitle": "V for Vendetta",
+  "year": 2006,
+  "director": "James McTeigue",
+  "genres": [
+   "Action",
+   "Sci-fi"
+  ],
+  "imdb": 8.1,
+  "imdbID": "tt0434409",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b51acb4021369e3fbf78eee189e34de3",
+  "cover": "covers/f340.jpg"
+ },
+ {
+  "id": "f341",
+  "title": "Source Code",
+  "englishTitle": "Source Code",
+  "year": 2011,
+  "director": "Duncan Jones",
+  "genres": [
+   "Sci-fi",
+   "Thriller"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt0945513",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c8f6885d5344cc48b7836307d7ab1b26",
+  "cover": "covers/f341.jpg"
+ },
+ {
+  "id": "f342",
+  "title": "Dark City",
+  "englishTitle": "Dark City",
+  "year": 1998,
+  "director": "Alex Proyas",
+  "genres": [
+   "Sci-fi",
+   "Mysterie"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt0118929",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cab7828865fcbe74b501a47d31ac25be",
+  "cover": "covers/f342.jpg"
+ },
+ {
+  "id": "f343",
+  "title": "Innerspace",
+  "englishTitle": "Innerspace",
+  "year": 1987,
+  "director": "Joe Dante",
+  "genres": [
+   "Komedie",
+   "Sci-fi",
+   "Eventyr"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0093260",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d023a494eb937db4780c48752d3e7708",
+  "cover": "covers/f343.jpg"
+ },
+ {
+  "id": "f344",
+  "title": "...And Justice for All",
+  "englishTitle": "...And Justice for All",
+  "year": 1979,
+  "director": "Norman Jewison",
+  "genres": [
+   "Drama",
+   "Krimi"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0078718",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5ffaf603d926bc67f9385f80133ebef8",
+  "cover": "covers/f344.jpg"
+ },
+ {
+  "id": "f345",
+  "title": "The Fog",
+  "englishTitle": "The Fog",
+  "year": 1980,
+  "director": "John Carpenter",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0080749",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cc01e7f7684bec70965ce3a3d5c89fb2",
+  "cover": "covers/f345.jpg"
+ },
+ {
+  "id": "f346",
+  "title": "Shivers",
+  "englishTitle": "Shivers",
+  "year": 1975,
+  "director": "David Cronenberg",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt0073705",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "143e6a50b18bcaf2e3e8b7171f35ed20",
+  "cover": "covers/f346.jpg"
+ },
+ {
+  "id": "f347",
+  "title": "Spider",
+  "englishTitle": "Spider",
+  "year": 2002,
+  "director": "David Cronenberg",
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0278731",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "81bd95f5077f1eb2ed6f7af4fb2dd016",
+  "cover": "covers/f347.jpg"
+ },
+ {
+  "id": "f348",
+  "title": "The Fountain",
+  "englishTitle": "The Fountain",
+  "year": 2006,
+  "director": "Darren Aronofsky",
+  "genres": [
+   "Drama",
+   "Sci-fi"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0414993",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "20c3df32c9bc66548335782b95c0b1dc",
+  "cover": "covers/f348.jpg"
+ },
+ {
+  "id": "f349",
+  "title": "The Evil Dead – Book of the Dead",
+  "englishTitle": "The Evil Dead",
+  "year": 1983,
+  "director": "Sam Raimi",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0083907",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Limited edition (Book of the Dead)",
+  "top": false,
+  "lent": false,
+  "coverId": "140e08cb626bcf60eaa8d1495b7c695b",
+  "cover": "covers/f349.jpg"
+ },
+ {
+  "id": "f350",
+  "title": "Quantum of Solace",
+  "englishTitle": "Quantum of Solace",
+  "year": 2008,
+  "director": "Marc Forster",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "imdb": 6.5,
+  "imdbID": "tt0830515",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2fd10ba7b3115c5614b5a5adb4c0159a",
+  "cover": "covers/f350.jpg"
+ },
+ {
+  "id": "f351",
+  "title": "Lock, Stock and Two Smoking Barrels",
+  "englishTitle": "Lock, Stock and Two Smoking Barrels",
+  "year": 1998,
+  "director": "Guy Ritchie",
+  "genres": [
+   "Komedie",
+   "Krimi"
+  ],
+  "imdb": 8.1,
+  "imdbID": "tt0120735",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e1df2067b0088b151a48a8b5479ca0d5",
+  "cover": "covers/f351.jpg"
+ },
+ {
+  "id": "f352",
+  "title": "Flygtningen",
+  "englishTitle": "The Fugitive",
+  "year": 1993,
+  "director": "Andrew Davis",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "imdb": 7.8,
+  "imdbID": "tt0106977",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9beb03f5b85787c0e7c3bf883530c6bf",
+  "cover": "covers/f352.jpg"
+ },
+ {
+  "id": "f353",
+  "title": "Law Abiding Citizen",
+  "englishTitle": "Law Abiding Citizen",
+  "year": 2009,
+  "director": "F. Gary Gray",
+  "genres": [
+   "Thriller",
+   "Krimi"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt1197624",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7cfe648281499d7e768bba319c4b1d71",
+  "cover": "covers/f353.jpg"
+ },
+ {
+  "id": "f354",
+  "title": "Frost/Nixon",
+  "englishTitle": "Frost/Nixon",
+  "year": 2009,
+  "director": "Ron Howard",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt0870111",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6e6833679da6ad30c8ddef46d43e573b",
+  "cover": "covers/f354.jpg"
+ },
+ {
+  "id": "f355",
+  "title": "Sweeney Todd",
+  "englishTitle": "Sweeney Todd: The Demon Barber of Fleet Street",
+  "year": 2007,
+  "director": "Tim Burton",
+  "genres": [
+   "Musical",
+   "Gys"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0408236",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d5b4dda81a60ec8e3ca0f4fb7a1c98da",
+  "cover": "covers/f355.jpg"
+ },
+ {
+  "id": "f356",
+  "title": "Dark Shadows",
+  "englishTitle": "Dark Shadows",
+  "year": 2012,
+  "director": "Tim Burton",
+  "genres": [
+   "Komedie",
+   "Fantasy"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt1077368",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "13b76449609f18635a776f963cf64d59",
+  "cover": "covers/f356.jpg"
+ },
+ {
+  "id": "f357",
+  "title": "The Proposition",
+  "englishTitle": "The Proposition",
+  "year": 2006,
+  "director": "John Hillcoat",
+  "genres": [
+   "Western",
+   "Drama"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0421238",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7a4be0e96a1967158e4951e2e8188b28",
+  "cover": "covers/f357.jpg"
+ },
+ {
+  "id": "f358",
+  "title": "This Is Spinal Tap",
+  "englishTitle": "This Is Spinal Tap",
+  "year": 1984,
+  "director": "Rob Reiner",
+  "genres": [
+   "Komedie",
+   "Musical"
+  ],
+  "imdb": 7.9,
+  "imdbID": "tt0088258",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "881fea247952e9a867702c12b72d868b",
+  "cover": "covers/f358.jpg"
+ },
+ {
+  "id": "f359",
+  "title": "Black Rain",
+  "englishTitle": "Black Rain",
+  "year": 1989,
+  "director": "Ridley Scott",
+  "genres": [
+   "Action",
+   "Krimi"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0096933",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b1f883bc2c0331e18a075c57024b76be",
+  "cover": "covers/f359.jpg"
+ },
+ {
+  "id": "f360",
+  "title": "Rosens navn",
+  "englishTitle": "The Name of the Rose",
+  "year": 1986,
+  "director": "Jean-Jacques Annaud",
+  "genres": [
+   "Krimi",
+   "Mysterie"
+  ],
+  "imdb": 7.7,
+  "imdbID": "tt0091605",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "621b3935b6ab40b6d824273073258083",
+  "cover": "covers/f360.jpg"
+ },
+ {
+  "id": "f361",
+  "title": "Sea of Love",
+  "englishTitle": "Sea of Love",
+  "year": 1989,
+  "director": "Harold Becker",
+  "genres": [
+   "Thriller",
+   "Krimi"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0098273",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f7e4ce2147982b7e33fbebdd4ed4ae1f",
+  "cover": "covers/f361.jpg"
+ },
+ {
+  "id": "f362",
+  "title": "Fortress",
+  "englishTitle": "Fortress",
+  "year": 1993,
+  "director": "Stuart Gordon",
+  "genres": [
+   "Action",
+   "Sci-fi"
+  ],
+  "imdb": 5.9,
+  "imdbID": "tt0106950",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2f253df3aec3b9a189595f35be28490d",
+  "cover": "covers/f362.jpg"
+ },
+ {
+  "id": "f363",
+  "title": "Constantine",
+  "englishTitle": "Constantine",
+  "year": 2005,
+  "director": "Francis Lawrence",
+  "genres": [
+   "Fantasy",
+   "Gys"
+  ],
+  "imdb": 7,
+  "imdbID": "tt0360486",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "13978aad006e5a55c37d4a508bb310cc",
+  "cover": "covers/f363.jpg"
+ },
+ {
+  "id": "f364",
+  "title": "Monster House",
+  "englishTitle": "Monster House",
+  "year": 2006,
+  "director": "Gil Kenan",
+  "genres": [
+   "Animation",
+   "Familie"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0385880",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a98136ae33e725a14b82d2eb4ed58b8b",
+  "cover": "covers/f364.jpg"
+ },
+ {
+  "id": "f365",
+  "title": "In the Heat of the Night",
+  "englishTitle": "In the Heat of the Night",
+  "year": 1967,
+  "director": "Norman Jewison",
+  "genres": [
+   "Krimi",
+   "Drama"
+  ],
+  "imdb": 7.9,
+  "imdbID": "tt0061811",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "673c7289c7fec38d6bd2a83912c1501b",
+  "cover": "covers/f365.jpg"
+ },
+ {
+  "id": "f366",
+  "title": "Mad Max 2",
+  "englishTitle": "Mad Max 2",
+  "year": 1982,
+  "director": "George Miller",
+  "genres": [
+   "Action",
+   "Sci-fi"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt0082694",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "520330ad45d6322567946a9972c2e3ef",
+  "cover": "covers/f366.jpg"
+ },
+ {
+  "id": "f367",
+  "title": "The Addiction",
+  "englishTitle": "The Addiction",
+  "year": 1995,
+  "director": "Abel Ferrara",
+  "genres": [
+   "Gys",
+   "Drama"
+  ],
+  "imdb": 6.5,
+  "imdbID": "tt0112288",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9781d9f9a5c725948c7c27438e9b7140",
+  "cover": "covers/f367.jpg"
+ },
+ {
+  "id": "f368",
+  "title": "Scarface",
+  "englishTitle": "Scarface",
+  "year": 1983,
+  "director": "Brian De Palma",
+  "genres": [
+   "Krimi",
+   "Drama"
+  ],
+  "imdb": 8.3,
+  "imdbID": "tt0086250",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "67c480ee0c79e36eeda22ffc3cbb7877",
+  "cover": "covers/f368.jpg"
+ },
+ {
+  "id": "f369",
+  "title": "Den uendelige historie",
+  "englishTitle": "The NeverEnding Story",
+  "year": 1984,
+  "director": "Wolfgang Petersen",
+  "genres": [
+   "Fantasy",
+   "Eventyr",
+   "Familie"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0088323",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "088964e44700500dfd4f4b70639337b7",
+  "cover": "covers/f369.jpg"
+ },
+ {
+  "id": "f370",
+  "title": "Dead Man",
+  "englishTitle": "Dead Man",
+  "year": 1996,
+  "director": "Jim Jarmusch",
+  "genres": [
+   "Western",
+   "Drama"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt0112817",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3628e703fc173a33311804620e5b7329",
+  "cover": "covers/f370.jpg"
+ },
+ {
+  "id": "f371",
+  "title": "Chihiro og heksene",
+  "englishTitle": "Spirited Away",
+  "year": 2003,
+  "director": "Hayao Miyazaki",
+  "genres": [
+   "Animation",
+   "Fantasy"
+  ],
+  "imdb": 8.6,
+  "imdbID": "tt0245429",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8dc29354ebf13f18d022ffecee3787cc",
+  "cover": "covers/f371.jpg"
+ },
+ {
+  "id": "f372",
+  "title": "The Machinist",
+  "englishTitle": "The Machinist",
+  "year": 2004,
+  "director": "Brad Anderson",
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt0361862",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6e9ade0e05337e958f733db013af3720",
+  "cover": "covers/f372.jpg"
+ },
+ {
+  "id": "f373",
+  "title": "The Woodsman",
+  "englishTitle": "The Woodsman",
+  "year": 2005,
+  "director": "Nicole Kassell",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0361127",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "23c4200bc68c36c82b69666682057d62",
+  "cover": "covers/f373.jpg"
+ },
+ {
+  "id": "f374",
+  "title": "Batman Begins",
+  "englishTitle": "Batman Begins",
+  "year": 2005,
+  "director": "Christopher Nolan",
+  "genres": [
+   "Action",
+   "Krimi"
+  ],
+  "imdb": 8.2,
+  "imdbID": "tt0372784",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "223a681c6028c201f62f8bd6333c3b55",
+  "cover": "covers/f374.jpg"
+ },
+ {
+  "id": "f375",
+  "title": "Fanget af fortiden",
+  "englishTitle": "Carlito's Way",
+  "year": 1993,
+  "director": "Brian De Palma",
+  "genres": [
+   "Krimi",
+   "Drama"
+  ],
+  "imdb": 7.9,
+  "imdbID": "tt0106519",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "21a4d7b38f893c440ba49b71da3acd73",
+  "cover": "covers/f375.jpg"
+ },
+ {
+  "id": "f376",
+  "title": "Syriana",
+  "englishTitle": "Syriana",
+  "year": 2005,
+  "director": "Stephen Gaghan",
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0365737",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "fb15f02be6b6f0c1dddf87d2867fc33f",
+  "cover": "covers/f376.jpg"
+ },
+ {
+  "id": "f377",
+  "title": "Ikke uden min datter",
+  "englishTitle": "Not Without My Daughter",
+  "year": 1991,
+  "director": "Brian Gilbert",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0102555",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "32aeb7f557e815c3faac958ffc27e2a1",
+  "cover": "covers/f377.jpg"
+ },
+ {
+  "id": "f378",
+  "title": "Contagion",
+  "englishTitle": "Contagion",
+  "year": 2011,
+  "director": "Steven Soderbergh",
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt1598778",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8e423e7ecfc3cff0e6b0e539435754a2",
+  "cover": "covers/f378.jpg"
+ },
+ {
+  "id": "f379",
+  "title": "Caligula",
+  "englishTitle": "Caligula",
+  "year": 1980,
+  "director": "Tinto Brass",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 5.4,
+  "imdbID": "tt0080491",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "451befe3dbc911d553a7c06ec0af9b51",
+  "cover": "covers/f379.jpg"
+ },
+ {
+  "id": "f380",
+  "title": "Salò",
+  "englishTitle": "Salò, or the 120 Days of Sodom",
+  "year": 1976,
+  "director": "Pier Paolo Pasolini",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 5.8,
+  "imdbID": "tt0073650",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "95395abd74393042e48b6021eee1bf6c",
+  "cover": "covers/f380.jpg"
+ },
+ {
+  "id": "f381",
+  "title": "Gamer",
+  "englishTitle": "Gamer",
+  "year": 2009,
+  "director": "Mark Neveldine, Brian Taylor",
+  "genres": [
+   "Action",
+   "Sci-fi"
+  ],
+  "imdb": 5.7,
+  "imdbID": "tt1034032",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a34812d773a240b06764bae4095179b3",
+  "cover": "covers/f381.jpg"
+ },
+ {
+  "id": "f382",
+  "title": "Den tidsrejsendes kvinde",
+  "englishTitle": "The Time Traveler's Wife",
+  "year": 2009,
+  "director": "Robert Schwentke",
+  "genres": [
+   "Romantik",
+   "Drama"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0452694",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "43a03451bf441287687cd295625c378c",
+  "cover": "covers/f382.jpg"
+ },
+ {
+  "id": "f383",
+  "title": "Ghost Ship",
+  "englishTitle": "Ghost Ship",
+  "year": 2002,
+  "director": "Steve Beck",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 5.6,
+  "imdbID": "tt0288477",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "74bc843ccc097e5e11db1ea4ad1a6200",
+  "cover": "covers/f383.jpg"
+ },
+ {
+  "id": "f384",
+  "title": "Young Adam",
+  "englishTitle": "Young Adam",
+  "year": 2003,
+  "director": "David Mackenzie",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt0289635",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e4e4b8a22adf1e4b0d2a683bb3f84881",
+  "cover": "covers/f384.jpg"
+ },
+ {
+  "id": "f385",
+  "title": "Centurion",
+  "englishTitle": "Centurion",
+  "year": 2010,
+  "director": "Neil Marshall",
+  "genres": [
+   "Action",
+   "Krig"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt1020558",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "dd28399dec39bde005ef25675ebbd278",
+  "cover": "covers/f385.jpg"
+ },
+ {
+  "id": "f386",
+  "title": "Nr. 5 lever",
+  "englishTitle": "Short Circuit",
+  "year": 1986,
+  "director": "John Badham",
+  "genres": [
+   "Komedie",
+   "Sci-fi",
+   "Familie"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0091949",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cc3623009cd62bb1514ce2dc828c85ac",
+  "cover": "covers/f386.jpg"
+ },
+ {
+  "id": "f387",
+  "title": "Angels in America",
+  "englishTitle": "Angels in America",
+  "year": 2003,
+  "director": "N/A",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 8.1,
+  "imdbID": "tt0318997",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-miniserie",
+  "top": false,
+  "lent": false,
+  "coverId": "1a7fdf94081d0a4b4f745002663acd42",
+  "cover": "covers/f387.jpg"
+ },
+ {
+  "id": "f388",
+  "title": "Crocodile Dundee",
+  "englishTitle": "Crocodile Dundee",
+  "year": 1986,
+  "director": "Peter Faiman",
+  "genres": [
+   "Komedie",
+   "Eventyr"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0090555",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Double feature med del II",
+  "top": false,
+  "lent": false,
+  "coverId": "c87c9adbca7e34a4d4208067bc4f341e",
+  "cover": "covers/f388.jpg"
+ },
+ {
+  "id": "f389",
+  "title": "Crocodile Dundee II",
+  "englishTitle": "Crocodile Dundee II",
+  "year": 1988,
+  "director": "John Cornell",
+  "genres": [
+   "Komedie",
+   "Eventyr"
+  ],
+  "imdb": 5.7,
+  "imdbID": "tt0092493",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Double feature med del I",
+  "top": false,
+  "lent": false,
+  "coverId": "14309bb8e41f887901cd6e9651428b60",
+  "cover": "covers/f389.jpg"
+ },
+ {
+  "id": "f390",
+  "title": "48 Hrs.",
+  "englishTitle": "48 Hrs.",
+  "year": 1982,
+  "director": "Walter Hill",
+  "genres": [
+   "Action",
+   "Komedie"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0083511",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e316c598220fd758c320c74619c22876",
+  "cover": "covers/f390.jpg"
+ },
+ {
+  "id": "f391",
+  "title": "Ong-Bak",
+  "englishTitle": "Ong-Bak: The Thai Warrior",
+  "year": 2005,
+  "director": "Prachya Pinkaew",
+  "genres": [
+   "Action"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt0368909",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7123b738d315dc7d981c24255c2758eb",
+  "cover": "covers/f391.jpg"
+ },
+ {
+  "id": "f392",
+  "title": "Casino Royale",
+  "englishTitle": "Casino Royale",
+  "year": 2006,
+  "director": "Martin Campbell",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "imdb": 8,
+  "imdbID": "tt0381061",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "339b9799e2e4e7b30433f7271fd3116b",
+  "cover": "covers/f392.jpg"
+ },
+ {
+  "id": "f393",
+  "title": "Universal Soldier: Regeneration",
+  "englishTitle": "Universal Soldier: Regeneration",
+  "year": 2010,
+  "director": "John Hyams",
+  "genres": [
+   "Action",
+   "Sci-fi"
+  ],
+  "imdb": 5.3,
+  "imdbID": "tt1288403",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "24b8271bf11547a6f6f4756984717bf6",
+  "cover": "covers/f393.jpg"
+ },
+ {
+  "id": "f394",
+  "title": "Kickboxer",
+  "englishTitle": "Kickboxer",
+  "year": 1989,
+  "director": "Mark DiSalle, David Worth",
+  "genres": [
+   "Action"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0097659",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0a33aec462854f230eb1f3854b59872d",
+  "cover": "covers/f394.jpg"
+ },
+ {
+  "id": "f395",
+  "title": "Showdown in Little Tokyo",
+  "englishTitle": "Showdown in Little Tokyo",
+  "year": 1991,
+  "director": "Mark L. Lester",
+  "genres": [
+   "Action",
+   "Krimi"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt0102915",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "56cb37e8c3a8a1c378baa6a82b53a2c2",
+  "cover": "covers/f395.jpg"
+ },
+ {
+  "id": "f396",
+  "title": "No Retreat, No Surrender",
+  "englishTitle": "No Retreat, No Surrender",
+  "year": 1986,
+  "director": "Corey Yuen",
+  "genres": [
+   "Action"
+  ],
+  "imdb": 5.6,
+  "imdbID": "tt0089695",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "acca9441528feec6cf7dd5c1e020103f",
+  "cover": "covers/f396.jpg"
+ },
+ {
+  "id": "f397",
+  "title": "The Raid",
+  "englishTitle": "The Raid: Redemption",
+  "year": 2012,
+  "director": "Gareth Evans",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt1899353",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2e99743cac713da1892d5a06110c821a",
+  "cover": "covers/f397.jpg"
+ },
+ {
+  "id": "f398",
+  "title": "The Boondock Saints",
+  "englishTitle": "The Boondock Saints",
+  "year": 2000,
+  "director": "Troy Duffy",
+  "genres": [
+   "Action",
+   "Krimi"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt0144117",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1da76358c3d4c808f0b07703931d4def",
+  "cover": "covers/f398.jpg"
+ },
+ {
+  "id": "f399",
+  "title": "Money Train",
+  "englishTitle": "Money Train",
+  "year": 1995,
+  "director": "Joseph Ruben",
+  "genres": [
+   "Action",
+   "Komedie"
+  ],
+  "imdb": 5.7,
+  "imdbID": "tt0113845",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "68c1a10178d345ef062eec68f59bdf2c",
+  "cover": "covers/f399.jpg"
+ },
+ {
+  "id": "f400",
+  "title": "Evil Dead II – Udrydderen",
+  "englishTitle": "Evil Dead II",
+  "year": 1987,
+  "director": "Sam Raimi",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt0092991",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "92b2df822d8efd6c04c132fae07eda62",
+  "cover": "covers/f400.jpg"
+ },
+ {
+  "id": "f401",
+  "title": "Intruder",
+  "englishTitle": "Intruder",
+  "year": 1989,
+  "director": "Scott Spiegel",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt0095379",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "11adb98b57d7ac06be628f37eff01749",
+  "cover": "covers/f401.jpg"
+ },
+ {
+  "id": "f402",
+  "title": "Terminal Invasion",
+  "englishTitle": "Terminal Invasion",
+  "year": 2002,
+  "director": "Sean S. Cunningham",
+  "genres": [
+   "Sci-fi",
+   "Gys"
+  ],
+  "imdb": 5,
+  "imdbID": "tt0322008",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cc8c13619b343253f98325d876ac44c4",
+  "cover": "covers/f402.jpg"
+ },
+ {
+  "id": "f403",
+  "title": "Grizzly Man",
+  "englishTitle": "Grizzly Man",
+  "year": 2005,
+  "director": "Werner Herzog",
+  "genres": [
+   "Dokumentar"
+  ],
+  "imdb": 7.8,
+  "imdbID": "tt0427312",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "09751a11560ddd17560c1895044224bd",
+  "cover": "covers/f403.jpg"
+ },
+ {
+  "id": "f404",
+  "title": "Spun",
+  "englishTitle": "Spun",
+  "year": 2003,
+  "director": "Jonas Åkerlund",
+  "genres": [
+   "Komedie",
+   "Krimi"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0283003",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d29c2339d8092b7a24a185e2202a7199",
+  "cover": "covers/f404.jpg"
+ },
+ {
+  "id": "f405",
+  "title": "Dark Blue",
+  "englishTitle": "Dark Blue",
+  "year": 2003,
+  "director": "Ron Shelton",
+  "genres": [
+   "Krimi",
+   "Thriller"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0279331",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "dc8322addac17c4ba2fe62b6dd20a270",
+  "cover": "covers/f405.jpg"
+ },
+ {
+  "id": "f406",
+  "title": "Appaloosa",
+  "englishTitle": "Appaloosa",
+  "year": 2008,
+  "director": "Ed Harris",
+  "genres": [
+   "Western"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0800308",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "586c76dfa9274fe0048e027fb3975711",
+  "cover": "covers/f406.jpg"
+ },
+ {
+  "id": "f407",
+  "title": "U.S. Marshals",
+  "englishTitle": "U.S. Marshals",
+  "year": 1998,
+  "director": "Stuart Baird",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0120873",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4d5b5a617ac7c161e73e210564dfd175",
+  "cover": "covers/f407.jpg"
+ },
+ {
+  "id": "f408",
+  "title": "Reality Bites",
+  "englishTitle": "Reality Bites",
+  "year": 1994,
+  "director": "Ben Stiller",
+  "genres": [
+   "Komedie",
+   "Romantik"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0110950",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cd267931b67ecd7a7a8a6e7567c858d2",
+  "cover": "covers/f408.jpg"
+ },
+ {
+  "id": "f409",
+  "title": "Walk the Line",
+  "englishTitle": "Walk the Line",
+  "year": 2005,
+  "director": "James Mangold",
+  "genres": [
+   "Drama",
+   "Musical"
+  ],
+  "imdb": 7.8,
+  "imdbID": "tt0358273",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f1ddc987144154bdac48f185677cb7aa",
+  "cover": "covers/f409.jpg"
+ },
+ {
+  "id": "f410",
+  "title": "Star Wars: Episode III – Revenge of the Sith",
+  "englishTitle": "Star Wars: Episode III - Revenge of the Sith",
+  "year": 2005,
+  "director": "George Lucas",
+  "genres": [
+   "Sci-fi",
+   "Eventyr"
+  ],
+  "imdb": 7.7,
+  "imdbID": "tt0121766",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1a85212626d76544d9658f00ee9b4204",
+  "cover": "covers/f410.jpg"
+ },
+ {
+  "id": "f411",
+  "title": "A Nightmare on Elm Street",
+  "englishTitle": "A Nightmare on Elm Street",
+  "year": 1984,
+  "director": "Wes Craven",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0087800",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Også i 7-disc Ultimate Collector's Edition",
+  "top": false,
+  "lent": false,
+  "coverId": "4c7b5b5b491d3abc4c6be13049f967d2",
+  "cover": "covers/f411.jpg"
+ },
+ {
+  "id": "f412",
+  "title": "Ghosts of Cité Soleil",
+  "englishTitle": "Ghosts of Cité Soleil",
+  "year": 2006,
+  "director": "Asger Leth, Milos Loncarevic",
+  "genres": [
+   "Dokumentar"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0479046",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d746ee38385331a84193b2652c091f11",
+  "cover": "covers/f412.jpg"
+ },
+ {
+  "id": "f413",
+  "title": "Mord i Orientekspressen",
+  "englishTitle": "Murder on the Orient Express",
+  "year": 1974,
+  "director": "Sidney Lumet",
+  "genres": [
+   "Krimi",
+   "Mysterie"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt0071877",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f79a044fe23a53cd1bda1ad756cd780b",
+  "cover": "covers/f413.jpg"
+ },
+ {
+  "id": "f414",
+  "title": "Meet the Parents",
+  "englishTitle": "Meet the Parents",
+  "year": 2000,
+  "director": "Jay Roach",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 7,
+  "imdbID": "tt0212338",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b126f94bc65a866b09ce96cfd48ae048",
+  "cover": "covers/f414.jpg"
+ },
+ {
+  "id": "f415",
+  "title": "Collateral",
+  "englishTitle": "Collateral",
+  "year": 2004,
+  "director": "Michael Mann",
+  "genres": [
+   "Krimi",
+   "Thriller"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt0369339",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "448430b62599be668e2eaf1790ce4370",
+  "cover": "covers/f415.jpg"
+ },
+ {
+  "id": "f416",
+  "title": "Garden State",
+  "englishTitle": "Garden State",
+  "year": 2004,
+  "director": "Zach Braff",
+  "genres": [
+   "Komedie",
+   "Drama"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0333766",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f8f6e3bc0176d199b3b7a50e1d860b82",
+  "cover": "covers/f416.jpg"
+ },
+ {
+  "id": "f417",
+  "title": "The Insider",
+  "englishTitle": "The Insider",
+  "year": 1999,
+  "director": "Michael Mann",
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "imdb": 7.8,
+  "imdbID": "tt0140352",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0c65032d7f38287acf800ecc2b1c9785",
+  "cover": "covers/f417.jpg"
+ },
+ {
+  "id": "f418",
+  "title": "Knowing",
+  "englishTitle": "Knowing",
+  "year": 2009,
+  "director": "Alex Proyas",
+  "genres": [
+   "Sci-fi",
+   "Thriller"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0448011",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b860abdf034da94c7c99e74e89753307",
+  "cover": "covers/f418.jpg"
+ },
+ {
+  "id": "f419",
+  "title": "Intacto",
+  "englishTitle": "Intacto",
+  "year": 2001,
+  "director": "Juan Carlos Fresnadillo",
+  "genres": [
+   "Thriller"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0220580",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "41a019b1dd80fcbdc196e488f494a72e",
+  "cover": "covers/f419.jpg"
+ },
+ {
+  "id": "f420",
+  "title": "16 Blocks",
+  "englishTitle": "16 Blocks",
+  "year": 2006,
+  "director": "Richard Donner",
+  "genres": [
+   "Action",
+   "Krimi"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0450232",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "911ea02da9a1b0086d2b608a4b5a201a",
+  "cover": "covers/f420.jpg"
+ },
+ {
+  "id": "f421",
+  "title": "Fracture",
+  "englishTitle": "Fracture",
+  "year": 2007,
+  "director": "Gregory Hoblit",
+  "genres": [
+   "Krimi",
+   "Thriller"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt0488120",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "672758856c3fea7b90453599ad34afdf",
+  "cover": "covers/f421.jpg"
+ },
+ {
+  "id": "f422",
+  "title": "Alpha Dog",
+  "englishTitle": "Alpha Dog",
+  "year": 2007,
+  "director": "Nick Cassavetes",
+  "genres": [
+   "Krimi",
+   "Drama"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0426883",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "55a172d49a244981bedec5627d02a9d3",
+  "cover": "covers/f422.jpg"
+ },
+ {
+  "id": "f423",
+  "title": "Ocean's Twelve",
+  "englishTitle": "Ocean's Twelve",
+  "year": 2004,
+  "director": "Steven Soderbergh",
+  "genres": [
+   "Krimi",
+   "Komedie"
+  ],
+  "imdb": 6.5,
+  "imdbID": "tt0349903",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "92723a46bdd45670b614ccebc4a3d03b",
+  "cover": "covers/f423.jpg"
+ },
+ {
+  "id": "f424",
+  "title": "The Bachelor",
+  "englishTitle": "The Bachelor",
+  "year": 1999,
+  "director": "Gary Sinyor",
+  "genres": [
+   "Komedie",
+   "Romantik"
+  ],
+  "imdb": 5.1,
+  "imdbID": "tt0120596",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "567048741cceeaf9a6235d919dc10363",
+  "cover": "covers/f424.jpg"
+ },
+ {
+  "id": "f425",
+  "title": "Gandhi",
+  "englishTitle": "Gandhi",
+  "year": 1983,
+  "director": "Richard Attenborough",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 8,
+  "imdbID": "tt0083987",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "018f9476f651c297c6ad917eb5f8b53d",
+  "cover": "covers/f425.jpg"
+ },
+ {
+  "id": "f426",
+  "title": "The Crow",
+  "englishTitle": "The Crow",
+  "year": 1994,
+  "director": "Alex Proyas",
+  "genres": [
+   "Action",
+   "Fantasy"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt0109506",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a44c1f0e7eda8f8c59e37e396a2aa7b9",
+  "cover": "covers/f426.jpg"
+ },
+ {
+  "id": "f427",
+  "title": "Being John Malkovich",
+  "englishTitle": "Being John Malkovich",
+  "year": 1999,
+  "director": "Spike Jonze",
+  "genres": [
+   "Komedie",
+   "Fantasy"
+  ],
+  "imdb": 7.7,
+  "imdbID": "tt0120601",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e505de92fedd52f8900cfa80c8644d4d",
+  "cover": "covers/f427.jpg"
+ },
+ {
+  "id": "f428",
+  "title": "The Box",
+  "englishTitle": "The Box",
+  "year": 2009,
+  "director": "Richard Kelly",
+  "genres": [
+   "Thriller",
+   "Sci-fi"
+  ],
+  "imdb": 5.6,
+  "imdbID": "tt0362478",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d09c17c871cfcf29c632e358c646e4ba",
+  "cover": "covers/f428.jpg"
+ },
+ {
+  "id": "f429",
+  "title": "Crank",
+  "englishTitle": "Crank",
+  "year": 2006,
+  "director": "Mark Neveldine, Brian Taylor",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0479884",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ac3ae27aacb4dcb8499c2a107e25f6a0",
+  "cover": "covers/f429.jpg"
+ },
+ {
+  "id": "f430",
+  "title": "The Kennedys",
+  "englishTitle": "The Kennedys",
+  "year": 2011,
+  "director": "N/A",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt1567215",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-miniserie",
+  "top": false,
+  "lent": false,
+  "coverId": "892b32428bd29735ac24f43fc97544d7",
+  "cover": "covers/f430.jpg"
+ },
+ {
+  "id": "f431",
+  "title": "Fallen",
+  "englishTitle": "Fallen",
+  "year": 1998,
+  "director": "Gregory Hoblit",
+  "genres": [
+   "Krimi",
+   "Gys"
+  ],
+  "imdb": 7,
+  "imdbID": "tt0119099",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "028889ca2d61201c9b94d787732b5a65",
+  "cover": "covers/f431.jpg"
+ },
+ {
+  "id": "f432",
+  "title": "Patch Adams",
+  "englishTitle": "Patch Adams",
+  "year": 1998,
+  "director": "Tom Shadyac",
+  "genres": [
+   "Komedie",
+   "Drama"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0129290",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f768f490650c73fb78edbf468408722f",
+  "cover": "covers/f432.jpg"
+ },
+ {
+  "id": "f433",
+  "title": "Notting Hill",
+  "englishTitle": "Notting Hill",
+  "year": 1999,
+  "director": "Roger Michell",
+  "genres": [
+   "Komedie",
+   "Romantik"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt0125439",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "668cfe6aab41945ac39c66f26e2f2f23",
+  "cover": "covers/f433.jpg"
+ },
+ {
+  "id": "f434",
+  "title": "The Sound of Music",
+  "englishTitle": "The Sound of Music",
+  "year": 1965,
+  "director": "Robert Wise",
+  "genres": [
+   "Musical",
+   "Familie"
+  ],
+  "imdb": 8.1,
+  "imdbID": "tt0059742",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5fbeef8ceff644bf7b7c153791e74d2c",
+  "cover": "covers/f434.jpg"
+ },
+ {
+  "id": "f435",
+  "title": "The Talented Mr. Ripley",
+  "englishTitle": "The Talented Mr. Ripley",
+  "year": 1999,
+  "director": "Anthony Minghella",
+  "genres": [
+   "Thriller",
+   "Krimi"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0134119",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "fa0d9bf22242a823c9b3fce389379df0",
+  "cover": "covers/f435.jpg"
+ },
+ {
+  "id": "f436",
+  "title": "The Descendants",
+  "englishTitle": "The Descendants",
+  "year": 2011,
+  "director": "Alexander Payne",
+  "genres": [
+   "Drama",
+   "Komedie"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt1033575",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e7a5eaeb5d16d45eca4c651e7042ff37",
+  "cover": "covers/f436.jpg"
+ },
+ {
+  "id": "f437",
+  "title": "Apocalypto",
+  "englishTitle": "Apocalypto",
+  "year": 2006,
+  "director": "Mel Gibson",
+  "genres": [
+   "Action",
+   "Eventyr"
+  ],
+  "imdb": 7.9,
+  "imdbID": "tt0472043",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "962a3711cf5e282f442a5a3ef5ca664a",
+  "cover": "covers/f437.jpg"
+ },
+ {
+  "id": "f438",
+  "title": "I ♥ Huckabees",
+  "englishTitle": "I Heart Huckabees",
+  "year": 2004,
+  "director": "David O. Russell",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 6.5,
+  "imdbID": "tt0356721",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "50852760d514e1c3745a7ca52fd22dd2",
+  "cover": "covers/f438.jpg"
+ },
+ {
+  "id": "f439",
+  "title": "Døde poeters klub",
+  "englishTitle": "Dead Poets Society",
+  "year": 1989,
+  "director": "Peter Weir",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 8.1,
+  "imdbID": "tt0097165",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b75c4220c9f82c5c6b410fd7a41ca3c3",
+  "cover": "covers/f439.jpg"
+ },
+ {
+  "id": "f440",
+  "title": "Infernal Affairs",
+  "englishTitle": "Infernal Affairs",
+  "year": 2002,
+  "director": "Wai Keung Lau, Alan Mak",
+  "genres": [
+   "Krimi",
+   "Thriller"
+  ],
+  "imdb": 8,
+  "imdbID": "tt0338564",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5a039e18fa3a1f702713f1053423f13b",
+  "cover": "covers/f440.jpg"
+ },
+ {
+  "id": "f441",
+  "title": "Legends of the Fall",
+  "englishTitle": "Legends of the Fall",
+  "year": 1995,
+  "director": "Edward Zwick",
+  "genres": [
+   "Drama",
+   "Romantik"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt0110322",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "73b2c3a389964680591b510404b65319",
+  "cover": "covers/f441.jpg"
+ },
+ {
+  "id": "f442",
+  "title": "Mr. Brooks",
+  "englishTitle": "Mr. Brooks",
+  "year": 2007,
+  "director": "Bruce A. Evans",
+  "genres": [
+   "Krimi",
+   "Thriller"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt0780571",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a616fb88b3b8f616fe66235fd5a288c0",
+  "cover": "covers/f442.jpg"
+ },
+ {
+  "id": "f443",
+  "title": "Poolhall Junkies",
+  "englishTitle": "Poolhall Junkies",
+  "year": 2003,
+  "director": "Mars Callahan",
+  "genres": [
+   "Krimi",
+   "Drama"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0273982",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "be2a3879bdb89af1197b827f051f0ab2",
+  "cover": "covers/f443.jpg"
+ },
+ {
+  "id": "f444",
+  "title": "Bad Boys",
+  "englishTitle": "Bad Boys",
+  "year": 1995,
+  "director": "Michael Bay",
+  "genres": [
+   "Action",
+   "Komedie"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0112442",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d842ede120d0c17b736daf5c5eafc139",
+  "cover": "covers/f444.jpg"
+ },
+ {
+  "id": "f445",
+  "title": "Deathtrap",
+  "englishTitle": "Deathtrap",
+  "year": 1982,
+  "director": "Sidney Lumet",
+  "genres": [
+   "Krimi",
+   "Thriller",
+   "Komedie"
+  ],
+  "imdb": 7,
+  "imdbID": "tt0083806",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "19cfefef58b779e6549e06a7381da6f5",
+  "cover": "covers/f445.jpg"
+ },
+ {
+  "id": "f446",
+  "title": "The Last Seduction",
+  "englishTitle": "The Last Seduction",
+  "year": 1994,
+  "director": "John Dahl",
+  "genres": [
+   "Krimi",
+   "Thriller"
+  ],
+  "imdb": 7,
+  "imdbID": "tt0110308",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ba124e594fe9f126428c7ecaf8bf23c3",
+  "cover": "covers/f446.jpg"
+ },
+ {
+  "id": "f447",
+  "title": "Robodoc: The Creation of RoboCop",
+  "englishTitle": "Robodoc: The Creation of Robocop",
+  "year": 2023,
+  "director": "Chris Griffiths",
+  "genres": [
+   "Dokumentar"
+  ],
+  "imdb": 8.7,
+  "imdbID": "tt5759360",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6eea3fe23c44cc7e1def336fe2cbaa4a",
+  "cover": "covers/f447.jpg"
+ },
+ {
+  "id": "f448",
+  "title": "Pennywise: The Story of IT",
+  "englishTitle": "Pennywise: The Story of IT",
+  "year": 2022,
+  "director": "John Campopiano, Christopher Griffiths",
+  "genres": [
+   "Dokumentar",
+   "Gys"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt6682484",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "54389be2892abb42e4869c1d35751a0a",
+  "cover": "covers/f448.jpg"
+ },
+ {
+  "id": "f449",
+  "title": "Wolfman's Got Nards",
+  "englishTitle": "Wolfman's Got Nards",
+  "year": 2018,
+  "director": "Andre Gower",
+  "genres": [
+   "Dokumentar"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt8206950",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8458dc1c98652eec33a2d886ff4f2b64",
+  "cover": "covers/f449.jpg"
+ },
+ {
+  "id": "f450",
+  "title": "Det beskidte dusin",
+  "englishTitle": "The Dirty Dozen",
+  "year": 1967,
+  "director": "Robert Aldrich",
+  "genres": [
+   "Krig",
+   "Action"
+  ],
+  "imdb": 7.7,
+  "imdbID": "tt0061578",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "972a2c73d74b6bf938099d5245637bf8",
+  "cover": "covers/f450.jpg"
+ },
+ {
+  "id": "f451",
+  "title": "Murder in the First",
+  "englishTitle": "Murder in the First",
+  "year": 1995,
+  "director": "Marc Rocco",
+  "genres": [
+   "Drama",
+   "Krimi"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0113870",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d1a717278601a8d298e32dc099e5d3e7",
+  "cover": "covers/f451.jpg"
+ },
+ {
+  "id": "f452",
+  "title": "Buried",
+  "englishTitle": "Buried",
+  "year": 2010,
+  "director": "Rodrigo Cortés",
+  "genres": [
+   "Thriller"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt1462758",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8f3c4370d2a441dd50ab0d9cab9c7adf",
+  "cover": "covers/f452.jpg"
+ },
+ {
+  "id": "f453",
+  "title": "Scary Movie 3",
+  "englishTitle": "Scary Movie 3",
+  "year": 2003,
+  "director": "David Zucker",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 5.6,
+  "imdbID": "tt0306047",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a801cb2207e9a47f57b54b898576e45e",
+  "cover": "covers/f453.jpg"
+ },
+ {
+  "id": "f454",
+  "title": "Death Wish",
+  "englishTitle": "Death Wish",
+  "year": 1974,
+  "director": "Michael Winner",
+  "genres": [
+   "Action",
+   "Krimi"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0071402",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "86d124685e455f93a1beb6ece547d7d7",
+  "cover": "covers/f454.jpg"
+ },
+ {
+  "id": "f455",
+  "title": "Postal",
+  "englishTitle": "Postal",
+  "year": 2007,
+  "director": "Uwe Boll",
+  "genres": [
+   "Komedie",
+   "Action"
+  ],
+  "imdb": 4.5,
+  "imdbID": "tt0486640",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0e3174d29ea55326a9d6245c4e8aaa4a",
+  "cover": "covers/f455.jpg"
+ },
+ {
+  "id": "f456",
+  "title": "Red Eye",
+  "englishTitle": "Red Eye",
+  "year": 2005,
+  "director": "Wes Craven",
+  "genres": [
+   "Thriller"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0421239",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ef11b2b47e98a373491ca0626b89553a",
+  "cover": "covers/f456.jpg"
+ },
+ {
+  "id": "f457",
+  "title": "Borte med blæsten",
+  "englishTitle": "Gone with the Wind",
+  "year": 1940,
+  "director": "Victor Fleming",
+  "genres": [
+   "Drama",
+   "Romantik",
+   "Krig"
+  ],
+  "imdb": 8.2,
+  "imdbID": "tt0031381",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0e89ede4d0912cb60a8b2ac59c1b95b9",
+  "cover": "covers/f457.jpg"
+ },
+ {
+  "id": "f458",
+  "title": "Casablanca",
+  "englishTitle": "Casablanca",
+  "year": 1943,
+  "director": "Michael Curtiz",
+  "genres": [
+   "Drama",
+   "Romantik"
+  ],
+  "imdb": 8.5,
+  "imdbID": "tt0034583",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4b01f78a08ca4d6a3aad1222a5f92a47",
+  "cover": "covers/f458.jpg"
+ },
+ {
+  "id": "f459",
+  "title": "American Beauty",
+  "englishTitle": "American Beauty",
+  "year": 1999,
+  "director": "Sam Mendes",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 8.3,
+  "imdbID": "tt0169547",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "77b79c5ce85931c5153a2c0147baa13b",
+  "cover": "covers/f459.jpg"
+ },
+ {
+  "id": "f460",
+  "title": "The Ghost Writer",
+  "englishTitle": "The Ghost Writer",
+  "year": 2010,
+  "director": "Roman Polanski",
+  "genres": [
+   "Thriller",
+   "Mysterie"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt1139328",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b6a58be5c9f57957220906719c2a903a",
+  "cover": "covers/f460.jpg"
+ },
+ {
+  "id": "f461",
+  "title": "Rogue Assassin",
+  "englishTitle": "War",
+  "year": 2007,
+  "director": "Philip G. Atwell",
+  "genres": [
+   "Action",
+   "Krimi"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0499556",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "26f786595b792146a0627b57c774563c",
+  "cover": "covers/f461.jpg"
+ },
+ {
+  "id": "f462",
+  "title": "Evil Aliens",
+  "englishTitle": "Evil Aliens",
+  "year": 2005,
+  "director": "Jake West",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 5.2,
+  "imdbID": "tt0383353",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "17fadf39d7f5de39a49dbc3e01aa7ba1",
+  "cover": "covers/f462.jpg"
+ },
+ {
+  "id": "f463",
+  "title": "Choke",
+  "englishTitle": "Choke",
+  "year": 2008,
+  "director": "Clark Gregg",
+  "genres": [
+   "Komedie",
+   "Drama"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt1024715",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3725b3eee8a96f1f2a61c96a1c80d080",
+  "cover": "covers/f463.jpg"
+ },
+ {
+  "id": "f464",
+  "title": "Lifeforce",
+  "englishTitle": "Lifeforce",
+  "year": 1985,
+  "director": "Tobe Hooper",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0089489",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "468a389b4ac9a3e53c82d336cefb515e",
+  "cover": "covers/f464.jpg"
+ },
+ {
+  "id": "f465",
+  "title": "The Dead Next Door",
+  "englishTitle": "The Dead Next Door",
+  "year": 1989,
+  "director": "J.R. Bookwalter",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 5,
+  "imdbID": "tt0094962",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2cd10c414e9f21c5b16cd1841061baa6",
+  "cover": "covers/f465.jpg"
+ },
+ {
+  "id": "f466",
+  "title": "Tales from the Crypt: Demon Knight",
+  "englishTitle": "Demon Knight",
+  "year": 1995,
+  "director": "Ernest Dickerson",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0114608",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9bf431b1edc7eef4ab158ef5f3fbdf9f",
+  "cover": "covers/f466.jpg"
+ },
+ {
+  "id": "f467",
+  "title": "AVP: Requiem",
+  "englishTitle": "Aliens vs. Predator: Requiem",
+  "year": 2007,
+  "director": "Colin Strause, Greg Strause",
+  "genres": [
+   "Sci-fi",
+   "Gys",
+   "Action"
+  ],
+  "imdb": 4.6,
+  "imdbID": "tt0758730",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cedba9181e8ed28dac07038a1ba2f698",
+  "cover": "covers/f467.jpg"
+ },
+ {
+  "id": "f468",
+  "title": "Tales from the Darkside: The Movie",
+  "englishTitle": "Tales from the Darkside: The Movie",
+  "year": 1990,
+  "director": "John Harrison",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0100740",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8650a2d1c9b21d77e7d468bf12c9ddeb",
+  "cover": "covers/f468.jpg"
+ },
+ {
+  "id": "f469",
+  "title": "Stephen King's It",
+  "englishTitle": "It",
+  "year": 1990,
+  "director": "N/A",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0099864",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-miniserie",
+  "top": false,
+  "lent": false,
+  "coverId": "86867c678a33c09771c3d3dd3d0f989e",
+  "cover": "covers/f469.jpg"
+ },
+ {
+  "id": "f470",
+  "title": "Manden med plæneklipperen",
+  "englishTitle": "The Lawnmower Man",
+  "year": 1992,
+  "director": "Brett Leonard",
+  "genres": [
+   "Sci-fi",
+   "Gys"
+  ],
+  "imdb": 5.5,
+  "imdbID": "tt0104692",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "80d2fd59cd8aa7f2b1db22bcb97ecb89",
+  "cover": "covers/f470.jpg"
+ },
+ {
+  "id": "f471",
+  "title": "Silver Bullet",
+  "englishTitle": "Silver Bullet",
+  "year": 1985,
+  "director": "Daniel Attias",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0090021",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f317cacc67dc032f543e9532bb93e578",
+  "cover": "covers/f471.jpg"
+ },
+ {
+  "id": "f472",
+  "title": "Sleepwalkers",
+  "englishTitle": "Sleepwalkers",
+  "year": 1992,
+  "director": "Mick Garris",
+  "genres": [
+   "Gys",
+   "Fantasy"
+  ],
+  "imdb": 5.4,
+  "imdbID": "tt0105428",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6be0f7b426976f17dee378a66bf1dcf0",
+  "cover": "covers/f472.jpg"
+ },
+ {
+  "id": "f473",
+  "title": "Begærets butik",
+  "englishTitle": "Needful Things",
+  "year": 1993,
+  "director": "Fraser C. Heston",
+  "genres": [
+   "Gys",
+   "Fantasy"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt0107665",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3983110b79ddf68020405591789e11c0",
+  "cover": "covers/f473.jpg"
+ },
+ {
+  "id": "f474",
+  "title": "The Stand",
+  "englishTitle": "The Stand",
+  "year": 1994,
+  "director": "N/A",
+  "genres": [
+   "Gys",
+   "Drama",
+   "Fantasy"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0108941",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-miniserie",
+  "top": false,
+  "lent": false,
+  "coverId": "a2ff41f333ab6da5fee5076bc179199d",
+  "cover": "covers/f474.jpg"
+ },
+ {
+  "id": "f475",
+  "title": "Pet Sematary",
+  "englishTitle": "Pet Sematary",
+  "year": 1989,
+  "director": "Mary Lambert",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.5,
+  "imdbID": "tt0098084",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8070d997daeaf42a0f0af6032b08e362",
+  "cover": "covers/f475.jpg"
+ },
+ {
+  "id": "f476",
+  "title": "Graveyard Shift",
+  "englishTitle": "Graveyard Shift",
+  "year": 1990,
+  "director": "Ralph S. Singleton",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 5,
+  "imdbID": "tt0099697",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "91a31d00bec1c592e351b9968b217bce",
+  "cover": "covers/f476.jpg"
+ },
+ {
+  "id": "f477",
+  "title": "Children of the Corn",
+  "englishTitle": "Children of the Corn",
+  "year": 1984,
+  "director": "Fritz Kiersch",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 5.6,
+  "imdbID": "tt0087050",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": null,
+  "cover": null
+ },
+ {
+  "id": "f478",
+  "title": "Children of the Corn II",
+  "englishTitle": "Children of the Corn II: The Final Sacrifice",
+  "year": 1993,
+  "director": "David Price",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 4.4,
+  "imdbID": "tt0106557",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "addbc56be891e70e775bdd42a0a68e03",
+  "cover": "covers/f478.jpg"
+ },
+ {
+  "id": "f479",
+  "title": "Riding the Bullet",
+  "englishTitle": "Riding the Bullet",
+  "year": 2005,
+  "director": "Mick Garris",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 5.2,
+  "imdbID": "tt0355954",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "154723d3a65237fb7ea2a09bdeb3cfcd",
+  "cover": "covers/f479.jpg"
+ },
+ {
+  "id": "f480",
+  "title": "Salem's Lot",
+  "englishTitle": "Salem's Lot",
+  "year": 2004,
+  "director": "N/A",
+  "genres": [
+   "Gys",
+   "Drama"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0355987",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-miniserie",
+  "top": false,
+  "lent": false,
+  "coverId": "7ee1e83bc64cab689ff554b1e1a7e00f",
+  "cover": "covers/f480.jpg"
+ },
+ {
+  "id": "f481",
+  "title": "Nightmares & Dreamscapes",
+  "englishTitle": "Nightmares & Dreamscapes: From the Stories of Stephen King",
+  "year": 2006,
+  "director": "N/A",
+  "genres": [
+   "Gys",
+   "Fantasy"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0481452",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-serie",
+  "top": false,
+  "lent": false,
+  "coverId": "3d06898ac4d1f857298ef1a57222a049",
+  "cover": "covers/f481.jpg"
+ },
+ {
+  "id": "f482",
+  "title": "The Dead Zone",
+  "englishTitle": "The Dead Zone",
+  "year": 1983,
+  "director": "David Cronenberg",
+  "genres": [
+   "Gys",
+   "Sci-fi",
+   "Thriller"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0085407",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Double DVD med Firestarter",
+  "top": false,
+  "lent": false,
+  "coverId": "889dbc00bda385f19424801864349976",
+  "cover": "covers/f482.jpg"
+ },
+ {
+  "id": "f483",
+  "title": "Firestarter",
+  "englishTitle": "Firestarter",
+  "year": 1984,
+  "director": "Mark L. Lester",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt0087262",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Double DVD med The Dead Zone",
+  "top": false,
+  "lent": false,
+  "coverId": "3a79fbad5320e11863bcaf5629375b7f",
+  "cover": "covers/f483.jpg"
+ },
+ {
+  "id": "f484",
+  "title": "The Mist",
+  "englishTitle": "The Mist",
+  "year": 2007,
+  "director": "Frank Darabont",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0884328",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3d8dc82bfea405ef27b66b6edc9ad7aa",
+  "cover": "covers/f484.jpg"
+ },
+ {
+  "id": "f485",
+  "title": "Dreamcatcher",
+  "englishTitle": "Dreamcatcher",
+  "year": 2003,
+  "director": "Lawrence Kasdan",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 5.6,
+  "imdbID": "tt0285531",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "31f5043cb8732cd0be39000f578227c1",
+  "cover": "covers/f485.jpg"
+ },
+ {
+  "id": "f486",
+  "title": "Jaws 2",
+  "englishTitle": "Jaws 2",
+  "year": 1978,
+  "director": "Jeannot Szwarc",
+  "genres": [
+   "Gys",
+   "Thriller"
+  ],
+  "imdb": 5.8,
+  "imdbID": "tt0077766",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: Jaws 2, 3 & The Revenge",
+  "top": false,
+  "lent": false,
+  "coverId": "68fa542d6587b56d1409ea9250ceb665",
+  "cover": "covers/f486.jpg"
+ },
+ {
+  "id": "f487",
+  "title": "Jaws 3",
+  "englishTitle": "Jaws 3-D",
+  "year": 1983,
+  "director": "Joe Alves",
+  "genres": [
+   "Gys",
+   "Thriller"
+  ],
+  "imdb": 3.8,
+  "imdbID": "tt0085750",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: Jaws 2, 3 & The Revenge",
+  "top": false,
+  "lent": false,
+  "coverId": "694b0fff2022a5f88b1f57f27844e820",
+  "cover": "covers/f487.jpg"
+ },
+ {
+  "id": "f488",
+  "title": "Jaws: The Revenge",
+  "englishTitle": "Jaws: The Revenge",
+  "year": 1987,
+  "director": "Joseph Sargent",
+  "genres": [
+   "Gys",
+   "Thriller"
+  ],
+  "imdb": 3.1,
+  "imdbID": "tt0093300",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: Jaws 2, 3 & The Revenge",
+  "top": false,
+  "lent": false,
+  "coverId": "89f773420b5ccd374ffbb36943ae883f",
+  "cover": "covers/f488.jpg"
+ },
+ {
+  "id": "f489",
+  "title": "The Changeling",
+  "englishTitle": "The Changeling",
+  "year": 1980,
+  "director": "Peter Medak",
+  "genres": [
+   "Gys",
+   "Mysterie"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0080516",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ad16985d25600a19ad7697c65bb950e8",
+  "cover": "covers/f489.jpg"
+ },
+ {
+  "id": "f490",
+  "title": "The Gathering",
+  "englishTitle": "The Gathering",
+  "year": 2003,
+  "director": "Brian Gilbert",
+  "genres": [
+   "Gys",
+   "Mysterie"
+  ],
+  "imdb": 5.6,
+  "imdbID": "tt0294594",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Double feature med Jeepers Creepers",
+  "top": false,
+  "lent": false,
+  "coverId": "3c2730164e8bea6f9232f0e93bf7e840",
+  "cover": "covers/f490.jpg"
+ },
+ {
+  "id": "f491",
+  "title": "Jeepers Creepers",
+  "englishTitle": "Jeepers Creepers",
+  "year": 2001,
+  "director": "Victor Salva",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt0263488",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Double feature med The Gathering",
+  "top": false,
+  "lent": false,
+  "coverId": "788a224eea05df9a0030a71daa1f3db2",
+  "cover": "covers/f491.jpg"
+ },
+ {
+  "id": "f492",
+  "title": "Brainscan",
+  "englishTitle": "Brainscan",
+  "year": 1994,
+  "director": "John Flynn",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 6,
+  "imdbID": "tt0109327",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Double feature med The Calling",
+  "top": false,
+  "lent": false,
+  "coverId": "a855e415c2545fec76937d7fecc04295",
+  "cover": "covers/f492.jpg"
+ },
+ {
+  "id": "f493",
+  "title": "The Calling",
+  "englishTitle": "The Calling",
+  "year": 2000,
+  "director": "Richard Caesar",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 4.3,
+  "imdbID": "tt0218067",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Double feature med Brainscan",
+  "top": false,
+  "lent": false,
+  "coverId": "1ee9609af8e22fbf353c1fe72e9c7097",
+  "cover": "covers/f493.jpg"
+ },
+ {
+  "id": "f494",
+  "title": "Phantoms",
+  "englishTitle": "Phantoms",
+  "year": 1998,
+  "director": "Joe Chappelle",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 5.5,
+  "imdbID": "tt0119891",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Double feature med Mimic",
+  "top": false,
+  "lent": false,
+  "coverId": "5ad197ae370d9475a478f06e552276ad",
+  "cover": "covers/f494.jpg"
+ },
+ {
+  "id": "f495",
+  "title": "Mimic",
+  "englishTitle": "Mimic",
+  "year": 1997,
+  "director": "Guillermo del Toro",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 6,
+  "imdbID": "tt0119675",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ba82b588f242224c41c5d5bf126f8155",
+  "cover": "covers/f495.jpg"
+ },
+ {
+  "id": "f496",
+  "title": "Ghostwatch",
+  "englishTitle": "Ghostwatch",
+  "year": 1992,
+  "director": "Lesley Manning",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0200659",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cefb58a7db888e95db6c3edb3f8dee94",
+  "cover": "covers/f496.jpg"
+ },
+ {
+  "id": "f497",
+  "title": "Ravenous",
+  "englishTitle": "Ravenous",
+  "year": 1999,
+  "director": "Antonia Bird",
+  "genres": [
+   "Gys",
+   "Western"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0129332",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7fa9a53a7fcd20a047445fb480b72d7e",
+  "cover": "covers/f497.jpg"
+ },
+ {
+  "id": "f498",
+  "title": "The Frighteners",
+  "englishTitle": "The Frighteners",
+  "year": 1996,
+  "director": "Peter Jackson",
+  "genres": [
+   "Gys",
+   "Komedie",
+   "Fantasy"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0116365",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "69d9d3d108dce0a2fc889c00abcd77a7",
+  "cover": "covers/f498.jpg"
+ },
+ {
+  "id": "f499",
+  "title": "Waxwork",
+  "englishTitle": "Waxwork",
+  "year": 1988,
+  "director": "Anthony Hickox",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt0096426",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6d6ec1e3ee55a199c6fdc20d3138b7e5",
+  "cover": "covers/f499.jpg"
+ },
+ {
+  "id": "f500",
+  "title": "The Devil Rides Out",
+  "englishTitle": "The Devil Rides Out",
+  "year": 1968,
+  "director": "Terence Fisher",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0062885",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "05382e140d09f408e013fc798cb7cc10",
+  "cover": "covers/f500.jpg"
+ },
+ {
+  "id": "f501",
+  "title": "Disturbia",
+  "englishTitle": "Disturbia",
+  "year": 2007,
+  "director": "D.J. Caruso",
+  "genres": [
+   "Thriller"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0486822",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "579183749ac6baac4ccda9f4d1d7ee01",
+  "cover": "covers/f501.jpg"
+ },
+ {
+  "id": "f502",
+  "title": "La main qui tue",
+  "englishTitle": "Idle Hands",
+  "year": 1999,
+  "director": "Rodman Flender",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt0138510",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b11a71f08ea4d50cf2df5b18b88c1626",
+  "cover": "covers/f502.jpg"
+ },
+ {
+  "id": "f503",
+  "title": "High Tension",
+  "englishTitle": "High Tension",
+  "year": 2005,
+  "director": "Alexandre Aja",
+  "genres": [
+   "Gys",
+   "Thriller"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0338095",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "be1631fa392c08ace9fbece2b1c58a7e",
+  "cover": "covers/f503.jpg"
+ },
+ {
+  "id": "f504",
+  "title": "The Descent",
+  "englishTitle": "The Descent",
+  "year": 2006,
+  "director": "Neil Marshall",
+  "genres": [
+   "Gys",
+   "Eventyr"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt0435625",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3c6e48ec09b80ed2b02cbdbacd7061ac",
+  "cover": "covers/f504.jpg"
+ },
+ {
+  "id": "f505",
+  "title": "Event Horizon",
+  "englishTitle": "Event Horizon",
+  "year": 1997,
+  "director": "Paul W.S. Anderson",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0119081",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "87f0187b98e6c06c92bf8e35d790d3d6",
+  "cover": "covers/f505.jpg"
+ },
+ {
+  "id": "f506",
+  "title": "Talk to Me",
+  "englishTitle": "Talk to Me",
+  "year": 2022,
+  "director": "Julian Guerrieri, Farhan Kamdar",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": null,
+  "imdbID": "tt23131820",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": null,
+  "cover": null
+ },
+ {
+  "id": "f507",
+  "title": "[REC]",
+  "englishTitle": "[Rec]",
+  "year": 2007,
+  "director": "Jaume Balagueró, Paco Plaza",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt1038988",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "25a1f493b6f4d045e9f49ae02e34ea41",
+  "cover": "covers/f507.jpg"
+ },
+ {
+  "id": "f508",
+  "title": "The Orphanage",
+  "englishTitle": "The Orphanage",
+  "year": 2008,
+  "director": "J.A. Bayona",
+  "genres": [
+   "Gys",
+   "Drama"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0464141",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9fb9e8db572ed59911c2bfa95524e244",
+  "cover": "covers/f508.jpg"
+ },
+ {
+  "id": "f509",
+  "title": "Deep Blue Sea",
+  "englishTitle": "Deep Blue Sea",
+  "year": 1999,
+  "director": "Renny Harlin",
+  "genres": [
+   "Action",
+   "Sci-fi",
+   "Gys"
+  ],
+  "imdb": 6,
+  "imdbID": "tt0149261",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2c2a30b1759b2307c8b36ebd5be51df5",
+  "cover": "covers/f509.jpg"
+ },
+ {
+  "id": "f510",
+  "title": "The Gate",
+  "englishTitle": "The Gate",
+  "year": 1987,
+  "director": "Tibor Takács",
+  "genres": [
+   "Gys",
+   "Fantasy"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt0093075",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4e1583ec85047a1d9b51243fb3be8430",
+  "cover": "covers/f510.jpg"
+ },
+ {
+  "id": "f511",
+  "title": "The Wolfman",
+  "englishTitle": "The Wolfman",
+  "year": 2010,
+  "director": "Joe Johnston",
+  "genres": [
+   "Gys",
+   "Drama"
+  ],
+  "imdb": 5.9,
+  "imdbID": "tt0780653",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "46c7199b717a85c34b2c53b00b5b7242",
+  "cover": "covers/f511.jpg"
+ },
+ {
+  "id": "f512",
+  "title": "Paranormal Activity",
+  "englishTitle": "Paranormal Activity",
+  "year": 2009,
+  "director": "Oren Peli",
+  "genres": [
+   "Gys",
+   "Mysterie"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt1179904",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2943e7d2ec849661927b9983d5822fb5",
+  "cover": "covers/f512.jpg"
+ },
+ {
+  "id": "f513",
+  "title": "The Mortuary Collection",
+  "englishTitle": "The Mortuary Collection",
+  "year": 2020,
+  "director": "Ryan Spindell",
+  "genres": [
+   "Gys",
+   "Fantasy"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt7781432",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6df3ed8c8473baf6db95513257744b6b",
+  "cover": "covers/f513.jpg"
+ },
+ {
+  "id": "f514",
+  "title": "From Hell",
+  "englishTitle": "From Hell",
+  "year": 2001,
+  "director": "Albert Hughes, Allen Hughes",
+  "genres": [
+   "Gys",
+   "Krimi",
+   "Mysterie"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0120681",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c07b96ac2f4566d572b45941cba2a22d",
+  "cover": "covers/f514.jpg"
+ },
+ {
+  "id": "f515",
+  "title": "Return of the Living Dead Part III",
+  "englishTitle": "Return of the Living Dead III",
+  "year": 1994,
+  "director": "Brian Yuzna",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 5.9,
+  "imdbID": "tt0107953",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "cf6f85c0a719b3f1bf2038a7073d1cb4",
+  "cover": "covers/f515.jpg"
+ },
+ {
+  "id": "f516",
+  "title": "Virus",
+  "englishTitle": "Virus",
+  "year": 1999,
+  "director": "John Bruno",
+  "genres": [
+   "Gys",
+   "Sci-fi",
+   "Action"
+  ],
+  "imdb": 5.1,
+  "imdbID": "tt0120458",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "56c345ea90e34d84f96dc50d34596d36",
+  "cover": "covers/f516.jpg"
+ },
+ {
+  "id": "f517",
+  "title": "Wolfen",
+  "englishTitle": "Wolfen",
+  "year": 1981,
+  "director": "Michael Wadleigh",
+  "genres": [
+   "Gys",
+   "Krimi"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt0083336",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a80b5bd807a99d835c3b828f25770611",
+  "cover": "covers/f517.jpg"
+ },
+ {
+  "id": "f518",
+  "title": "Damien – The Complete Series",
+  "englishTitle": "Damien",
+  "year": 2016,
+  "director": "N/A",
+  "genres": [
+   "Gys",
+   "Drama"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt4337944",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-serie",
+  "top": false,
+  "lent": false,
+  "coverId": "592b67a2f0784221b071bdf748b8d4ad",
+  "cover": "covers/f518.jpg"
+ },
+ {
+  "id": "f519",
+  "title": "28 Weeks Later",
+  "englishTitle": "28 Weeks Later",
+  "year": 2007,
+  "director": "Juan Carlos Fresnadillo",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0463854",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1c4f89b0835ebb83538c49c83f5bf325",
+  "cover": "covers/f519.jpg"
+ },
+ {
+  "id": "f520",
+  "title": "Henry: Portrait of a Serial Killer",
+  "englishTitle": "Henry: Portrait of a Serial Killer",
+  "year": 1986,
+  "director": "John McNaughton",
+  "genres": [
+   "Krimi",
+   "Gys"
+  ],
+  "imdb": 7,
+  "imdbID": "tt0099763",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "30346ebac2e6bed9c41ee5e56c936ffb",
+  "cover": "covers/f520.jpg"
+ },
+ {
+  "id": "f521",
+  "title": "The Others",
+  "englishTitle": "The Others",
+  "year": 2001,
+  "director": "Alejandro Amenábar",
+  "genres": [
+   "Gys",
+   "Mysterie"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt0230600",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8863a0e618a97a20bdefaac0b8290583",
+  "cover": "covers/f521.jpg"
+ },
+ {
+  "id": "f522",
+  "title": "Drag Me to Hell",
+  "englishTitle": "Drag Me to Hell",
+  "year": 2009,
+  "director": "Sam Raimi",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt1127180",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3ec27bfbca660d95258ad3d3e7e12d4e",
+  "cover": "covers/f522.jpg"
+ },
+ {
+  "id": "f523",
+  "title": "Silent Hill",
+  "englishTitle": "Silent Hill",
+  "year": 2006,
+  "director": "Christophe Gans",
+  "genres": [
+   "Gys",
+   "Mysterie"
+  ],
+  "imdb": 6.5,
+  "imdbID": "tt0384537",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9735b63b4af56a534f9da256adb71acc",
+  "cover": "covers/f523.jpg"
+ },
+ {
+  "id": "f524",
+  "title": "Devil",
+  "englishTitle": "Devil",
+  "year": 2010,
+  "director": "John Erick Dowdle",
+  "genres": [
+   "Gys",
+   "Mysterie",
+   "Thriller"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt1314655",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "50fdaf9d70c819e725c3d00080af6b90",
+  "cover": "covers/f524.jpg"
+ },
+ {
+  "id": "f525",
+  "title": "The Astronaut's Wife",
+  "englishTitle": "The Astronaut's Wife",
+  "year": 1999,
+  "director": "Rand Ravich",
+  "genres": [
+   "Sci-fi",
+   "Thriller"
+  ],
+  "imdb": 5.4,
+  "imdbID": "tt0138304",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "37b566520d6efba0744714e6d7f520cb",
+  "cover": "covers/f525.jpg"
+ },
+ {
+  "id": "f526",
+  "title": "Trick 'r Treat",
+  "englishTitle": "Trick 'r Treat",
+  "year": 2015,
+  "director": "Michael Dougherty",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0862856",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "73083939afe0593bc698c890aeaa6088",
+  "cover": "covers/f526.jpg"
+ },
+ {
+  "id": "f527",
+  "title": "The Howling",
+  "englishTitle": "The Howling",
+  "year": 1981,
+  "director": "Joe Dante",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.5,
+  "imdbID": "tt0082533",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "642465e51775e5683ec29a775e4d4743",
+  "cover": "covers/f527.jpg"
+ },
+ {
+  "id": "f528",
+  "title": "The Texas Chainsaw Massacre 2",
+  "englishTitle": "The Texas Chainsaw Massacre 2",
+  "year": 1986,
+  "director": "Tobe Hooper",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 5.6,
+  "imdbID": "tt0092076",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c24ef23ac5a22c6f4275a44080bf45d0",
+  "cover": "covers/f528.jpg"
+ },
+ {
+  "id": "f529",
+  "title": "Basket Case 2",
+  "englishTitle": "Basket Case 2",
+  "year": 1990,
+  "director": "Frank Henenlotter",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 5.4,
+  "imdbID": "tt0099108",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks med Basket Case 3",
+  "top": false,
+  "lent": false,
+  "coverId": "bde07d620e38a6d5591500825468dc1f",
+  "cover": "covers/f529.jpg"
+ },
+ {
+  "id": "f530",
+  "title": "Basket Case 3",
+  "englishTitle": "Basket Case 3: The Progeny",
+  "year": 1991,
+  "director": "Frank Henenlotter",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 4.8,
+  "imdbID": "tt0103773",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks med Basket Case 2",
+  "top": false,
+  "lent": false,
+  "coverId": "230093f7938360bc6d53c6ec63b70e3f",
+  "cover": "covers/f530.jpg"
+ },
+ {
+  "id": "f531",
+  "title": "Puppet Master vs Demonic Toys",
+  "englishTitle": "Puppet Master vs Demonic Toys",
+  "year": 2004,
+  "director": "Ted Nicolaou",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 3.9,
+  "imdbID": "tt0431340",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c44164aebcf73f4cf5a91596ac6a1ea2",
+  "cover": "covers/f531.jpg"
+ },
+ {
+  "id": "f532",
+  "title": "Pumpkinhead",
+  "englishTitle": "Pumpkinhead",
+  "year": 1989,
+  "director": "Stan Winston",
+  "genres": [
+   "Gys",
+   "Fantasy"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0095925",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "32be9911bc769f873ae9cffedb440dee",
+  "cover": "covers/f532.jpg"
+ },
+ {
+  "id": "f533",
+  "title": "Screamers",
+  "englishTitle": "Screamers",
+  "year": 1996,
+  "director": "Christian Duguay",
+  "genres": [
+   "Sci-fi",
+   "Gys"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt0114367",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f69d20c6e830f3897b39805d826a2111",
+  "cover": "covers/f533.jpg"
+ },
+ {
+  "id": "f534",
+  "title": "Squirm",
+  "englishTitle": "Squirm",
+  "year": 1976,
+  "director": "Jeff Lieberman",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 4.9,
+  "imdbID": "tt0075261",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f04e49dbe4c8582761dea448d8cbf939",
+  "cover": "covers/f534.jpg"
+ },
+ {
+  "id": "f535",
+  "title": "Duellen",
+  "englishTitle": "Duel",
+  "year": 1971,
+  "director": "Steven Spielberg",
+  "genres": [
+   "Thriller",
+   "Action"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt0067023",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5731309405deb8072967d2de901c7fe7",
+  "cover": "covers/f535.jpg"
+ },
+ {
+  "id": "f536",
+  "title": "Child's Play",
+  "englishTitle": "Child's Play",
+  "year": 1988,
+  "director": "Tom Holland",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0094862",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b1eba3a2cb6c63c62265915ea21851fb",
+  "cover": "covers/f536.jpg"
+ },
+ {
+  "id": "f537",
+  "title": "Jason X",
+  "englishTitle": "Jason X",
+  "year": 2002,
+  "director": "James Isaac",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 4.5,
+  "imdbID": "tt0211443",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a30775f8f1a62b5dc4696a8820e6b161",
+  "cover": "covers/f537.jpg"
+ },
+ {
+  "id": "f538",
+  "title": "Slither",
+  "englishTitle": "Slither",
+  "year": 2006,
+  "director": "James Gunn",
+  "genres": [
+   "Gys",
+   "Komedie",
+   "Sci-fi"
+  ],
+  "imdb": 6.5,
+  "imdbID": "tt0439815",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "c058866280d93192329d28d27ded0e05",
+  "cover": "covers/f538.jpg"
+ },
+ {
+  "id": "f539",
+  "title": "I Saw the Devil",
+  "englishTitle": "I Saw the Devil",
+  "year": 2010,
+  "director": "Kim Jee-woon",
+  "genres": [
+   "Thriller",
+   "Krimi",
+   "Gys"
+  ],
+  "imdb": 7.8,
+  "imdbID": "tt1588170",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e2514190425cd1a47796229d09a30ceb",
+  "cover": "covers/f539.jpg"
+ },
+ {
+  "id": "f540",
+  "title": "Zombie Strippers",
+  "englishTitle": "Zombie Strippers!",
+  "year": 2008,
+  "director": "Jay Lee",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 4.1,
+  "imdbID": "tt0960890",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "700dc947a5269d0a3ba1b5d7974e6e9a",
+  "cover": "covers/f540.jpg"
+ },
+ {
+  "id": "f541",
+  "title": "Cabin Fever",
+  "englishTitle": "Cabin Fever",
+  "year": 2003,
+  "director": "Eli Roth",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 5.6,
+  "imdbID": "tt0303816",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "dcbfb0464b00aa2717cf1fe7d72cf4f1",
+  "cover": "covers/f541.jpg"
+ },
+ {
+  "id": "f542",
+  "title": "Teeth",
+  "englishTitle": "Teeth",
+  "year": 2007,
+  "director": "John Kennedy, Ruairí O'Brien",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt1018942",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "eafd3569f1594211fa7282c864968190",
+  "cover": "covers/f542.jpg"
+ },
+ {
+  "id": "f543",
+  "title": "Daybreakers",
+  "englishTitle": "Daybreakers",
+  "year": 2010,
+  "director": "Michael Spierig, Peter Spierig",
+  "genres": [
+   "Gys",
+   "Sci-fi",
+   "Action"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0433362",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0abf356e926adf1dc343a54e3e5337ec",
+  "cover": "covers/f543.jpg"
+ },
+ {
+  "id": "f544",
+  "title": "Land of the Dead",
+  "englishTitle": "Land of the Dead",
+  "year": 2005,
+  "director": "George A. Romero",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0418819",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0562150c0d7504b53ee79a9f3bd09484",
+  "cover": "covers/f544.jpg"
+ },
+ {
+  "id": "f545",
+  "title": "Day of the Dead",
+  "englishTitle": "Day of the Dead",
+  "year": 1985,
+  "director": "George A. Romero",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0088993",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "87bb3e85af733299023f392caeadbc53",
+  "cover": "covers/f545.jpg"
+ },
+ {
+  "id": "f546",
+  "title": "Child's Play 2",
+  "englishTitle": "Child's Play 2",
+  "year": 1990,
+  "director": "John Lafia",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6,
+  "imdbID": "tt0099253",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5ab2e8c7c8a7747bc7837d2be8fcc74c",
+  "cover": "covers/f546.jpg"
+ },
+ {
+  "id": "f547",
+  "title": "The Blob",
+  "englishTitle": "The Blob",
+  "year": 1988,
+  "director": "Chuck Russell",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0094761",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "431c7dcdecbbfe85a8a61a6f24dc8946",
+  "cover": "covers/f547.jpg"
+ },
+ {
+  "id": "f548",
+  "title": "Final Destination",
+  "englishTitle": "Final Destination",
+  "year": 2000,
+  "director": "James Wong",
+  "genres": [
+   "Gys",
+   "Thriller"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0195714",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e518fe682b3ae070ab2479550a985ff1",
+  "cover": "covers/f548.jpg"
+ },
+ {
+  "id": "f549",
+  "title": "The Final Destination",
+  "englishTitle": "The Final Destination",
+  "year": 2009,
+  "director": "David R. Ellis",
+  "genres": [
+   "Gys",
+   "Thriller"
+  ],
+  "imdb": 5.1,
+  "imdbID": "tt1144884",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "3-D",
+  "top": false,
+  "lent": false,
+  "coverId": "98c83748938831446c0bee32bdf999ea",
+  "cover": "covers/f549.jpg"
+ },
+ {
+  "id": "f550",
+  "title": "Hellraiser",
+  "englishTitle": "Hellraiser",
+  "year": 1987,
+  "director": "Clive Barker",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0093177",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "70ac0ca07f9ea52de0237fd6478ca40e",
+  "cover": "covers/f550.jpg"
+ },
+ {
+  "id": "f551",
+  "title": "Hellraiser II",
+  "englishTitle": "Hellbound: Hellraiser II",
+  "year": 1988,
+  "director": "Tony Randel",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0095294",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8553654bc8a77c5bf71f3bd780662a74",
+  "cover": "covers/f551.jpg"
+ },
+ {
+  "id": "f552",
+  "title": "Hellraiser III",
+  "englishTitle": "Hellraiser III: Hell on Earth",
+  "year": 1992,
+  "director": "Anthony Hickox",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 5.5,
+  "imdbID": "tt0104409",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8326fe3c50f4d8eaf7ea82e27d6fa352",
+  "cover": "covers/f552.jpg"
+ },
+ {
+  "id": "f553",
+  "title": "Demons",
+  "englishTitle": "Demons",
+  "year": 1986,
+  "director": "Lamberto Bava",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0089013",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "050a9510e581a90353776c06aa87a56e",
+  "cover": "covers/f553.jpg"
+ },
+ {
+  "id": "f554",
+  "title": "Demons 2",
+  "englishTitle": "Demons 2",
+  "year": 1987,
+  "director": "Lamberto Bava",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 5.9,
+  "imdbID": "tt0090930",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7a35722e496929d64b1ab229f4b88181",
+  "cover": "covers/f554.jpg"
+ },
+ {
+  "id": "f555",
+  "title": "The Amityville Horror",
+  "englishTitle": "The Amityville Horror",
+  "year": 1979,
+  "director": "Stuart Rosenberg",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0078767",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "167ba2aad15778d268daf6feabe9212a",
+  "cover": "covers/f555.jpg"
+ },
+ {
+  "id": "f556",
+  "title": "Forgotten Silver",
+  "englishTitle": "Forgotten Silver",
+  "year": 1995,
+  "director": "Costa Botes, Peter Jackson",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0116344",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0aa53f1f3dea5f00a9dfef8b635ff431",
+  "cover": "covers/f556.jpg"
+ },
+ {
+  "id": "f557",
+  "title": "Meet the Feebles",
+  "englishTitle": "Meet the Feebles",
+  "year": 1989,
+  "director": "Peter Jackson",
+  "genres": [
+   "Komedie",
+   "Musical"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0097858",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "53708d0f23da9fbdba5748adf144717b",
+  "cover": "covers/f557.jpg"
+ },
+ {
+  "id": "f558",
+  "title": "Braindead",
+  "englishTitle": "Braindead",
+  "year": 1993,
+  "director": "Peter Jackson",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0103873",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3be19aa80715fa2a25e8c0bdd1a5dd24",
+  "cover": "covers/f558.jpg"
+ },
+ {
+  "id": "f559",
+  "title": "Tremors",
+  "englishTitle": "Tremors",
+  "year": 1990,
+  "director": "Ron Underwood",
+  "genres": [
+   "Gys",
+   "Komedie",
+   "Sci-fi"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt0100814",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: Tremors 1-3",
+  "top": false,
+  "lent": false,
+  "coverId": "feff3e3918496db1b0a5a58a7ad8c617",
+  "cover": "covers/f559.jpg"
+ },
+ {
+  "id": "f560",
+  "title": "Tremors II",
+  "englishTitle": "Tremors 2: Aftershocks",
+  "year": 1996,
+  "director": "S.S. Wilson",
+  "genres": [
+   "Gys",
+   "Komedie",
+   "Sci-fi"
+  ],
+  "imdb": 6,
+  "imdbID": "tt0114720",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: Tremors 1-3",
+  "top": false,
+  "lent": false,
+  "coverId": "ea5e9ba8ea8ed4e828f5138d07ab3fb5",
+  "cover": "covers/f560.jpg"
+ },
+ {
+  "id": "f561",
+  "title": "Tremors III",
+  "englishTitle": "Tremors 3: Back to Perfection",
+  "year": 2001,
+  "director": "Brent Maddock",
+  "genres": [
+   "Gys",
+   "Komedie",
+   "Sci-fi"
+  ],
+  "imdb": 5.3,
+  "imdbID": "tt0259685",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: Tremors 1-3",
+  "top": false,
+  "lent": false,
+  "coverId": "92f1ccf07d51ee38026a398adedd94d9",
+  "cover": "covers/f561.jpg"
+ },
+ {
+  "id": "f562",
+  "title": "Tegnet",
+  "englishTitle": "The Omen",
+  "year": 1976,
+  "director": "Richard Donner",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt0075005",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: The Omen 1-3",
+  "top": false,
+  "lent": false,
+  "coverId": "7df8032da447120b76f0df9f270e0e48",
+  "cover": "covers/f562.jpg"
+ },
+ {
+  "id": "f563",
+  "title": "Tegnet II",
+  "englishTitle": "Damien: Omen II",
+  "year": 1978,
+  "director": "Don Taylor, Mike Hodges",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0077394",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: The Omen 1-3",
+  "top": false,
+  "lent": false,
+  "coverId": "08c52e81683e5e8b56fb5ecae16cf418",
+  "cover": "covers/f563.jpg"
+ },
+ {
+  "id": "f564",
+  "title": "Tegnet III",
+  "englishTitle": "Omen III: The Final Conflict",
+  "year": 1981,
+  "director": "Graham Baker",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 5.5,
+  "imdbID": "tt0082377",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Boks: The Omen 1-3",
+  "top": false,
+  "lent": false,
+  "coverId": "016b900698c06e907452bc659249b057",
+  "cover": "covers/f564.jpg"
+ },
+ {
+  "id": "f565",
+  "title": "Time Bandits",
+  "englishTitle": "Time Bandits",
+  "year": 1981,
+  "director": "Terry Gilliam",
+  "genres": [
+   "Eventyr",
+   "Fantasy",
+   "Komedie"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0081633",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a8bbf1a3a11bba520d006376edc3450a",
+  "cover": "covers/f565.jpg"
+ },
+ {
+  "id": "f566",
+  "title": "The Substitute 2",
+  "englishTitle": "The Substitute 2: School's Out",
+  "year": 1998,
+  "director": "Steven Pearl",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "imdb": 5.2,
+  "imdbID": "tt0120847",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6ad16539ed05a121b26d2c010c0b6518",
+  "cover": "covers/f566.jpg"
+ },
+ {
+  "id": "f567",
+  "title": "Den sidste mohikaner",
+  "englishTitle": "The Last of the Mohicans",
+  "year": 1992,
+  "director": "Michael Mann",
+  "genres": [
+   "Eventyr",
+   "Drama"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt0104691",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "fc5dd1fb6e2879b15c914b13944f91a8",
+  "cover": "covers/f567.jpg"
+ },
+ {
+  "id": "f568",
+  "title": "Criminal",
+  "englishTitle": "Criminal",
+  "year": 2016,
+  "director": "Ariel Vromen",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt3014866",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "74b79dd96fc44b248be83d1cd595d49a",
+  "cover": "covers/f568.jpg"
+ },
+ {
+  "id": "f569",
+  "title": "White God",
+  "englishTitle": "White God",
+  "year": 2014,
+  "director": "Kornél Mundruczó",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt2844798",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "82dc55bca093d02e145aaa887b202902",
+  "cover": "covers/f569.jpg"
+ },
+ {
+  "id": "f570",
+  "title": "Crying Freeman",
+  "englishTitle": "Crying Freeman",
+  "year": 1996,
+  "director": "Christophe Gans",
+  "genres": [
+   "Action",
+   "Krimi"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0112750",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "e349acbec22c162595f16e451523e941",
+  "cover": "covers/f570.jpg"
+ },
+ {
+  "id": "f571",
+  "title": "Dark Angel",
+  "englishTitle": "Dark Angel",
+  "year": 1990,
+  "director": "Craig R. Baxley",
+  "genres": [
+   "Action",
+   "Sci-fi"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt0099817",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1b708bae13d16f523b1a1a8338b03f08",
+  "cover": "covers/f571.jpg"
+ },
+ {
+  "id": "f572",
+  "title": "Universal Soldier",
+  "englishTitle": "Universal Soldier",
+  "year": 1992,
+  "director": "Roland Emmerich",
+  "genres": [
+   "Action",
+   "Sci-fi"
+  ],
+  "imdb": 6.1,
+  "imdbID": "tt0105698",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0e4f094e822a217ffeaf149649ac334c",
+  "cover": "covers/f572.jpg"
+ },
+ {
+  "id": "f573",
+  "title": "Step Brothers",
+  "englishTitle": "Step Brothers",
+  "year": 2008,
+  "director": "Adam McKay",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0838283",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "ebc66b7a6982db68de1153673ce9342d",
+  "cover": "covers/f573.jpg"
+ },
+ {
+  "id": "f574",
+  "title": "Evigt solskin i et pletfrit sind",
+  "englishTitle": "Eternal Sunshine of the Spotless Mind",
+  "year": 2004,
+  "director": "Michel Gondry",
+  "genres": [
+   "Drama",
+   "Romantik",
+   "Sci-fi"
+  ],
+  "imdb": 8.3,
+  "imdbID": "tt0338013",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "096a7c852d66e3f9a8aa2f9af13f90aa",
+  "cover": "covers/f574.jpg"
+ },
+ {
+  "id": "f575",
+  "title": "Bad Santa",
+  "englishTitle": "Bad Santa",
+  "year": 2003,
+  "director": "Terry Zwigoff",
+  "genres": [
+   "Komedie",
+   "Krimi"
+  ],
+  "imdb": 7,
+  "imdbID": "tt0307987",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3869aa23900b619c092a4deb200b17cd",
+  "cover": "covers/f575.jpg"
+ },
+ {
+  "id": "f576",
+  "title": "Clerks",
+  "englishTitle": "Clerks",
+  "year": 1994,
+  "director": "Kevin Smith",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 7.7,
+  "imdbID": "tt0109445",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "10th Anniversary, 3 discs",
+  "top": false,
+  "lent": false,
+  "coverId": "c6808e0c93c29656bd1f5125a58a5bdf",
+  "cover": "covers/f576.jpg"
+ },
+ {
+  "id": "f577",
+  "title": "Clerks II",
+  "englishTitle": "Clerks II",
+  "year": 2006,
+  "director": "Kevin Smith",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0424345",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "55ff5cc0ee969c3e06556d9802528242",
+  "cover": "covers/f577.jpg"
+ },
+ {
+  "id": "f578",
+  "title": "Clerks III",
+  "englishTitle": "Clerks III",
+  "year": 2022,
+  "director": "Kevin Smith",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt11128440",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2e10befdfc996e0c2c23d97729a18bed",
+  "cover": "covers/f578.jpg"
+ },
+ {
+  "id": "f579",
+  "title": "Crazy, Stupid, Love.",
+  "englishTitle": "Crazy, Stupid, Love.",
+  "year": 2011,
+  "director": "Glenn Ficarra, John Requa",
+  "genres": [
+   "Komedie",
+   "Romantik"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt1570728",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "74d96f4e10ac228749589b7c65315bb3",
+  "cover": "covers/f579.jpg"
+ },
+ {
+  "id": "f580",
+  "title": "Dracula 3000",
+  "englishTitle": "Dracula 3000",
+  "year": 2004,
+  "director": "Darrell Roodt",
+  "genres": [
+   "Gys",
+   "Sci-fi"
+  ],
+  "imdb": 2.1,
+  "imdbID": "tt0367677",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "aaa5c390c5ba2aa5310228e1a35b9981",
+  "cover": "covers/f580.jpg"
+ },
+ {
+  "id": "f581",
+  "title": "Frogs",
+  "englishTitle": "Frogs",
+  "year": 1972,
+  "director": "George McCowan",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 4.5,
+  "imdbID": "tt0068615",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a4d0882b1d83e46961eca5e15c3bd79c",
+  "cover": "covers/f581.jpg"
+ },
+ {
+  "id": "f582",
+  "title": "Something Wild",
+  "englishTitle": "Something Wild",
+  "year": 1986,
+  "director": "Jonathan Demme",
+  "genres": [
+   "Komedie",
+   "Krimi"
+  ],
+  "imdb": 6.9,
+  "imdbID": "tt0091983",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "Criterion Collection",
+  "top": false,
+  "lent": false,
+  "coverId": "64b72a19168268642b2a04bf6c1ea9b4",
+  "cover": "covers/f582.jpg"
+ },
+ {
+  "id": "f583",
+  "title": "Druk",
+  "englishTitle": "Another Round",
+  "year": 2020,
+  "director": "Thomas Vinterberg",
+  "genres": [
+   "Drama",
+   "Komedie"
+  ],
+  "imdb": 7.7,
+  "imdbID": "tt10288566",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f21d4d45ac35e06db9e47c6b2b5febf4",
+  "cover": "covers/f583.jpg"
+ },
+ {
+  "id": "f584",
+  "title": "Go",
+  "englishTitle": "Go",
+  "year": 1999,
+  "director": "Doug Liman",
+  "genres": [
+   "Komedie",
+   "Krimi"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt0139239",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "dad042b971d988aad7d1aadc15bdc7a7",
+  "cover": "covers/f584.jpg"
+ },
+ {
+  "id": "f585",
+  "title": "Night of the Creeps",
+  "englishTitle": "Night of the Creeps",
+  "year": 1986,
+  "director": "Fred Dekker",
+  "genres": [
+   "Gys",
+   "Komedie",
+   "Sci-fi"
+  ],
+  "imdb": 6.7,
+  "imdbID": "tt0091630",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "11a6a46e5cd472ac0942b6892e7202ee",
+  "cover": "covers/f585.jpg"
+ },
+ {
+  "id": "f586",
+  "title": "Bullitt",
+  "englishTitle": "Bullitt",
+  "year": 1968,
+  "director": "Peter Yates",
+  "genres": [
+   "Action",
+   "Krimi",
+   "Thriller"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0062765",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6af15a2704626ae4f3d20a36516c26a5",
+  "cover": "covers/f586.jpg"
+ },
+ {
+  "id": "f587",
+  "title": "Office Space",
+  "englishTitle": "Office Space",
+  "year": 1999,
+  "director": "Mike Judge",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt0151804",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9e32019da80f4790631ae7632bbd89cd",
+  "cover": "covers/f587.jpg"
+ },
+ {
+  "id": "f588",
+  "title": "Dogma",
+  "englishTitle": "Dogma",
+  "year": 1999,
+  "director": "Kevin Smith",
+  "genres": [
+   "Komedie",
+   "Fantasy"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0120655",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "46ac0edfcadaa473d333369ea5e6c272",
+  "cover": "covers/f588.jpg"
+ },
+ {
+  "id": "f589",
+  "title": "Borat",
+  "englishTitle": "Borat",
+  "year": 2006,
+  "director": "Larry Charles",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0443453",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "157a647fe2dd6053945701313674a674",
+  "cover": "covers/f589.jpg"
+ },
+ {
+  "id": "f590",
+  "title": "Kick-Ass",
+  "englishTitle": "Kick-Ass",
+  "year": 2010,
+  "director": "Matthew Vaughn",
+  "genres": [
+   "Action",
+   "Komedie"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt1250777",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "16d97e9a5df1adf440a748c190f035a8",
+  "cover": "covers/f590.jpg"
+ },
+ {
+  "id": "f591",
+  "title": "The Beyond",
+  "englishTitle": "The Beyond",
+  "year": 1981,
+  "director": "Lucio Fulci",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt0082307",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "72eebf7016b3ca4c74a1995de9001bb6",
+  "cover": "covers/f591.jpg"
+ },
+ {
+  "id": "f592",
+  "title": "Black Sheep",
+  "englishTitle": "Black Sheep",
+  "year": 2006,
+  "director": "Jonathan King",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 5.8,
+  "imdbID": "tt0779982",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "b8a679f2815316bad070af5644c70b52",
+  "cover": "covers/f592.jpg"
+ },
+ {
+  "id": "f593",
+  "title": "Mega Shark vs. Giant Octopus",
+  "englishTitle": "Mega Shark vs. Giant Octopus",
+  "year": 2009,
+  "director": "Jack Perez",
+  "genres": [
+   "Action",
+   "Sci-fi",
+   "Gys"
+  ],
+  "imdb": 2.5,
+  "imdbID": "tt1350498",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d6362d2c186d6679f7d96f97053ce11b",
+  "cover": "covers/f593.jpg"
+ },
+ {
+  "id": "f594",
+  "title": "The Toxic Avenger",
+  "englishTitle": "The Toxic Avenger",
+  "year": 1984,
+  "director": "Michael Herz, Lloyd Kaufman",
+  "genres": [
+   "Action",
+   "Komedie",
+   "Gys"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0090190",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "213873edf2c7be5064514603377c79b1",
+  "cover": "covers/f594.jpg"
+ },
+ {
+  "id": "f595",
+  "title": "The Toxic Avenger Part II",
+  "englishTitle": "The Toxic Avenger Part II",
+  "year": 1989,
+  "director": "Michael Herz, Lloyd Kaufman",
+  "genres": [
+   "Action",
+   "Komedie",
+   "Gys"
+  ],
+  "imdb": 5,
+  "imdbID": "tt0098503",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2bbe0575284efa418b4c6446dd4f4f9c",
+  "cover": "covers/f595.jpg"
+ },
+ {
+  "id": "f596",
+  "title": "Two Guys and a Girl – The Complete Series",
+  "englishTitle": "Two Guys and a Girl",
+  "year": 1998,
+  "director": "N/A",
+  "genres": [
+   "Komedie"
+  ],
+  "imdb": 7.4,
+  "imdbID": "tt0137330",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-serie, 11-DVD sæt",
+  "top": false,
+  "lent": false,
+  "coverId": "11fee353a8d5ddd8425230f37d79d85c",
+  "cover": "covers/f596.jpg"
+ },
+ {
+  "id": "f597",
+  "title": "Submarino",
+  "englishTitle": "Submarino",
+  "year": 2010,
+  "director": "Thomas Vinterberg",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt1322385",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "2e0ac1793d54a2ffee213f240009fdaa",
+  "cover": "covers/f597.jpg"
+ },
+ {
+  "id": "f598",
+  "title": "Besat",
+  "englishTitle": "Besat",
+  "year": 1999,
+  "director": null,
+  "genres": [
+   "Gys",
+   "Thriller"
+  ],
+  "imdb": null,
+  "imdbID": null,
+  "imdbSource": "anslået",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": null,
+  "cover": null
+ },
+ {
+  "id": "f599",
+  "title": "Den du frygter",
+  "englishTitle": "Den du frygter",
+  "year": 2008,
+  "director": "Kristian Levring",
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt1135922",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "097e1a6d00fc2ad2f40de8d476e967a8",
+  "cover": "covers/f599.jpg"
+ },
+ {
+  "id": "f600",
+  "title": "Kongekabale",
+  "englishTitle": "Kongekabale",
+  "year": 2004,
+  "director": "Nikolaj Arcel",
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0378215",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "1bed0606b773b5c69680bc9423797391",
+  "cover": "covers/f600.jpg"
+ },
+ {
+  "id": "f601",
+  "title": "Vikaren",
+  "englishTitle": "Vikaren",
+  "year": 2007,
+  "director": "Ole Bornedal",
+  "genres": [
+   "Familie",
+   "Komedie",
+   "Sci-fi"
+  ],
+  "imdb": 5.8,
+  "imdbID": "tt0478394",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "6a3abdd79ac40c6cfaebe93d54fc2d8d",
+  "cover": "covers/f601.jpg"
+ },
+ {
+  "id": "f602",
+  "title": "Teenage Mutant Ninja Turtles",
+  "englishTitle": "Teenage Mutant Ninja Turtles",
+  "year": 1990,
+  "director": "Steve Barron",
+  "genres": [
+   "Action",
+   "Familie"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt0100758",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "39624d9891a43915ba09a4dd2dfe7356",
+  "cover": "covers/f602.jpg"
+ },
+ {
+  "id": "f603",
+  "title": "Spawn",
+  "englishTitle": "Spawn",
+  "year": 1997,
+  "director": "Mark A.Z. Dippé",
+  "genres": [
+   "Action",
+   "Fantasy"
+  ],
+  "imdb": 5.2,
+  "imdbID": "tt0120177",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "5687e33877c25df3f49a35e6dbe9359a",
+  "cover": "covers/f603.jpg"
+ },
+ {
+  "id": "f604",
+  "title": "Miami Vice – sæson 1",
+  "englishTitle": "Miami Vice",
+  "year": 1984,
+  "director": "N/A",
+  "genres": [
+   "Krimi",
+   "Action"
+  ],
+  "imdb": 7.6,
+  "imdbID": "tt0086759",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "TV-serie, sæson 1",
+  "top": false,
+  "lent": false,
+  "coverId": "f486d525e6af4b1c7911f95c831d7a16",
+  "cover": "covers/f604.jpg"
+ },
+ {
+  "id": "f605",
+  "title": "Gladiator Cop",
+  "englishTitle": "Gladiator Cop",
+  "year": 1995,
+  "director": "Nick Rotundo",
+  "genres": [
+   "Action"
+  ],
+  "imdb": 3.1,
+  "imdbID": "tt0109905",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": null,
+  "cover": null
+ },
+ {
+  "id": "f606",
+  "title": "Plan 9 from Outer Space",
+  "englishTitle": "Plan 9 from Outer Space",
+  "year": 1959,
+  "director": "Edward D. Wood Jr.",
+  "genres": [
+   "Sci-fi",
+   "Gys"
+  ],
+  "imdb": 3.9,
+  "imdbID": "tt0052077",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "eddb17222af267fcf918f9a042d0f149",
+  "cover": "covers/f606.jpg"
+ },
+ {
+  "id": "f607",
+  "title": "Leprechaun in the Hood",
+  "englishTitle": "Leprechaun in the Hood",
+  "year": 2000,
+  "director": "Rob Spera",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 3.7,
+  "imdbID": "tt0209095",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d5e1f92c6b0f763d1d9cab4fc01b5b71",
+  "cover": "covers/f607.jpg"
+ },
+ {
+  "id": "f608",
+  "title": "Magnolia",
+  "englishTitle": "Magnolia",
+  "year": 2000,
+  "director": "Paul Thomas Anderson",
+  "genres": [
+   "Drama"
+  ],
+  "imdb": 8,
+  "imdbID": "tt0175880",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "68c208d17062e18caf6220ea52dc5037",
+  "cover": "covers/f608.jpg"
+ },
+ {
+  "id": "f609",
+  "title": "Santa Claus: The Movie",
+  "englishTitle": "Santa Claus: The Movie",
+  "year": 1985,
+  "director": "Jeannot Szwarc",
+  "genres": [
+   "Familie",
+   "Fantasy"
+  ],
+  "imdb": 6.3,
+  "imdbID": "tt0089961",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "d188b39ae1a8fc4eec821a292b719110",
+  "cover": "covers/f609.jpg"
+ },
+ {
+  "id": "f610",
+  "title": "American Ninja 5",
+  "englishTitle": "American Ninja V",
+  "year": 1993,
+  "director": "Bob Bralver",
+  "genres": [
+   "Action"
+  ],
+  "imdb": 3,
+  "imdbID": "tt0106257",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "9a73e71e0bf018012b1d4e89fcfac332",
+  "cover": "covers/f610.jpg"
+ },
+ {
+  "id": "f611",
+  "title": "Adams æbler",
+  "englishTitle": "Adam's Apples",
+  "year": 2005,
+  "director": "Anders Thomas Jensen",
+  "genres": [
+   "Komedie",
+   "Drama"
+  ],
+  "imdb": 7.7,
+  "imdbID": "tt0418455",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "91ab1bd5ab002ce2bc5bdfccd546c474",
+  "cover": "covers/f611.jpg"
+ },
+ {
+  "id": "f612",
+  "title": "I Kina spiser de hunde",
+  "englishTitle": "In China They Eat Dogs",
+  "year": 1999,
+  "director": "Lasse Spang Olsen",
+  "genres": [
+   "Komedie",
+   "Krimi",
+   "Action"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0180748",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "37f8d739a51d9962dec0f06aa839f228",
+  "cover": "covers/f612.jpg"
+ },
+ {
+  "id": "f613",
+  "title": "Alene hjemme",
+  "englishTitle": "Home Alone",
+  "year": 1990,
+  "director": "Chris Columbus",
+  "genres": [
+   "Komedie",
+   "Familie"
+  ],
+  "imdb": 7.8,
+  "imdbID": "tt0099785",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "Family Fun Edition",
+  "top": false,
+  "lent": false,
+  "coverId": "03dce55a0414b18b60637527ae03e3ba",
+  "cover": "covers/f613.jpg"
+ },
+ {
+  "id": "f614",
+  "title": "The Siege",
+  "englishTitle": "The Siege",
+  "year": 1998,
+  "director": "Edward Zwick",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0133952",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "afeab83df4ff0bd352d8933c0bf5f8d6",
+  "cover": "covers/f614.jpg"
+ },
+ {
+  "id": "f615",
+  "title": "The Truman Show",
+  "englishTitle": "The Truman Show",
+  "year": 1998,
+  "director": "Peter Weir",
+  "genres": [
+   "Komedie",
+   "Drama"
+  ],
+  "imdb": 8.2,
+  "imdbID": "tt0120382",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "97b69ada16c8101962445363782b108e",
+  "cover": "covers/f615.jpg"
+ },
+ {
+  "id": "f616",
+  "title": "Tropic Thunder",
+  "englishTitle": "Tropic Thunder",
+  "year": 2008,
+  "director": "Ben Stiller",
+  "genres": [
+   "Komedie",
+   "Action"
+  ],
+  "imdb": 7.1,
+  "imdbID": "tt0942385",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8af557a2424462e7cc845eda6ca40b39",
+  "cover": "covers/f616.jpg"
+ },
+ {
+  "id": "f617",
+  "title": "En amerikansk varulv i Paris",
+  "englishTitle": "An American Werewolf in Paris",
+  "year": 1997,
+  "director": "Anthony Waller",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 5.1,
+  "imdbID": "tt0118604",
+  "imdbSource": "imdb",
+  "format": "VHS",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "629b4a04a5b0f8ae58d3950692c0faad",
+  "cover": "covers/f617.jpg"
+ },
+ {
+  "id": "f618",
+  "title": "Casper",
+  "englishTitle": "Casper",
+  "year": 1995,
+  "director": "Rob Letterman, Brad Silberling",
+  "genres": [
+   "Familie",
+   "Fantasy",
+   "Komedie"
+  ],
+  "imdb": 6.2,
+  "imdbID": "tt0112642",
+  "imdbSource": "imdb",
+  "format": "VHS",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "a0cb05151f2d3e14223ce6b49d2367c3",
+  "cover": "covers/f618.jpg"
+ },
+ {
+  "id": "f619",
+  "title": "Critters 3",
+  "englishTitle": "Critters 3",
+  "year": 1991,
+  "director": "Kristine Peterson",
+  "genres": [
+   "Gys",
+   "Komedie",
+   "Sci-fi"
+  ],
+  "imdb": 4.5,
+  "imdbID": "tt0101627",
+  "imdbSource": "imdb",
+  "format": "VHS",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "f8974b4f19ddf58306645b9138fd7886",
+  "cover": "covers/f619.jpg"
+ },
+ {
+  "id": "f620",
+  "title": "Bordello of Blood",
+  "englishTitle": "Bordello of Blood",
+  "year": 1996,
+  "director": "Gilbert Adler",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 5.4,
+  "imdbID": "tt0117826",
+  "imdbSource": "imdb",
+  "format": "VHS",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "7a1c05bd9fbd74f8a005bb56f382b5c4",
+  "cover": "covers/f620.jpg"
+ },
+ {
+  "id": "f621",
+  "title": "Twilight Zone: The Movie",
+  "englishTitle": "Twilight Zone: The Movie",
+  "year": 1983,
+  "director": "Joe Dante, John Landis, George Miller",
+  "genres": [
+   "Gys",
+   "Fantasy",
+   "Sci-fi"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0086491",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "Spansk udgave: En los límites de la realidad",
+  "top": false,
+  "lent": false,
+  "coverId": "7c89025a51b3adaf3fb46e354dfa099d",
+  "cover": "covers/f621.jpg"
+ },
+ {
+  "id": "f622",
+  "title": "Life",
+  "englishTitle": "Life",
+  "year": 2017,
+  "director": "Daniel Espinosa",
+  "genres": [
+   "Sci-fi",
+   "Gys"
+  ],
+  "imdb": 6.6,
+  "imdbID": "tt5442430",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "0182f87b69125ab862d2778eed8920b6",
+  "cover": "covers/f622.jpg"
+ },
+ {
+  "id": "f623",
+  "title": "Dellamorte Dellamore",
+  "englishTitle": "Cemetery Man",
+  "year": 1996,
+  "director": "Michele Soavi",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 7,
+  "imdbID": "tt0109592",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "3a543aa650eb5888d4b84b0c5b5e922e",
+  "cover": "covers/f623.jpg"
+ },
+ {
+  "id": "f624",
+  "title": "Silent Rage",
+  "englishTitle": "Silent Rage",
+  "year": 1982,
+  "director": "Michael Miller",
+  "genres": [
+   "Action",
+   "Gys"
+  ],
+  "imdb": 5.4,
+  "imdbID": "tt0084684",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "06026182a8ce4728035a10289e311744",
+  "cover": "covers/f624.jpg"
+ },
+ {
+  "id": "f625",
+  "title": "Explorers",
+  "englishTitle": "Explorers",
+  "year": 1985,
+  "director": "Joe Dante",
+  "genres": [
+   "Eventyr",
+   "Familie",
+   "Sci-fi"
+  ],
+  "imdb": 6.4,
+  "imdbID": "tt0089114",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "822692da3546b6c7bbc0ace4df06ec1f",
+  "cover": "covers/f625.jpg"
+ },
+ {
+  "id": "f626",
+  "title": "Witness",
+  "englishTitle": "Witness",
+  "year": 1985,
+  "director": "Peter Weir",
+  "genres": [
+   "Krimi",
+   "Thriller",
+   "Romantik"
+  ],
+  "imdb": 7.3,
+  "imdbID": "tt0090329",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "8f977fd092b381502f81b5e39dba2d11",
+  "cover": "covers/f626.jpg"
+ },
+ {
+  "id": "f627",
+  "title": "Strange Days",
+  "englishTitle": "Strange Days",
+  "year": 1995,
+  "director": "Kathryn Bigelow",
+  "genres": [
+   "Sci-fi",
+   "Krimi",
+   "Thriller"
+  ],
+  "imdb": 7.2,
+  "imdbID": "tt0114558",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "acd6dab034871fe7f2b213b30daf69dd",
+  "cover": "covers/f627.jpg"
+ },
+ {
+  "id": "f628",
+  "title": "Ghost Dog: The Way of the Samurai",
+  "englishTitle": "Ghost Dog: The Way of the Samurai",
+  "year": 2000,
+  "director": "Jim Jarmusch",
+  "genres": [
+   "Krimi",
+   "Drama"
+  ],
+  "imdb": 7.5,
+  "imdbID": "tt0165798",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "4a716560cc9b0bf1529b49f1e574d64a",
+  "cover": "covers/f628.jpg"
+ },
+ {
+  "id": "f629",
+  "title": "The Autopsy of Jane Doe",
+  "englishTitle": "The Autopsy of Jane Doe",
+  "year": 2016,
+  "director": "André Øvredal",
+  "genres": [
+   "Gys",
+   "Mysterie"
+  ],
+  "imdb": 6.8,
+  "imdbID": "tt3289956",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": "335aac4c709625064c765e8f0ea9b82f",
+  "cover": "covers/f629.jpg"
+ },
+ {
+  "id": "f630",
+  "title": "Tales from the Hood",
+  "englishTitle": "Tales from the Hood",
+  "year": 1995,
+  "director": "Rusty Cundieff",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 6.5,
+  "imdbID": "tt0114609",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "Boks med Tales from the Hood 2",
+  "top": false,
+  "lent": false,
+  "coverId": "6d7192a791a1d77529255f4a4acaee1e",
+  "cover": "covers/f630.jpg"
+ },
+ {
+  "id": "f631",
+  "title": "Tales from the Hood 2",
+  "englishTitle": "Tales from the Hood 2",
+  "year": 2018,
+  "director": "Rusty Cundieff, Darin Scott",
+  "genres": [
+   "Gys",
+   "Komedie"
+  ],
+  "imdb": 4.4,
+  "imdbID": "tt8403680",
+  "imdbSource": "imdb",
+  "format": "Blu-ray",
+  "note": "Boks med Tales from the Hood 1",
+  "top": false,
+  "lent": false,
+  "coverId": null,
+  "cover": null
  }
 ]
