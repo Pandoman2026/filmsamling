@@ -328,21 +328,22 @@
  {
   "id": "f018",
   "title": "Jorden tur/retur",
-  "englishTitle": "Morons from Outer Space",
-  "year": 1985,
-  "director": "Mike Hodges",
+  "englishTitle": "Spaced Invaders",
+  "year": 1990,
+  "director": "Patrick Read Johnson",
   "genres": [
    "Komedie",
-   "Sci-fi"
+   "Sci-fi",
+   "Familie"
   ],
-  "imdb": 4.5,
-  "imdbID": "tt0089622",
-  "imdbSource": "imdb",
+  "imdb": 5.4,
+  "imdbID": "tt0100666",
+  "imdbSource": "rettet",
   "format": "VHS",
   "note": "",
   "top": false,
   "lent": false,
-  "coverId": "00f1b5a466f874fc22925c2075a74306",
+  "coverId": "e627ded6a0d06854b43eb7cfc762a597",
   "cover": "covers/f018.jpg"
  },
  {
@@ -1450,21 +1451,21 @@
   "title": "The Fall",
   "englishTitle": "The Fall",
   "year": 2006,
-  "director": "Mel O'Callaghan",
+  "director": "Tarsem Singh",
   "genres": [
    "Eventyr",
    "Fantasy",
    "Drama"
   ],
-  "imdb": null,
-  "imdbID": "tt21437416",
-  "imdbSource": "imdb",
+  "imdb": 7.8,
+  "imdbID": "tt0460791",
+  "imdbSource": "rettet",
   "format": "Blu-ray",
   "note": "",
   "top": false,
   "lent": false,
-  "coverId": null,
-  "cover": null
+  "coverId": "868cc11ca826b8a46d06a8a7be383886",
+  "cover": "covers/f074.jpg"
  },
  {
   "id": "f075",
@@ -6180,7 +6181,7 @@
   "imdbID": "tt0117774",
   "imdbSource": "imdb",
   "format": "VHS",
-  "note": "",
+  "note": "Har også DVD-udgave (dansk titel Vikaren)",
   "top": false,
   "lent": false,
   "coverId": "43e65dc1e2a3c685a35a39ae1f727092",
@@ -11909,27 +11910,6 @@
   "lent": false,
   "coverId": "1bed0606b773b5c69680bc9423797391",
   "cover": "covers/f600.jpg"
- },
- {
-  "id": "f601",
-  "title": "Vikaren",
-  "englishTitle": "Vikaren",
-  "year": 2007,
-  "director": "Ole Bornedal",
-  "genres": [
-   "Familie",
-   "Komedie",
-   "Sci-fi"
-  ],
-  "imdb": 5.8,
-  "imdbID": "tt0478394",
-  "imdbSource": "imdb",
-  "format": "DVD",
-  "note": "",
-  "top": false,
-  "lent": false,
-  "coverId": "6a3abdd79ac40c6cfaebe93d54fc2d8d",
-  "cover": "covers/f601.jpg"
  },
  {
   "id": "f602",
