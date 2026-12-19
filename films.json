@@ -13446,5 +13446,24 @@
   "lent": false,
   "coverId": "4ebe26e6f39f46faea17543e9330bf78",
   "cover": "covers/f677.jpg"
+ },
+ {
+  "id": "f678",
+  "title": "Ankle Biters",
+  "englishTitle": "Ankle Biters",
+  "year": 2002,
+  "director": "Adam Minarovich",
+  "genres": [
+   "Gys"
+  ],
+  "imdb": 1.6,
+  "imdbID": "tt0344843",
+  "imdbSource": "imdb",
+  "format": "DVD",
+  "note": "",
+  "top": false,
+  "lent": false,
+  "coverId": null,
+  "cover": null
  }
 ]
