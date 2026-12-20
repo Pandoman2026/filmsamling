@@ -123,7 +123,7 @@ a{color:var(--cyan)}
 <header>
  <div class="wrap">
   <div class="top"><h1>Filmsamling</h1><div class="stats" id="stats"></div></div>
-  <div class="bar"><input type="search" id="q" placeholder="Søg efter titel, instruktør eller år" aria-label="Søg"><button class="add alt" id="randBtn" type="button">🎲 Hvad skal vi se?</button><button class="add alt" id="wishBtn" type="button">Ønskeliste</button></div>
+  <div class="bar"><input type="search" id="q" placeholder="Søg efter titel, instruktør eller år" aria-label="Søg"><button class="add alt" id="randBtn" type="button">🎲 Hvad skal vi se?</button><button class="add alt" id="wishBtn" type="button">Watchlist</button></div>
  </div>
 </header>
 <div class="filters">
@@ -155,7 +155,7 @@ a{color:var(--cyan)}
  <div class="db"><div class="pick" id="pickBody"></div><div class="acts"><button type="button" class="btn" id="pickAgain">🎲 Træk en ny</button></div></div>
 </dialog>
 <dialog id="wishDlg">
- <div class="dh"><h2>Ønskeliste</h2><button class="x" data-close aria-label="Luk">×</button></div>
+ <div class="dh"><h2>Watchlist</h2><button class="x" data-close aria-label="Luk">×</button></div>
  <div class="db"><div class="wl" id="wList"></div></div>
 </dialog>
 <dialog id="detDlg">
@@ -214,7 +214,7 @@ function pick(){let all=list().filter(f=>!f.lent);if(all.length>1)all=all.filter
 $("randBtn").addEventListener("click",()=>{pickId=null;pick();$("pickDlg").showModal()});
 $("pickAgain").addEventListener("click",pick);
 $("wishBtn").addEventListener("click",()=>{const L=[...wish].sort((a,b)=>(a.title||"").localeCompare(b.title||"","da"));
- $("wList").innerHTML=L.length?L.map(w=>`<div class="wi"><b>${esc(w.title)}${w.year?" ("+esc(w.year)+")":""}</b>${w.note?`<small>${esc(w.note)}</small>`:""}</div>`).join(""):`<p class="status">Ønskelisten er tom.</p>`;$("wishDlg").showModal()});
+ $("wList").innerHTML=L.length?L.map(w=>`<div class="wi"><b>${esc(w.title)}${w.year?" ("+esc(w.year)+")":""}</b>${w.note?`<small>${esc(w.note)}</small>`:""}</div>`).join(""):`<p class="status">Watchlisten er tom.</p>`;$("wishDlg").showModal()});
 $("grid").addEventListener("click",e=>{const b=e.target.closest(".film");if(!b)return;const f=films.find(x=>x.id===b.dataset.id);if(!f)return;
  $("dTitle").textContent=f.title;$("dCov").innerHTML=cover(f);
  const rows=[["Engelsk titel",f.englishTitle!==f.title?f.englishTitle:""],["År",f.year],["Instruktør",f.director],["Genrer",f.genres.join(", ")],["IMDb",f.imdb!=null?Number(f.imdb).toFixed(1):""],["Format",f.format],["Note",f.note],["Status",f.lent?"Udlånt lige nu":""],["",f.top?"★ På mine anbefalinger":""]].filter(r=>r[1]);
