@@ -1454,15 +1454,15 @@
   "director": "Tarsem Singh",
   "genres": [
    "Eventyr",
-   "Fantasy",
-   "Drama"
+   "Drama",
+   "Fantasy"
   ],
   "imdb": 7.8,
   "imdbID": "tt0460791",
   "imdbSource": "rettet",
   "format": "Blu-ray",
   "note": "",
-  "top": false,
+  "top": true,
   "lent": false,
   "coverId": "868cc11ca826b8a46d06a8a7be383886",
   "cover": "covers/f074.jpg"
@@ -7538,25 +7538,6 @@
   "cover": "covers/f379.jpg"
  },
  {
-  "id": "f380",
-  "title": "Salò",
-  "englishTitle": "Salò, or the 120 Days of Sodom",
-  "year": 1976,
-  "director": "Pier Paolo Pasolini",
-  "genres": [
-   "Drama"
-  ],
-  "imdb": 5.8,
-  "imdbID": "tt0073650",
-  "imdbSource": "imdb",
-  "format": "DVD",
-  "note": "",
-  "top": false,
-  "lent": false,
-  "coverId": "95395abd74393042e48b6021eee1bf6c",
-  "cover": "covers/f380.jpg"
- },
- {
   "id": "f381",
   "title": "Gamer",
   "englishTitle": "Gamer",
@@ -12339,15 +12320,15 @@
   "year": 1996,
   "director": "Michele Soavi",
   "genres": [
-   "Gys",
-   "Komedie"
+   "Komedie",
+   "Gys"
   ],
   "imdb": 7,
   "imdbID": "tt0109592",
   "imdbSource": "imdb",
   "format": "Blu-ray",
   "note": "",
-  "top": false,
+  "top": true,
   "lent": false,
   "coverId": "3a543aa650eb5888d4b84b0c5b5e922e",
   "cover": "covers/f623.jpg"
@@ -13384,7 +13365,7 @@
   "imdbSource": "imdb",
   "format": "Blu-ray",
   "note": "",
-  "top": false,
+  "top": true,
   "lent": false,
   "coverId": "f9ed0a01993bd6f6af75da643cd0d2e7",
   "cover": "covers/f675.jpg"
@@ -13457,7 +13438,7 @@
    "Romantik",
    "Musical"
   ],
-  "imdb": 3.0,
+  "imdb": 3,
   "imdbID": "tt0101615",
   "imdbSource": "imdb",
   "format": "Blu-ray",
