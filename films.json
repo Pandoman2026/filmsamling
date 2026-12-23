@@ -5,6 +5,11 @@
   "englishTitle": "Freddy's Nightmares",
   "year": 1988,
   "director": null,
+  "actors": [
+   "Robert Englund",
+   "Mary Crosby",
+   "Todd Allen"
+  ],
   "genres": [
    "Gys"
   ],
@@ -24,6 +29,7 @@
   "englishTitle": null,
   "year": null,
   "director": null,
+  "actors": [],
   "genres": [
    "Gys"
   ],
@@ -43,6 +49,7 @@
   "englishTitle": null,
   "year": null,
   "director": null,
+  "actors": [],
   "genres": [
    "Gys"
   ],
@@ -62,6 +69,11 @@
   "englishTitle": "Friday the 13th Part III",
   "year": 1982,
   "director": "Steve Miner",
+  "actors": [
+   "Dana Kimmell",
+   "Tracie Savage",
+   "Richard Brooker"
+  ],
   "genres": [
    "Gys"
   ],
@@ -81,6 +93,11 @@
   "englishTitle": "Friday the 13th: The Final Chapter",
   "year": 1984,
   "director": "Joseph Zito",
+  "actors": [
+   "Erich Anderson",
+   "Judie Aronson",
+   "Peter Barton"
+  ],
   "genres": [
    "Gys"
   ],
@@ -100,6 +117,11 @@
   "englishTitle": "Friday the 13th Part VII: The New Blood",
   "year": 1988,
   "director": "John Carl Buechler",
+  "actors": [
+   "Terry Kiser",
+   "Jennifer Banko",
+   "John Otrin"
+  ],
   "genres": [
    "Gys"
   ],
@@ -119,6 +141,11 @@
   "englishTitle": "Jason Goes to Hell: The Final Friday",
   "year": 1993,
   "director": "Adam Marcus",
+  "actors": [
+   "John D. LeMay",
+   "Kari Keegan",
+   "Kane Hodder"
+  ],
   "genres": [
    "Gys"
   ],
@@ -138,6 +165,11 @@
   "englishTitle": "Freddy vs. Jason",
   "year": 2003,
   "director": "Ronny Yu",
+  "actors": [
+   "Robert Englund",
+   "Ken Kirzinger",
+   "Kelly Rowland"
+  ],
   "genres": [
    "Gys"
   ],
@@ -157,6 +189,11 @@
   "englishTitle": "A Nightmare on Elm Street 2: Freddy's Revenge",
   "year": 1985,
   "director": "Jack Sholder",
+  "actors": [
+   "Robert Englund",
+   "Mark Patton",
+   "Kim Myers"
+  ],
   "genres": [
    "Gys"
   ],
@@ -176,6 +213,11 @@
   "englishTitle": "A Nightmare on Elm Street 3: Dream Warriors",
   "year": 1987,
   "director": "Chuck Russell",
+  "actors": [
+   "Heather Langenkamp",
+   "Robert Englund",
+   "Craig Wasson"
+  ],
   "genres": [
    "Gys"
   ],
@@ -195,6 +237,11 @@
   "englishTitle": "A Nightmare on Elm Street 4: The Dream Master",
   "year": 1988,
   "director": "Renny Harlin",
+  "actors": [
+   "Robert Englund",
+   "Rodney Eastman",
+   "John Beckman"
+  ],
   "genres": [
    "Gys"
   ],
@@ -214,6 +261,11 @@
   "englishTitle": "Freddy's Dead: The Final Nightmare",
   "year": 1991,
   "director": "Rachel Talalay",
+  "actors": [
+   "Robert Englund",
+   "Lisa Zane",
+   "Shon Greenblatt"
+  ],
   "genres": [
    "Gys"
   ],
@@ -233,6 +285,11 @@
   "englishTitle": "The Thing",
   "year": 1982,
   "director": "John Carpenter",
+  "actors": [
+   "Kurt Russell",
+   "Wilford Brimley",
+   "Keith David"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -253,6 +310,7 @@
   "englishTitle": null,
   "year": null,
   "director": null,
+  "actors": [],
   "genres": [
    "Action"
   ],
@@ -272,6 +330,11 @@
   "englishTitle": "Hercules in New York",
   "year": 1970,
   "director": "Arthur Allan Seidelman",
+  "actors": [
+   "Arnold Stang",
+   "Arnold Schwarzenegger",
+   "Deborah Loomis"
+  ],
   "genres": [
    "Komedie",
    "Fantasy"
@@ -292,6 +355,11 @@
   "englishTitle": "The Serpent and the Rainbow",
   "year": 1988,
   "director": "Wes Craven",
+  "actors": [
+   "Bill Pullman",
+   "Cathy Tyson",
+   "Zakes Mokae"
+  ],
   "genres": [
    "Gys"
   ],
@@ -311,6 +379,11 @@
   "englishTitle": "Red Heat",
   "year": 1988,
   "director": "Walter Hill",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Jim Belushi",
+   "Peter Boyle"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -331,6 +404,11 @@
   "englishTitle": "Spaced Invaders",
   "year": 1990,
   "director": "Patrick Read Johnson",
+  "actors": [
+   "Douglas Barr",
+   "Royal Dano",
+   "Ariana Richards"
+  ],
   "genres": [
    "Komedie",
    "Sci-fi",
@@ -352,6 +430,11 @@
   "englishTitle": "Loaded Weapon 1",
   "year": 1993,
   "director": "Gene Quintano",
+  "actors": [
+   "Emilio Estevez",
+   "Samuel L. Jackson",
+   "Jon Lovitz"
+  ],
   "genres": [
    "Komedie",
    "Action"
@@ -372,6 +455,7 @@
   "englishTitle": null,
   "year": null,
   "director": null,
+  "actors": [],
   "genres": [
    "Komedie",
    "Action"
@@ -392,6 +476,11 @@
   "englishTitle": "Every Which Way But Loose",
   "year": 1978,
   "director": "James Fargo",
+  "actors": [
+   "Clint Eastwood",
+   "Sondra Locke",
+   "Geoffrey Lewis"
+  ],
   "genres": [
    "Komedie",
    "Action"
@@ -412,6 +501,11 @@
   "englishTitle": "Kindergarten Cop",
   "year": 1990,
   "director": "Ivan Reitman",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Penelope Ann Miller",
+   "Pamela Reed"
+  ],
   "genres": [
    "Komedie",
    "Action"
@@ -432,6 +526,11 @@
   "englishTitle": "Jingle All the Way",
   "year": 1996,
   "director": "Brian Levant",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Sinbad",
+   "Phil Hartman"
+  ],
   "genres": [
    "Komedie",
    "Familie"
@@ -452,6 +551,11 @@
   "englishTitle": "The Running Man",
   "year": 1987,
   "director": "Paul Michael Glaser",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Maria Conchita Alonso",
+   "Yaphet Kotto"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -472,6 +576,11 @@
   "englishTitle": "Twins",
   "year": 1988,
   "director": "Ivan Reitman",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Danny DeVito",
+   "Kelly Preston"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -491,6 +600,11 @@
   "englishTitle": "Raw Deal",
   "year": 1986,
   "director": "John Irvin",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Kathryn Harrold",
+   "Sam Wanamaker"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -511,6 +625,7 @@
   "englishTitle": null,
   "year": null,
   "director": null,
+  "actors": [],
   "genres": [
    "Action"
   ],
@@ -530,6 +645,11 @@
   "englishTitle": "Last Action Hero",
   "year": 1993,
   "director": "John McTiernan",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "F. Murray Abraham",
+   "Art Carney"
+  ],
   "genres": [
    "Action",
    "Komedie",
@@ -551,6 +671,11 @@
   "englishTitle": "True Lies",
   "year": 1994,
   "director": "James Cameron",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Jamie Lee Curtis",
+   "Tom Arnold"
+  ],
   "genres": [
    "Action",
    "Komedie",
@@ -572,6 +697,11 @@
   "englishTitle": "Eraser",
   "year": 1996,
   "director": "Chuck Russell",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Vanessa Williams",
+   "James Caan"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -592,6 +722,11 @@
   "englishTitle": "End of Days",
   "year": 1999,
   "director": "Peter Hyams",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Gabriel Byrne",
+   "Robin Tunney"
+  ],
   "genres": [
    "Action",
    "Gys",
@@ -613,6 +748,11 @@
   "englishTitle": "The 6th Day",
   "year": 2000,
   "director": "Roger Spottiswoode",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Michael Rapaport",
+   "Tony Goldwyn"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -633,6 +773,11 @@
   "englishTitle": "Commando",
   "year": 1985,
   "director": "Mark L. Lester",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Rae Dawn Chong",
+   "Dan Hedaya"
+  ],
   "genres": [
    "Action"
   ],
@@ -652,6 +797,11 @@
   "englishTitle": "The Jayne Mansfield Story",
   "year": 1980,
   "director": "Dick Lowry",
+  "actors": [
+   "Loni Anderson",
+   "Arnold Schwarzenegger",
+   "Ray Buktenica"
+  ],
   "genres": [
    "Drama"
   ],
@@ -671,6 +821,7 @@
   "englishTitle": null,
   "year": null,
   "director": null,
+  "actors": [],
   "genres": [
    "Drama"
   ],
@@ -690,6 +841,11 @@
   "englishTitle": "Conan the Destroyer",
   "year": 1984,
   "director": "Richard Fleischer",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Grace Jones",
+   "Olivia d&apos;Abo"
+  ],
   "genres": [
    "Eventyr",
    "Fantasy",
@@ -711,6 +867,11 @@
   "englishTitle": "The Terminator",
   "year": 1984,
   "director": "James Cameron",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Linda Hamilton",
+   "Michael Biehn"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -731,6 +892,11 @@
   "englishTitle": "Collateral Damage",
   "year": 2002,
   "director": "Andrew Davis",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "John Leguizamo",
+   "Francesca Neri"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -751,6 +917,11 @@
   "englishTitle": "Cobra",
   "year": 1986,
   "director": "George P. Cosmatos",
+  "actors": [
+   "Sylvester Stallone",
+   "Brigitte Nielsen",
+   "Reni Santoni"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -771,6 +942,11 @@
   "englishTitle": "The Incredible Hulk Returns",
   "year": 1988,
   "director": "Nicholas Corea, Bill Bixby",
+  "actors": [
+   "Bill Bixby",
+   "Lou Ferrigno",
+   "Jack Colvin"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -791,6 +967,11 @@
   "englishTitle": "Over the Top",
   "year": 1987,
   "director": "Menahem Golan",
+  "actors": [
+   "Sylvester Stallone",
+   "Robert Loggia",
+   "Susan Blakely"
+  ],
   "genres": [
    "Action",
    "Drama"
@@ -811,6 +992,11 @@
   "englishTitle": "Killer Klowns from Outer Space",
   "year": 1988,
   "director": "Stephen Chiodo",
+  "actors": [
+   "Grant Cramer",
+   "Suzanne Snyder",
+   "John Allen Nelson"
+  ],
   "genres": [
    "Gys",
    "Komedie",
@@ -832,6 +1018,11 @@
   "englishTitle": "Side Effects",
   "year": 2013,
   "director": "Steven Soderbergh",
+  "actors": [
+   "Rooney Mara",
+   "Channing Tatum",
+   "Jude Law"
+  ],
   "genres": [
    "Thriller",
    "Krimi"
@@ -852,6 +1043,11 @@
   "englishTitle": "In the Valley of Elah",
   "year": 2007,
   "director": "Paul Haggis",
+  "actors": [
+   "Tommy Lee Jones",
+   "Charlize Theron",
+   "Jonathan Tucker"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -872,6 +1068,11 @@
   "englishTitle": "Limitless",
   "year": 2011,
   "director": "Neil Burger",
+  "actors": [
+   "Bradley Cooper",
+   "Anna Friel",
+   "Abbie Cornish"
+  ],
   "genres": [
    "Thriller",
    "Sci-fi"
@@ -892,6 +1093,11 @@
   "englishTitle": "The Help",
   "year": 2011,
   "director": "Tate Taylor",
+  "actors": [
+   "Viola Davis",
+   "Emma Stone",
+   "Octavia Spencer"
+  ],
   "genres": [
    "Drama"
   ],
@@ -911,6 +1117,11 @@
   "englishTitle": "Grabbers",
   "year": 2012,
   "director": "Jon Wright",
+  "actors": [
+   "Killian Coyle",
+   "Stuart Graham",
+   "Michael Hough"
+  ],
   "genres": [
    "Komedie",
    "Gys",
@@ -932,6 +1143,11 @@
   "englishTitle": "Hereditary",
   "year": 2018,
   "director": "Ari Aster",
+  "actors": [
+   "Toni Collette",
+   "Milly Shapiro",
+   "Gabriel Byrne"
+  ],
   "genres": [
    "Gys"
   ],
@@ -951,6 +1167,11 @@
   "englishTitle": "Alligator",
   "year": 1980,
   "director": "Lewis Teague",
+  "actors": [
+   "Robert Forster",
+   "Robin Riker",
+   "Michael V. Gazzo"
+  ],
   "genres": [
    "Gys"
   ],
@@ -970,6 +1191,11 @@
   "englishTitle": "Prometheus",
   "year": 2012,
   "director": "Ridley Scott",
+  "actors": [
+   "Noomi Rapace",
+   "Logan Marshall-Green",
+   "Michael Fassbender"
+  ],
   "genres": [
    "Sci-fi",
    "Eventyr"
@@ -990,6 +1216,11 @@
   "englishTitle": "A Royal Affair",
   "year": 2012,
   "director": "Nikolaj Arcel",
+  "actors": [
+   "Alicia Vikander",
+   "Mads Mikkelsen",
+   "Mikkel Boe Følsgaard"
+  ],
   "genres": [
    "Drama",
    "Romantik"
@@ -1010,6 +1241,11 @@
   "englishTitle": "The Seventh Seal",
   "year": 1957,
   "director": "Ingmar Bergman",
+  "actors": [
+   "Max von Sydow",
+   "Gunnar Björnstrand",
+   "Bengt Ekerot"
+  ],
   "genres": [
    "Drama",
    "Fantasy"
@@ -1030,6 +1266,11 @@
   "englishTitle": "Ong Bak 2",
   "year": 2008,
   "director": "Tony Jaa, Panna Rittikrai",
+  "actors": [
+   "Tony Jaa",
+   "Sarunyu Wongkrachang",
+   "Sorapong Chatree"
+  ],
   "genres": [
    "Action"
   ],
@@ -1049,6 +1290,11 @@
   "englishTitle": "Seven Psychopaths",
   "year": 2012,
   "director": "Martin McDonagh",
+  "actors": [
+   "Colin Farrell",
+   "Woody Harrelson",
+   "Sam Rockwell"
+  ],
   "genres": [
    "Komedie",
    "Krimi"
@@ -1069,6 +1315,11 @@
   "englishTitle": "Hellboy",
   "year": 2004,
   "director": "Guillermo del Toro",
+  "actors": [
+   "Ron Perlman",
+   "Doug Jones",
+   "Selma Blair"
+  ],
   "genres": [
    "Action",
    "Fantasy"
@@ -1089,6 +1340,11 @@
   "englishTitle": "Deadpool",
   "year": 2016,
   "director": "Tim Miller",
+  "actors": [
+   "Ryan Reynolds",
+   "Morena Baccarin",
+   "T.J. Miller"
+  ],
   "genres": [
    "Action",
    "Komedie"
@@ -1109,6 +1365,11 @@
   "englishTitle": "Tombstone",
   "year": 1993,
   "director": "George P. Cosmatos",
+  "actors": [
+   "Kurt Russell",
+   "Val Kilmer",
+   "Sam Elliott"
+  ],
   "genres": [
    "Western",
    "Action"
@@ -1129,6 +1390,11 @@
   "englishTitle": "The Bourne Legacy",
   "year": 2012,
   "director": "Tony Gilroy",
+  "actors": [
+   "Jeremy Renner",
+   "Rachel Weisz",
+   "Edward Norton"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -1149,6 +1415,11 @@
   "englishTitle": "The Cabin in the Woods",
   "year": 2011,
   "director": "Drew Goddard",
+  "actors": [
+   "Kristen Connolly",
+   "Chris Hemsworth",
+   "Anna Hutchison"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -1169,6 +1440,11 @@
   "englishTitle": "Love Actually",
   "year": 2003,
   "director": "Richard Curtis",
+  "actors": [
+   "Hugh Grant",
+   "Martine McCutcheon",
+   "Liam Neeson"
+  ],
   "genres": [
    "Komedie",
    "Romantik"
@@ -1189,6 +1465,11 @@
   "englishTitle": "AVP: Alien vs. Predator",
   "year": 2004,
   "director": "Paul W.S. Anderson",
+  "actors": [
+   "Sanaa Lathan",
+   "Lance Henriksen",
+   "Raoul Bova"
+  ],
   "genres": [
    "Action",
    "Sci-fi",
@@ -1210,6 +1491,11 @@
   "englishTitle": "Inception",
   "year": 2010,
   "director": "Christopher Nolan",
+  "actors": [
+   "Leonardo DiCaprio",
+   "Joseph Gordon-Levitt",
+   "Elliot Page"
+  ],
   "genres": [
    "Sci-fi",
    "Action",
@@ -1231,6 +1517,11 @@
   "englishTitle": "Synecdoche, New York",
   "year": 2008,
   "director": "Charlie Kaufman",
+  "actors": [
+   "Philip Seymour Hoffman",
+   "Samantha Morton",
+   "Michelle Williams"
+  ],
   "genres": [
    "Drama"
   ],
@@ -1250,6 +1541,11 @@
   "englishTitle": "Darkman",
   "year": 1990,
   "director": "Sam Raimi",
+  "actors": [
+   "Liam Neeson",
+   "Frances McDormand",
+   "Colin Friels"
+  ],
   "genres": [
    "Action",
    "Gys"
@@ -1270,6 +1566,11 @@
   "englishTitle": "My Name Is Bruce",
   "year": 2007,
   "director": "Bruce Campbell",
+  "actors": [
+   "Bruce Campbell",
+   "Grace Thorsen",
+   "Taylor Sharpe"
+  ],
   "genres": [
    "Komedie",
    "Gys"
@@ -1290,6 +1591,11 @@
   "englishTitle": "Bubba Ho-Tep",
   "year": 2002,
   "director": "Don Coscarelli",
+  "actors": [
+   "Bruce Campbell",
+   "Ossie Davis",
+   "Bob Ivy"
+  ],
   "genres": [
    "Komedie",
    "Gys"
@@ -1310,6 +1616,11 @@
   "englishTitle": "Maniac Cop",
   "year": 1988,
   "director": "William Lustig",
+  "actors": [
+   "Tom Atkins",
+   "Bruce Campbell",
+   "Laurene Landon"
+  ],
   "genres": [
    "Gys",
    "Action"
@@ -1330,6 +1641,11 @@
   "englishTitle": "State of Grace",
   "year": 1990,
   "director": "Phil Joanou",
+  "actors": [
+   "Sean Penn",
+   "Ed Harris",
+   "Gary Oldman"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -1351,6 +1667,11 @@
   "englishTitle": "The Silence of the Lambs",
   "year": 1991,
   "director": "Jonathan Demme",
+  "actors": [
+   "Jodie Foster",
+   "Anthony Hopkins",
+   "Scott Glenn"
+  ],
   "genres": [
    "Thriller",
    "Krimi",
@@ -1372,6 +1693,11 @@
   "englishTitle": "The Hurt Locker",
   "year": 2008,
   "director": "Kathryn Bigelow",
+  "actors": [
+   "Jeremy Renner",
+   "Anthony Mackie",
+   "Brian Geraghty"
+  ],
   "genres": [
    "Krig",
    "Drama",
@@ -1393,6 +1719,11 @@
   "englishTitle": "Requiem for a Dream",
   "year": 2000,
   "director": "Darren Aronofsky",
+  "actors": [
+   "Ellen Burstyn",
+   "Jared Leto",
+   "Jennifer Connelly"
+  ],
   "genres": [
    "Drama"
   ],
@@ -1412,6 +1743,11 @@
   "englishTitle": "Skyfall",
   "year": 2012,
   "director": "Sam Mendes",
+  "actors": [
+   "Daniel Craig",
+   "Javier Bardem",
+   "Naomie Harris"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -1432,6 +1768,11 @@
   "englishTitle": "Carnage",
   "year": 2011,
   "director": "Roman Polanski",
+  "actors": [
+   "Jodie Foster",
+   "Kate Winslet",
+   "Christoph Waltz"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -1452,6 +1793,11 @@
   "englishTitle": "The Fall",
   "year": 2006,
   "director": "Tarsem Singh",
+  "actors": [
+   "Lee Pace",
+   "Catinca Untaru",
+   "Justine Waddell"
+  ],
   "genres": [
    "Eventyr",
    "Drama",
@@ -1473,6 +1819,11 @@
   "englishTitle": "The Experiment",
   "year": 2010,
   "director": "Paul T. Scheuring",
+  "actors": [
+   "Adrien Brody",
+   "Cam Gigandet",
+   "Forest Whitaker"
+  ],
   "genres": [
    "Thriller",
    "Drama"
@@ -1493,6 +1844,11 @@
   "englishTitle": "Into the Wild",
   "year": 2007,
   "director": "Sean Penn",
+  "actors": [
+   "Emile Hirsch",
+   "Vince Vaughn",
+   "Catherine Keener"
+  ],
   "genres": [
    "Eventyr",
    "Drama"
@@ -1513,6 +1869,11 @@
   "englishTitle": "Once Upon a Time in the West",
   "year": 1968,
   "director": "Sergio Leone",
+  "actors": [
+   "Henry Fonda",
+   "Charles Bronson",
+   "Claudia Cardinale"
+  ],
   "genres": [
    "Western"
   ],
@@ -1532,6 +1893,11 @@
   "englishTitle": "A Scanner Darkly",
   "year": 2006,
   "director": "Richard Linklater",
+  "actors": [
+   "Keanu Reeves",
+   "Winona Ryder",
+   "Robert Downey Jr."
+  ],
   "genres": [
    "Animation",
    "Sci-fi",
@@ -1553,6 +1919,11 @@
   "englishTitle": "Swingers",
   "year": 1996,
   "director": "Doug Liman",
+  "actors": [
+   "Vince Vaughn",
+   "Heather Graham",
+   "Jon Favreau"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -1573,6 +1944,11 @@
   "englishTitle": "Cloverfield",
   "year": 2008,
   "director": "Matt Reeves",
+  "actors": [
+   "Mike Vogel",
+   "Jessica Lucas",
+   "Lizzy Caplan"
+  ],
   "genres": [
    "Gys",
    "Sci-fi",
@@ -1594,6 +1970,11 @@
   "englishTitle": "Unbreakable",
   "year": 2000,
   "director": "M. Night Shyamalan",
+  "actors": [
+   "Bruce Willis",
+   "Samuel L. Jackson",
+   "Robin Wright"
+  ],
   "genres": [
    "Drama",
    "Sci-fi",
@@ -1615,6 +1996,11 @@
   "englishTitle": "A Bronx Tale",
   "year": 1993,
   "director": "Robert De Niro",
+  "actors": [
+   "Robert De Niro",
+   "Chazz Palminteri",
+   "Lillo Brancato"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -1635,6 +2021,11 @@
   "englishTitle": "American History X",
   "year": 1998,
   "director": "Tony Kaye",
+  "actors": [
+   "Edward Norton",
+   "Edward Furlong",
+   "Beverly D&apos;Angelo"
+  ],
   "genres": [
    "Drama",
    "Krimi"
@@ -1655,6 +2046,11 @@
   "englishTitle": "Control",
   "year": 2007,
   "director": "Anton Corbijn",
+  "actors": [
+   "Sam Riley",
+   "Samantha Morton",
+   "Craig Parkinson"
+  ],
   "genres": [
    "Drama"
   ],
@@ -1674,6 +2070,11 @@
   "englishTitle": "Donnie Brasco",
   "year": 1997,
   "director": "Mike Newell",
+  "actors": [
+   "Al Pacino",
+   "Johnny Depp",
+   "Michael Madsen"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -1694,6 +2095,11 @@
   "englishTitle": "Jaws",
   "year": 1975,
   "director": "Steven Spielberg",
+  "actors": [
+   "Roy Scheider",
+   "Robert Shaw",
+   "Richard Dreyfuss"
+  ],
   "genres": [
    "Gys",
    "Thriller",
@@ -1715,6 +2121,11 @@
   "englishTitle": "Pi",
   "year": 1998,
   "director": "Darren Aronofsky",
+  "actors": [
+   "Sean Gullette",
+   "Mark Margolis",
+   "Ben Shenkman"
+  ],
   "genres": [
    "Drama",
    "Thriller",
@@ -1736,6 +2147,11 @@
   "englishTitle": "The Prestige",
   "year": 2006,
   "director": "Christopher Nolan",
+  "actors": [
+   "Christian Bale",
+   "Hugh Jackman",
+   "Scarlett Johansson"
+  ],
   "genres": [
    "Drama",
    "Mysterie",
@@ -1757,6 +2173,11 @@
   "englishTitle": "Kelly's Heroes",
   "year": 1970,
   "director": "Brian G. Hutton",
+  "actors": [
+   "Clint Eastwood",
+   "Telly Savalas",
+   "Don Rickles"
+  ],
   "genres": [
    "Krig",
    "Komedie",
@@ -1778,6 +2199,11 @@
   "englishTitle": "Gran Torino",
   "year": 2008,
   "director": "Clint Eastwood",
+  "actors": [
+   "Clint Eastwood",
+   "Bee Vang",
+   "Christopher Carley"
+  ],
   "genres": [
    "Drama"
   ],
@@ -1797,6 +2223,11 @@
   "englishTitle": "Pale Rider",
   "year": 1985,
   "director": "Clint Eastwood",
+  "actors": [
+   "Clint Eastwood",
+   "Michael Moriarty",
+   "Carrie Snodgress"
+  ],
   "genres": [
    "Western",
    "Drama"
@@ -1817,6 +2248,11 @@
   "englishTitle": "The Outlaw Josey Wales",
   "year": 1976,
   "director": "Clint Eastwood",
+  "actors": [
+   "Clint Eastwood",
+   "Sondra Locke",
+   "Chief Dan George"
+  ],
   "genres": [
    "Western"
   ],
@@ -1836,6 +2272,11 @@
   "englishTitle": "The Good, the Bad and the Ugly",
   "year": 1966,
   "director": "Sergio Leone",
+  "actors": [
+   "Clint Eastwood",
+   "Eli Wallach",
+   "Lee Van Cleef"
+  ],
   "genres": [
    "Western",
    "Eventyr"
@@ -1856,6 +2297,11 @@
   "englishTitle": "For a Few Dollars More",
   "year": 1965,
   "director": "Sergio Leone",
+  "actors": [
+   "Clint Eastwood",
+   "Lee Van Cleef",
+   "Gian Maria Volontè"
+  ],
   "genres": [
    "Western"
   ],
@@ -1875,6 +2321,11 @@
   "englishTitle": "A Fistful of Dollars",
   "year": 1964,
   "director": "Sergio Leone",
+  "actors": [
+   "Clint Eastwood",
+   "Gian Maria Volontè",
+   "Marianne Koch"
+  ],
   "genres": [
    "Western"
   ],
@@ -1894,6 +2345,11 @@
   "englishTitle": "Mystic River",
   "year": 2003,
   "director": "Clint Eastwood",
+  "actors": [
+   "Sean Penn",
+   "Tim Robbins",
+   "Kevin Bacon"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -1915,6 +2371,11 @@
   "englishTitle": "The Gauntlet",
   "year": 1977,
   "director": "Clint Eastwood",
+  "actors": [
+   "Clint Eastwood",
+   "Sondra Locke",
+   "Pat Hingle"
+  ],
   "genres": [
    "Action",
    "Krimi",
@@ -1936,6 +2397,11 @@
   "englishTitle": "High Plains Drifter",
   "year": 1973,
   "director": "Clint Eastwood",
+  "actors": [
+   "Clint Eastwood",
+   "Verna Bloom",
+   "Marianna Hill"
+  ],
   "genres": [
    "Western",
    "Mysterie"
@@ -1956,6 +2422,11 @@
   "englishTitle": "Jingle All the Way",
   "year": 1996,
   "director": "Brian Levant",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Sinbad",
+   "Phil Hartman"
+  ],
   "genres": [
    "Komedie",
    "Familie"
@@ -1976,6 +2447,11 @@
   "englishTitle": "Terminator 2: Judgment Day",
   "year": 1991,
   "director": "James Cameron",
+  "actors": [
+   "Arnold Schwarzenegger",
+   "Linda Hamilton",
+   "Edward Furlong"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -1996,6 +2472,11 @@
   "englishTitle": "The Long Goodbye",
   "year": 1973,
   "director": "Robert Altman",
+  "actors": [
+   "Elliott Gould",
+   "Nina van Pallandt",
+   "Sterling Hayden"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -2017,6 +2498,11 @@
   "englishTitle": "Alien",
   "year": 1979,
   "director": "Ridley Scott",
+  "actors": [
+   "Sigourney Weaver",
+   "Tom Skerritt",
+   "John Hurt"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -2037,6 +2523,11 @@
   "englishTitle": "True Detective",
   "year": 2014,
   "director": null,
+  "actors": [
+   "Vince Vaughn",
+   "Colin Farrell",
+   "Rachel McAdams"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -2058,6 +2549,11 @@
   "englishTitle": "Cool Hand Luke",
   "year": 1967,
   "director": "Stuart Rosenberg",
+  "actors": [
+   "Paul Newman",
+   "George Kennedy",
+   "Strother Martin"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -2078,6 +2574,11 @@
   "englishTitle": "Butch Cassidy and the Sundance Kid",
   "year": 1969,
   "director": "George Roy Hill",
+  "actors": [
+   "Paul Newman",
+   "Robert Redford",
+   "Katharine Ross"
+  ],
   "genres": [
    "Western",
    "Krimi"
@@ -2098,6 +2599,11 @@
   "englishTitle": "A Prophet",
   "year": 2009,
   "director": "Jacques Audiard",
+  "actors": [
+   "Tahar Rahim",
+   "Niels Arestrup",
+   "Adel Bencherif"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -2118,6 +2624,11 @@
   "englishTitle": "In Bruges",
   "year": 2008,
   "director": "Martin McDonagh",
+  "actors": [
+   "Colin Farrell",
+   "Brendan Gleeson",
+   "Ciarán Hinds"
+  ],
   "genres": [
    "Komedie",
    "Krimi",
@@ -2139,6 +2650,11 @@
   "englishTitle": "Only God Forgives",
   "year": 2013,
   "director": "Nicolas Winding Refn",
+  "actors": [
+   "Ryan Gosling",
+   "Kristin Scott Thomas",
+   "Vithaya Pansringarm"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -2160,6 +2676,11 @@
   "englishTitle": "The American",
   "year": 2010,
   "director": "Anton Corbijn",
+  "actors": [
+   "George Clooney",
+   "Paolo Bonacelli",
+   "Violante Placido"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -2181,6 +2702,11 @@
   "englishTitle": "Sideways",
   "year": 2004,
   "director": "Alexander Payne",
+  "actors": [
+   "Paul Giamatti",
+   "Thomas Haden Church",
+   "Virginia Madsen"
+  ],
   "genres": [
    "Komedie",
    "Drama",
@@ -2202,6 +2728,11 @@
   "englishTitle": "Looper",
   "year": 2012,
   "director": "Rian Johnson",
+  "actors": [
+   "Joseph Gordon-Levitt",
+   "Bruce Willis",
+   "Emily Blunt"
+  ],
   "genres": [
    "Action",
    "Sci-fi",
@@ -2223,6 +2754,11 @@
   "englishTitle": "Easy Rider",
   "year": 1969,
   "director": "Dennis Hopper",
+  "actors": [
+   "Peter Fonda",
+   "Dennis Hopper",
+   "Jack Nicholson"
+  ],
   "genres": [
    "Eventyr",
    "Drama"
@@ -2243,6 +2779,11 @@
   "englishTitle": "Sex, Lies, and Videotape",
   "year": 1989,
   "director": "Steven Soderbergh",
+  "actors": [
+   "James Spader",
+   "Andie MacDowell",
+   "Peter Gallagher"
+  ],
   "genres": [
    "Drama"
   ],
@@ -2262,6 +2803,11 @@
   "englishTitle": "Downfall",
   "year": 2004,
   "director": "Oliver Hirschbiegel",
+  "actors": [
+   "Bruno Ganz",
+   "Alexandra Maria Lara",
+   "Ulrich Matthes"
+  ],
   "genres": [
    "Krig",
    "Drama"
@@ -2282,6 +2828,11 @@
   "englishTitle": "Coffee and Cigarettes",
   "year": 2003,
   "director": "Jim Jarmusch",
+  "actors": [
+   "Bill Murray",
+   "Tom Waits",
+   "Roberto Benigni"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -2302,6 +2853,11 @@
   "englishTitle": "Watchmen",
   "year": 2009,
   "director": "Zack Snyder",
+  "actors": [
+   "Jackie Earle Haley",
+   "Patrick Wilson",
+   "Carla Gugino"
+  ],
   "genres": [
    "Action",
    "Drama",
@@ -2323,6 +2879,11 @@
   "englishTitle": "Drive",
   "year": 2011,
   "director": "Nicolas Winding Refn",
+  "actors": [
+   "Ryan Gosling",
+   "Carey Mulligan",
+   "Bryan Cranston"
+  ],
   "genres": [
    "Action",
    "Krimi",
@@ -2344,6 +2905,11 @@
   "englishTitle": "Delicatessen",
   "year": 1991,
   "director": "Marc Caro, Jean-Pierre Jeunet",
+  "actors": [
+   "Marie-Laure Dougnac",
+   "Dominique Pinon",
+   "Pascal Benezech"
+  ],
   "genres": [
    "Komedie",
    "Krimi"
@@ -2364,6 +2930,11 @@
   "englishTitle": "Pan's Labyrinth",
   "year": 2006,
   "director": "Guillermo del Toro",
+  "actors": [
+   "Ivana Baquero",
+   "Ariadna Gil",
+   "Sergi López"
+  ],
   "genres": [
    "Drama",
    "Fantasy",
@@ -2385,6 +2956,11 @@
   "englishTitle": "Evil",
   "year": 2003,
   "director": "Mikael Håfström",
+  "actors": [
+   "Andreas Wilson",
+   "Henrik Lundström",
+   "Gustaf Skarsgård"
+  ],
   "genres": [
    "Drama"
   ],
@@ -2404,6 +2980,11 @@
   "englishTitle": "Natural Born Killers",
   "year": 1994,
   "director": "Oliver Stone",
+  "actors": [
+   "Woody Harrelson",
+   "Juliette Lewis",
+   "O-Lan Jones"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -2424,6 +3005,11 @@
   "englishTitle": "Django Unchained",
   "year": 2012,
   "director": "Quentin Tarantino",
+  "actors": [
+   "Jamie Foxx",
+   "Christoph Waltz",
+   "Leonardo DiCaprio"
+  ],
   "genres": [
    "Western",
    "Drama"
@@ -2444,6 +3030,11 @@
   "englishTitle": "Death Proof",
   "year": 2007,
   "director": "Quentin Tarantino",
+  "actors": [
+   "Kurt Russell",
+   "Zoë Bell",
+   "Rosario Dawson"
+  ],
   "genres": [
    "Thriller",
    "Gys"
@@ -2464,6 +3055,11 @@
   "englishTitle": "Four Rooms",
   "year": 1995,
   "director": "Allison Anders, Alexandre Rockwell, Robert Rodriguez",
+  "actors": [
+   "Tim Roth",
+   "Antonio Banderas",
+   "Sammi Davis"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -2483,6 +3079,11 @@
   "englishTitle": "Jackie Brown",
   "year": 1997,
   "director": "Quentin Tarantino",
+  "actors": [
+   "Pam Grier",
+   "Samuel L. Jackson",
+   "Robert Forster"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -2504,6 +3105,11 @@
   "englishTitle": "Reservoir Dogs",
   "year": 1992,
   "director": "Quentin Tarantino",
+  "actors": [
+   "Harvey Keitel",
+   "Tim Roth",
+   "Michael Madsen"
+  ],
   "genres": [
    "Krimi",
    "Thriller"
@@ -2524,6 +3130,11 @@
   "englishTitle": "Pulp Fiction",
   "year": 1994,
   "director": "Quentin Tarantino",
+  "actors": [
+   "John Travolta",
+   "Uma Thurman",
+   "Samuel L. Jackson"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -2544,6 +3155,11 @@
   "englishTitle": "The Nightmare Before Christmas",
   "year": 1993,
   "director": "Henry Selick",
+  "actors": [
+   "Danny Elfman",
+   "Chris Sarandon",
+   "Catherine O&apos;Hara"
+  ],
   "genres": [
    "Animation",
    "Familie",
@@ -2565,6 +3181,11 @@
   "englishTitle": "Beetlejuice",
   "year": 1988,
   "director": "Tim Burton",
+  "actors": [
+   "Alec Baldwin",
+   "Geena Davis",
+   "Michael Keaton"
+  ],
   "genres": [
    "Komedie",
    "Fantasy"
@@ -2585,6 +3206,11 @@
   "englishTitle": "Edward Scissorhands",
   "year": 1990,
   "director": "Tim Burton",
+  "actors": [
+   "Johnny Depp",
+   "Winona Ryder",
+   "Dianne Wiest"
+  ],
   "genres": [
    "Drama",
    "Fantasy",
@@ -2606,6 +3232,11 @@
   "englishTitle": "Sleepy Hollow",
   "year": 1999,
   "director": "Tim Burton",
+  "actors": [
+   "Johnny Depp",
+   "Christina Ricci",
+   "Miranda Richardson"
+  ],
   "genres": [
    "Gys",
    "Fantasy",
@@ -2627,6 +3258,11 @@
   "englishTitle": "Ed Wood",
   "year": 1994,
   "director": "Tim Burton",
+  "actors": [
+   "Johnny Depp",
+   "Martin Landau",
+   "Sarah Jessica Parker"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -2647,6 +3283,11 @@
   "englishTitle": "Big Fish",
   "year": 2003,
   "director": "Tim Burton",
+  "actors": [
+   "Ewan McGregor",
+   "Albert Finney",
+   "Billy Crudup"
+  ],
   "genres": [
    "Eventyr",
    "Drama",
@@ -2668,6 +3309,11 @@
   "englishTitle": "Charlie and the Chocolate Factory",
   "year": 2005,
   "director": "Tim Burton",
+  "actors": [
+   "Johnny Depp",
+   "Freddie Highmore",
+   "David Kelly"
+  ],
   "genres": [
    "Eventyr",
    "Komedie",
@@ -2689,6 +3335,11 @@
   "englishTitle": "They Live",
   "year": 1988,
   "director": "John Carpenter",
+  "actors": [
+   "Roddy Piper",
+   "Keith David",
+   "Meg Foster"
+  ],
   "genres": [
    "Action",
    "Gys",
@@ -2710,6 +3361,11 @@
   "englishTitle": "Prince of Darkness",
   "year": 1987,
   "director": "John Carpenter",
+  "actors": [
+   "Donald Pleasence",
+   "Lisa Blount",
+   "Jameson Parker"
+  ],
   "genres": [
    "Gys"
   ],
@@ -2729,6 +3385,11 @@
   "englishTitle": "Escape from New York",
   "year": 1981,
   "director": "John Carpenter",
+  "actors": [
+   "Kurt Russell",
+   "Lee Van Cleef",
+   "Ernest Borgnine"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -2749,6 +3410,11 @@
   "englishTitle": "The Thing",
   "year": 1982,
   "director": "John Carpenter",
+  "actors": [
+   "Kurt Russell",
+   "Wilford Brimley",
+   "Keith David"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -2769,6 +3435,11 @@
   "englishTitle": "Halloween",
   "year": 1978,
   "director": "John Carpenter",
+  "actors": [
+   "Donald Pleasence",
+   "Jamie Lee Curtis",
+   "Tony Moran"
+  ],
   "genres": [
    "Gys",
    "Thriller"
@@ -2789,6 +3460,11 @@
   "englishTitle": "The Pianist",
   "year": 2002,
   "director": "Roman Polanski",
+  "actors": [
+   "Adrien Brody",
+   "Thomas Kretschmann",
+   "Frank Finlay"
+  ],
   "genres": [
    "Drama",
    "Krig"
@@ -2809,6 +3485,11 @@
   "englishTitle": "Repulsion",
   "year": 1965,
   "director": "Roman Polanski",
+  "actors": [
+   "Catherine Deneuve",
+   "Ian Hendry",
+   "John Fraser"
+  ],
   "genres": [
    "Drama",
    "Gys",
@@ -2830,6 +3511,11 @@
   "englishTitle": "The Ninth Gate",
   "year": 1999,
   "director": "Roman Polanski",
+  "actors": [
+   "Johnny Depp",
+   "Frank Langella",
+   "Lena Olin"
+  ],
   "genres": [
    "Mysterie",
    "Thriller"
@@ -2850,6 +3536,7 @@
   "englishTitle": null,
   "year": null,
   "director": null,
+  "actors": [],
   "genres": [
    "Drama"
   ],
@@ -2869,6 +3556,11 @@
   "englishTitle": "Machete",
   "year": 2010,
   "director": "Ethan Maniquis, Robert Rodriguez",
+  "actors": [
+   "Danny Trejo",
+   "Michelle Rodriguez",
+   "Robert De Niro"
+  ],
   "genres": [
    "Action",
    "Krimi",
@@ -2890,6 +3582,11 @@
   "englishTitle": "Planet Terror",
   "year": 2007,
   "director": "Robert Rodriguez",
+  "actors": [
+   "Rose McGowan",
+   "Freddy Rodríguez",
+   "Josh Brolin"
+  ],
   "genres": [
    "Action",
    "Gys",
@@ -2911,6 +3608,11 @@
   "englishTitle": "Sin City",
   "year": 2005,
   "director": "Frank Miller, Robert Rodriguez",
+  "actors": [
+   "Mickey Rourke",
+   "Clive Owen",
+   "Bruce Willis"
+  ],
   "genres": [
    "Krimi",
    "Thriller"
@@ -2931,6 +3633,11 @@
   "englishTitle": "From Dusk Till Dawn",
   "year": 1996,
   "director": "Robert Rodriguez",
+  "actors": [
+   "Harvey Keitel",
+   "George Clooney",
+   "Juliette Lewis"
+  ],
   "genres": [
    "Action",
    "Krimi",
@@ -2952,6 +3659,11 @@
   "englishTitle": "Kill Bill: Vol. 1",
   "year": 2003,
   "director": "Quentin Tarantino",
+  "actors": [
+   "Uma Thurman",
+   "David Carradine",
+   "Daryl Hannah"
+  ],
   "genres": [
    "Action",
    "Krimi",
@@ -2973,6 +3685,11 @@
   "englishTitle": "Kill Bill: Vol. 2",
   "year": 2004,
   "director": "Quentin Tarantino",
+  "actors": [
+   "Uma Thurman",
+   "David Carradine",
+   "Michael Madsen"
+  ],
   "genres": [
    "Action",
    "Krimi",
@@ -2994,6 +3711,11 @@
   "englishTitle": "Inglourious Basterds",
   "year": 2009,
   "director": "Quentin Tarantino",
+  "actors": [
+   "Brad Pitt",
+   "Diane Kruger",
+   "Eli Roth"
+  ],
   "genres": [
    "Eventyr",
    "Drama",
@@ -3015,6 +3737,11 @@
   "englishTitle": "True Romance",
   "year": 1993,
   "director": "Tony Scott",
+  "actors": [
+   "Christian Slater",
+   "Patricia Arquette",
+   "Dennis Hopper"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -3036,6 +3763,11 @@
   "englishTitle": "Assault on Precinct 13",
   "year": 1976,
   "director": "John Carpenter",
+  "actors": [
+   "Austin Stoker",
+   "Darwin Joston",
+   "Laurie Zimmer"
+  ],
   "genres": [
    "Action",
    "Krimi",
@@ -3057,6 +3789,11 @@
   "englishTitle": "Take Shelter",
   "year": 2011,
   "director": "Jeff Nichols",
+  "actors": [
+   "Michael Shannon",
+   "Jessica Chastain",
+   "Shea Whigham"
+  ],
   "genres": [
    "Drama",
    "Thriller"
@@ -3077,6 +3814,11 @@
   "englishTitle": "12 Monkeys",
   "year": 1995,
   "director": "Terry Gilliam",
+  "actors": [
+   "Bruce Willis",
+   "Madeleine Stowe",
+   "Brad Pitt"
+  ],
   "genres": [
    "Mysterie",
    "Sci-fi",
@@ -3098,6 +3840,11 @@
   "englishTitle": "The Color of Money",
   "year": 1986,
   "director": "Martin Scorsese",
+  "actors": [
+   "Paul Newman",
+   "Tom Cruise",
+   "Mary Elizabeth Mastrantonio"
+  ],
   "genres": [
    "Drama"
   ],
@@ -3117,6 +3864,11 @@
   "englishTitle": "Casino",
   "year": 1995,
   "director": "Martin Scorsese",
+  "actors": [
+   "Robert De Niro",
+   "Sharon Stone",
+   "Joe Pesci"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -3137,6 +3889,11 @@
   "englishTitle": "Goodfellas",
   "year": 1990,
   "director": "Martin Scorsese",
+  "actors": [
+   "Robert De Niro",
+   "Ray Liotta",
+   "Joe Pesci"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -3157,6 +3914,11 @@
   "englishTitle": "Mean Streets",
   "year": 1973,
   "director": "Martin Scorsese",
+  "actors": [
+   "Robert De Niro",
+   "Harvey Keitel",
+   "David Proval"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -3177,6 +3939,11 @@
   "englishTitle": "Slumdog Millionaire",
   "year": 2008,
   "director": "Danny Boyle, Loveleen Tandan",
+  "actors": [
+   "Dev Patel",
+   "Freida Pinto",
+   "Saurabh Shukla"
+  ],
   "genres": [
    "Drama",
    "Romantik"
@@ -3197,6 +3964,11 @@
   "englishTitle": "Millions",
   "year": 2004,
   "director": "Danny Boyle",
+  "actors": [
+   "Alex Etel",
+   "James Nesbitt",
+   "Daisy Donovan"
+  ],
   "genres": [
    "Komedie",
    "Drama",
@@ -3218,6 +3990,11 @@
   "englishTitle": "28 Days Later",
   "year": 2002,
   "director": "Danny Boyle",
+  "actors": [
+   "Cillian Murphy",
+   "Naomie Harris",
+   "Christopher Eccleston"
+  ],
   "genres": [
    "Drama",
    "Gys",
@@ -3239,6 +4016,11 @@
   "englishTitle": "The Beach",
   "year": 2000,
   "director": "Danny Boyle",
+  "actors": [
+   "Leonardo DiCaprio",
+   "Tilda Swinton",
+   "Daniel York Loh"
+  ],
   "genres": [
    "Eventyr",
    "Drama",
@@ -3260,6 +4042,11 @@
   "englishTitle": "Trainspotting",
   "year": 1996,
   "director": "Danny Boyle",
+  "actors": [
+   "Ewan McGregor",
+   "Ewen Bremner",
+   "Jonny Lee Miller"
+  ],
   "genres": [
    "Drama"
   ],
@@ -3279,6 +4066,11 @@
   "englishTitle": "Sunshine",
   "year": 2007,
   "director": "Danny Boyle",
+  "actors": [
+   "Cillian Murphy",
+   "Rose Byrne",
+   "Chris Evans"
+  ],
   "genres": [
    "Eventyr",
    "Sci-fi",
@@ -3300,6 +4092,11 @@
   "englishTitle": "Eastern Promises",
   "year": 2007,
   "director": "David Cronenberg",
+  "actors": [
+   "Naomi Watts",
+   "Viggo Mortensen",
+   "Armin Mueller-Stahl"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -3321,6 +4118,11 @@
   "englishTitle": "A History of Violence",
   "year": 2005,
   "director": "David Cronenberg",
+  "actors": [
+   "Viggo Mortensen",
+   "Maria Bello",
+   "Ed Harris"
+  ],
   "genres": [
    "Action",
    "Krimi",
@@ -3342,6 +4144,11 @@
   "englishTitle": "Scanners",
   "year": 1981,
   "director": "David Cronenberg",
+  "actors": [
+   "Jennifer O&apos;Neill",
+   "Stephen Lack",
+   "Patrick McGoohan"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -3362,6 +4169,11 @@
   "englishTitle": "Videodrome",
   "year": 1983,
   "director": "David Cronenberg",
+  "actors": [
+   "James Woods",
+   "Debbie Harry",
+   "Sonja Smits"
+  ],
   "genres": [
    "Gys",
    "Sci-fi",
@@ -3383,6 +4195,11 @@
   "englishTitle": "Naked Lunch",
   "year": 1991,
   "director": "David Cronenberg",
+  "actors": [
+   "Peter Weller",
+   "Judy Davis",
+   "Ian Holm"
+  ],
   "genres": [
    "Drama",
    "Fantasy",
@@ -3404,6 +4221,11 @@
   "englishTitle": "Rabid",
   "year": 1977,
   "director": "David Cronenberg",
+  "actors": [
+   "Marilyn Chambers",
+   "Frank Moore",
+   "Terri Hanauer"
+  ],
   "genres": [
    "Gys"
   ],
@@ -3423,6 +4245,11 @@
   "englishTitle": "Zodiac",
   "year": 2007,
   "director": "David Fincher",
+  "actors": [
+   "Jake Gyllenhaal",
+   "Robert Downey Jr.",
+   "Mark Ruffalo"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -3444,6 +4271,11 @@
   "englishTitle": "Se7en",
   "year": 1995,
   "director": "David Fincher",
+  "actors": [
+   "Morgan Freeman",
+   "Brad Pitt",
+   "Kevin Spacey"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -3465,6 +4297,11 @@
   "englishTitle": "Full Metal Jacket",
   "year": 1987,
   "director": "Stanley Kubrick",
+  "actors": [
+   "Matthew Modine",
+   "R. Lee Ermey",
+   "Vincent D&apos;Onofrio"
+  ],
   "genres": [
    "Drama",
    "Krig"
@@ -3485,6 +4322,11 @@
   "englishTitle": "2001: A Space Odyssey",
   "year": 1968,
   "director": "Stanley Kubrick",
+  "actors": [
+   "Keir Dullea",
+   "Gary Lockwood",
+   "William Sylvester"
+  ],
   "genres": [
    "Eventyr",
    "Sci-fi"
@@ -3505,6 +4347,11 @@
   "englishTitle": "The Shining",
   "year": 1980,
   "director": "Stanley Kubrick",
+  "actors": [
+   "Jack Nicholson",
+   "Shelley Duvall",
+   "Danny Lloyd"
+  ],
   "genres": [
    "Drama",
    "Gys"
@@ -3525,6 +4372,11 @@
   "englishTitle": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
   "year": 1964,
   "director": "Stanley Kubrick",
+  "actors": [
+   "Peter Sellers",
+   "George C. Scott",
+   "Sterling Hayden"
+  ],
   "genres": [
    "Komedie",
    "Krig"
@@ -3545,6 +4397,11 @@
   "englishTitle": "Léon: The Professional",
   "year": 1994,
   "director": "Luc Besson",
+  "actors": [
+   "Jean Reno",
+   "Gary Oldman",
+   "Natalie Portman"
+  ],
   "genres": [
    "Action",
    "Krimi",
@@ -3566,6 +4423,11 @@
   "englishTitle": "La Femme Nikita",
   "year": 1990,
   "director": "Luc Besson",
+  "actors": [
+   "Anne Parillaud",
+   "Marc Duret",
+   "Patrick Fontana"
+  ],
   "genres": [
    "Action",
    "Krimi",
@@ -3587,6 +4449,11 @@
   "englishTitle": "Subway",
   "year": 1985,
   "director": "Luc Besson",
+  "actors": [
+   "Christopher Lambert",
+   "Isabelle Adjani",
+   "Richard Bohringer"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -3607,6 +4474,11 @@
   "englishTitle": "No Country for Old Men",
   "year": 2007,
   "director": "Ethan Coen, Joel Coen",
+  "actors": [
+   "Tommy Lee Jones",
+   "Javier Bardem",
+   "Josh Brolin"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -3628,6 +4500,11 @@
   "englishTitle": "True Grit",
   "year": 2010,
   "director": "Ethan Coen, Joel Coen",
+  "actors": [
+   "Jeff Bridges",
+   "Matt Damon",
+   "Hailee Steinfeld"
+  ],
   "genres": [
    "Western",
    "Drama"
@@ -3648,6 +4525,11 @@
   "englishTitle": "Miller's Crossing",
   "year": 1990,
   "director": "Joel Coen, Ethan Coen",
+  "actors": [
+   "Gabriel Byrne",
+   "Albert Finney",
+   "John Turturro"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -3668,6 +4550,11 @@
   "englishTitle": "The Departed",
   "year": 2006,
   "director": "Martin Scorsese",
+  "actors": [
+   "Leonardo DiCaprio",
+   "Matt Damon",
+   "Jack Nicholson"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -3689,6 +4576,11 @@
   "englishTitle": "Harry Potter and the Sorcerer's Stone",
   "year": 2001,
   "director": "Chris Columbus",
+  "actors": [
+   "Daniel Radcliffe",
+   "Rupert Grint",
+   "Emma Watson"
+  ],
   "genres": [
    "Eventyr",
    "Familie",
@@ -3710,6 +4602,11 @@
   "englishTitle": "Ted",
   "year": 2012,
   "director": "Seth MacFarlane",
+  "actors": [
+   "Mark Wahlberg",
+   "Mila Kunis",
+   "Seth MacFarlane"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -3729,6 +4626,11 @@
   "englishTitle": "Guardians of the Galaxy",
   "year": 2014,
   "director": "James Gunn",
+  "actors": [
+   "Chris Pratt",
+   "Vin Diesel",
+   "Bradley Cooper"
+  ],
   "genres": [
    "Action",
    "Eventyr",
@@ -3750,6 +4652,11 @@
   "englishTitle": "The Hunt",
   "year": 2012,
   "director": "Thomas Vinterberg",
+  "actors": [
+   "Mads Mikkelsen",
+   "Thomas Bo Larsen",
+   "Annika Wedderkopp"
+  ],
   "genres": [
    "Drama"
   ],
@@ -3769,6 +4676,11 @@
   "englishTitle": "Basket Case",
   "year": 1982,
   "director": "Frank Henenlotter",
+  "actors": [
+   "Kevin VanHentenryck",
+   "Terri Susan Smith",
+   "Beverly Bonner"
+  ],
   "genres": [
    "Gys"
   ],
@@ -3788,6 +4700,11 @@
   "englishTitle": "Dragon: The Bruce Lee Story",
   "year": 1993,
   "director": "Rob Cohen",
+  "actors": [
+   "Jason Scott Lee",
+   "Lauren Holly",
+   "Robert Wagner"
+  ],
   "genres": [
    "Action",
    "Drama"
@@ -3808,6 +4725,11 @@
   "englishTitle": "Battle Royale",
   "year": 2000,
   "director": "Kinji Fukasaku",
+  "actors": [
+   "Tatsuya Fujiwara",
+   "Aki Maeda",
+   "Tarô Yamamoto"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -3828,6 +4750,11 @@
   "englishTitle": "The Faculty",
   "year": 1998,
   "director": "Robert Rodriguez",
+  "actors": [
+   "Jordana Brewster",
+   "Clea DuVall",
+   "Laura Harris"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -3848,6 +4775,11 @@
   "englishTitle": "The Golden Child",
   "year": 1986,
   "director": "Michael Ritchie",
+  "actors": [
+   "Eddie Murphy",
+   "J.L. Reate",
+   "Charles Dance"
+  ],
   "genres": [
    "Komedie",
    "Fantasy"
@@ -3868,6 +4800,11 @@
   "englishTitle": "Vigilante",
   "year": 1982,
   "director": "William Lustig",
+  "actors": [
+   "Robert Forster",
+   "Fred Williamson",
+   "Richard Bright"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -3888,6 +4825,11 @@
   "englishTitle": "Strangers on a Train",
   "year": 1951,
   "director": "Alfred Hitchcock",
+  "actors": [
+   "Farley Granger",
+   "Robert Walker",
+   "Ruth Roman"
+  ],
   "genres": [
    "Thriller",
    "Krimi"
@@ -3908,6 +4850,11 @@
   "englishTitle": "Past Midnight",
   "year": 1991,
   "director": "Jan Eliasberg",
+  "actors": [
+   "Rutger Hauer",
+   "Natasha Richardson",
+   "Clancy Brown"
+  ],
   "genres": [
    "Thriller"
   ],
@@ -3927,6 +4874,11 @@
   "englishTitle": "The Ghost and the Darkness",
   "year": 1996,
   "director": "Stephen Hopkins",
+  "actors": [
+   "Michael Douglas",
+   "Val Kilmer",
+   "Tom Wilkinson"
+  ],
   "genres": [
    "Eventyr",
    "Thriller"
@@ -3947,6 +4899,11 @@
   "englishTitle": "Murder by Numbers",
   "year": 2002,
   "director": "Barbet Schroeder",
+  "actors": [
+   "Sandra Bullock",
+   "Ben Chaplin",
+   "Ryan Gosling"
+  ],
   "genres": [
    "Krimi",
    "Thriller"
@@ -3967,6 +4924,11 @@
   "englishTitle": "Glengarry Glen Ross",
   "year": 1992,
   "director": "James Foley",
+  "actors": [
+   "Al Pacino",
+   "Jack Lemmon",
+   "Alec Baldwin"
+  ],
   "genres": [
    "Drama"
   ],
@@ -3986,6 +4948,11 @@
   "englishTitle": "Frequency",
   "year": 2000,
   "director": "Gregory Hoblit",
+  "actors": [
+   "Dennis Quaid",
+   "Jim Caviezel",
+   "Shawn Doyle"
+  ],
   "genres": [
    "Thriller",
    "Sci-fi"
@@ -4006,6 +4973,11 @@
   "englishTitle": "Dead Calm",
   "year": 1989,
   "director": "Phillip Noyce",
+  "actors": [
+   "Nicole Kidman",
+   "Sam Neill",
+   "Billy Zane"
+  ],
   "genres": [
    "Thriller"
   ],
@@ -4025,6 +4997,11 @@
   "englishTitle": "Top Gun",
   "year": 1986,
   "director": "Tony Scott",
+  "actors": [
+   "Tom Cruise",
+   "Tim Robbins",
+   "Kelly McGillis"
+  ],
   "genres": [
    "Action",
    "Drama"
@@ -4045,6 +5022,11 @@
   "englishTitle": "The Dark Knight Rises",
   "year": 2012,
   "director": "Christopher Nolan",
+  "actors": [
+   "Christian Bale",
+   "Tom Hardy",
+   "Anne Hathaway"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -4065,6 +5047,11 @@
   "englishTitle": "Watership Down",
   "year": 1978,
   "director": "Martin Rosen, John Hubley",
+  "actors": [
+   "John Hurt",
+   "Richard Briers",
+   "Ralph Richardson"
+  ],
   "genres": [
    "Animation",
    "Eventyr"
@@ -4085,6 +5072,11 @@
   "englishTitle": "Superboy",
   "year": 1988,
   "director": "N/A",
+  "actors": [
+   "Stacy Haiduk",
+   "Gerard Christopher",
+   "Peter Jay Fernandez"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -4105,6 +5097,11 @@
   "englishTitle": "Two Much",
   "year": 1995,
   "director": "Fernando Trueba",
+  "actors": [
+   "Antonio Banderas",
+   "Melanie Griffith",
+   "Daryl Hannah"
+  ],
   "genres": [
    "Komedie",
    "Romantik"
@@ -4125,6 +5122,11 @@
   "englishTitle": "Mac and Me",
   "year": 1988,
   "director": "Stewart Raffill",
+  "actors": [
+   "Christine Ebersole",
+   "Jonathan Ward",
+   "Jade Calegory"
+  ],
   "genres": [
    "Familie",
    "Sci-fi"
@@ -4145,6 +5147,11 @@
   "englishTitle": "The Pledge",
   "year": 2001,
   "director": "Sean Penn",
+  "actors": [
+   "Jack Nicholson",
+   "Benicio Del Toro",
+   "Patricia Clarkson"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -4165,6 +5172,11 @@
   "englishTitle": "The Avengers",
   "year": 2012,
   "director": "Joss Whedon",
+  "actors": [
+   "Robert Downey Jr.",
+   "Chris Evans",
+   "Scarlett Johansson"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -4185,6 +5197,11 @@
   "englishTitle": "Game of Thrones",
   "year": 2011,
   "director": "N/A",
+  "actors": [
+   "Emilia Clarke",
+   "Peter Dinklage",
+   "Kit Harington"
+  ],
   "genres": [
    "Fantasy",
    "Drama"
@@ -4205,6 +5222,11 @@
   "englishTitle": "The Expendables",
   "year": 2010,
   "director": "Sylvester Stallone",
+  "actors": [
+   "Sylvester Stallone",
+   "Jason Statham",
+   "Jet Li"
+  ],
   "genres": [
    "Action"
   ],
@@ -4224,6 +5246,11 @@
   "englishTitle": "Legally Blonde",
   "year": 2001,
   "director": "Robert Luketic",
+  "actors": [
+   "Reese Witherspoon",
+   "Luke Wilson",
+   "Selma Blair"
+  ],
   "genres": [
    "Komedie",
    "Romantik"
@@ -4244,6 +5271,11 @@
   "englishTitle": "Anger Management",
   "year": 2003,
   "director": "Peter Segal",
+  "actors": [
+   "Jack Nicholson",
+   "Adam Sandler",
+   "Marisa Tomei"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -4263,6 +5295,11 @@
   "englishTitle": "Amadeus",
   "year": 1984,
   "director": "Miloš Forman",
+  "actors": [
+   "F. Murray Abraham",
+   "Tom Hulce",
+   "Elizabeth Berridge"
+  ],
   "genres": [
    "Drama",
    "Musical"
@@ -4283,6 +5320,11 @@
   "englishTitle": "Pretty in Pink",
   "year": 1986,
   "director": "Howard Deutch",
+  "actors": [
+   "Molly Ringwald",
+   "Jon Cryer",
+   "Harry Dean Stanton"
+  ],
   "genres": [
    "Komedie",
    "Romantik"
@@ -4303,6 +5345,11 @@
   "englishTitle": "A Walk to Remember",
   "year": 2002,
   "director": "Adam Shankman",
+  "actors": [
+   "Mandy Moore",
+   "Shane West",
+   "Peter Coyote"
+  ],
   "genres": [
    "Drama",
    "Romantik"
@@ -4323,6 +5370,11 @@
   "englishTitle": "Pride and Prejudice",
   "year": 1995,
   "director": "N/A",
+  "actors": [
+   "Colin Firth",
+   "Jennifer Ehle",
+   "Alison Steadman"
+  ],
   "genres": [
    "Drama",
    "Romantik"
@@ -4343,6 +5395,11 @@
   "englishTitle": "Blades of Glory",
   "year": 2007,
   "director": "Josh Gordon, Will Speck",
+  "actors": [
+   "Will Ferrell",
+   "Jon Heder",
+   "Amy Poehler"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -4362,6 +5419,11 @@
   "englishTitle": "Just Shoot Me!",
   "year": 1997,
   "director": "N/A",
+  "actors": [
+   "Laura San Giacomo",
+   "Enrico Colantoni",
+   "George Segal"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -4381,6 +5443,11 @@
   "englishTitle": "S1m0ne",
   "year": 2002,
   "director": "Andrew Niccol",
+  "actors": [
+   "Al Pacino",
+   "Catherine Keener",
+   "Rachel Roberts"
+  ],
   "genres": [
    "Komedie",
    "Sci-fi"
@@ -4401,6 +5468,11 @@
   "englishTitle": "Kunsten at græde i kor",
   "year": 2006,
   "director": "Peter Schønau Fog",
+  "actors": [
+   "Jannik Lorenzen",
+   "Jesper Asholt",
+   "Julie Kolbeck"
+  ],
   "genres": [
    "Drama",
    "Komedie"
@@ -4421,6 +5493,11 @@
   "englishTitle": "Life Is Beautiful",
   "year": 1997,
   "director": "Roberto Benigni",
+  "actors": [
+   "Roberto Benigni",
+   "Nicoletta Braschi",
+   "Giorgio Cantarini"
+  ],
   "genres": [
    "Drama",
    "Komedie",
@@ -4442,6 +5519,11 @@
   "englishTitle": "The Kite Runner",
   "year": 2007,
   "director": "Marc Forster",
+  "actors": [
+   "Khalid Abdalla",
+   "Ahmad Khan Mahmoodzada",
+   "Atossa Leoni"
+  ],
   "genres": [
    "Drama"
   ],
@@ -4461,6 +5543,11 @@
   "englishTitle": "Howl's Moving Castle",
   "year": 2004,
   "director": "Hayao Miyazaki",
+  "actors": [
+   "Chieko Baisho",
+   "Takuya Kimura",
+   "Tatsuya Gashûin"
+  ],
   "genres": [
    "Animation",
    "Fantasy"
@@ -4481,6 +5568,11 @@
   "englishTitle": "The Thin Red Line",
   "year": 1998,
   "director": "Terrence Malick",
+  "actors": [
+   "Jim Caviezel",
+   "Sean Penn",
+   "Nick Nolte"
+  ],
   "genres": [
    "Krig",
    "Drama"
@@ -4501,6 +5593,11 @@
   "englishTitle": "Wall Street",
   "year": 1987,
   "director": "Oliver Stone",
+  "actors": [
+   "Charlie Sheen",
+   "Michael Douglas",
+   "Tamara Tunie"
+  ],
   "genres": [
    "Drama",
    "Krimi"
@@ -4521,6 +5618,11 @@
   "englishTitle": "Good Will Hunting",
   "year": 1997,
   "director": "Gus Van Sant",
+  "actors": [
+   "Robin Williams",
+   "Matt Damon",
+   "Ben Affleck"
+  ],
   "genres": [
    "Drama"
   ],
@@ -4540,6 +5642,11 @@
   "englishTitle": "Rio Bravo",
   "year": 1959,
   "director": "Howard Hawks",
+  "actors": [
+   "John Wayne",
+   "Dean Martin",
+   "Ricky Nelson"
+  ],
   "genres": [
    "Western"
   ],
@@ -4559,6 +5666,11 @@
   "englishTitle": "Primal Fear",
   "year": 1996,
   "director": "Gregory Hoblit",
+  "actors": [
+   "Richard Gere",
+   "Laura Linney",
+   "Edward Norton"
+  ],
   "genres": [
    "Krimi",
    "Thriller"
@@ -4579,6 +5691,11 @@
   "englishTitle": "I, Robot",
   "year": 2004,
   "director": "Alex Proyas",
+  "actors": [
+   "Will Smith",
+   "Bridget Moynahan",
+   "Bruce Greenwood"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -4599,6 +5716,11 @@
   "englishTitle": "From the Sky Down",
   "year": 2011,
   "director": "Davis Guggenheim",
+  "actors": [
+   "Bono",
+   "The Edge",
+   "Adam Clayton"
+  ],
   "genres": [
    "Dokumentar"
   ],
@@ -4618,6 +5740,11 @@
   "englishTitle": "8 Mile",
   "year": 2002,
   "director": "Curtis Hanson",
+  "actors": [
+   "Eminem",
+   "Brittany Murphy",
+   "Kim Basinger"
+  ],
   "genres": [
    "Drama"
   ],
@@ -4637,6 +5764,11 @@
   "englishTitle": "King of New York",
   "year": 1990,
   "director": "Abel Ferrara",
+  "actors": [
+   "Christopher Walken",
+   "David Caruso",
+   "Laurence Fishburne"
+  ],
   "genres": [
    "Krimi",
    "Thriller"
@@ -4657,6 +5789,11 @@
   "englishTitle": "Enemy at the Gates",
   "year": 2001,
   "director": "Jean-Jacques Annaud",
+  "actors": [
+   "Jude Law",
+   "Ed Harris",
+   "Joseph Fiennes"
+  ],
   "genres": [
    "Krig",
    "Drama"
@@ -4677,6 +5814,11 @@
   "englishTitle": "The Lord of the Rings: The Fellowship of the Ring",
   "year": 2001,
   "director": "Peter Jackson",
+  "actors": [
+   "Elijah Wood",
+   "Ian McKellen",
+   "Orlando Bloom"
+  ],
   "genres": [
    "Fantasy",
    "Eventyr"
@@ -4697,6 +5839,11 @@
   "englishTitle": "Good Night, and Good Luck.",
   "year": 2005,
   "director": "George Clooney",
+  "actors": [
+   "David Strathairn",
+   "George Clooney",
+   "Patricia Clarkson"
+  ],
   "genres": [
    "Drama"
   ],
@@ -4716,6 +5863,11 @@
   "englishTitle": "Mallrats",
   "year": 1995,
   "director": "Kevin Smith",
+  "actors": [
+   "Shannen Doherty",
+   "Jeremy London",
+   "Jason Lee"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -4735,6 +5887,11 @@
   "englishTitle": "DodgeBall: A True Underdog Story",
   "year": 2004,
   "director": "Rawson Marshall Thurber",
+  "actors": [
+   "Ben Stiller",
+   "Christine Taylor",
+   "Vince Vaughn"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -4754,6 +5911,11 @@
   "englishTitle": "Brüno",
   "year": 2009,
   "director": "Larry Charles",
+  "actors": [
+   "Sacha Baron Cohen",
+   "Gustaf Hammarsten",
+   "Clifford Bañagale"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -4773,6 +5935,11 @@
   "englishTitle": "Babel",
   "year": 2006,
   "director": "Alejandro G. Iñárritu",
+  "actors": [
+   "Brad Pitt",
+   "Cate Blanchett",
+   "Gael García Bernal"
+  ],
   "genres": [
    "Drama"
   ],
@@ -4792,6 +5959,11 @@
   "englishTitle": "The Bench",
   "year": 2000,
   "director": "Per Fly",
+  "actors": [
+   "Jesper Christensen",
+   "Marius Sonne Janischefska",
+   "Stine Holm Joensen"
+  ],
   "genres": [
    "Drama"
   ],
@@ -4811,6 +5983,11 @@
   "englishTitle": "The Towering Inferno",
   "year": 1974,
   "director": "John Guillermin",
+  "actors": [
+   "Paul Newman",
+   "Steve McQueen",
+   "William Holden"
+  ],
   "genres": [
    "Action",
    "Drama"
@@ -4831,6 +6008,11 @@
   "englishTitle": "Wimbledon",
   "year": 2004,
   "director": "Richard Loncraine",
+  "actors": [
+   "Kirsten Dunst",
+   "Paul Bettany",
+   "Jon Favreau"
+  ],
   "genres": [
    "Komedie",
    "Romantik"
@@ -4851,6 +6033,11 @@
   "englishTitle": "The Aviator",
   "year": 2004,
   "director": "Martin Scorsese",
+  "actors": [
+   "Leonardo DiCaprio",
+   "Cate Blanchett",
+   "Kate Beckinsale"
+  ],
   "genres": [
    "Drama"
   ],
@@ -4870,6 +6057,11 @@
   "englishTitle": "Alexander",
   "year": 2004,
   "director": "Oliver Stone",
+  "actors": [
+   "Colin Farrell",
+   "Anthony Hopkins",
+   "Rosario Dawson"
+  ],
   "genres": [
    "Drama",
    "Eventyr"
@@ -4890,6 +6082,11 @@
   "englishTitle": "Mona Lisa Smile",
   "year": 2003,
   "director": "Mike Newell",
+  "actors": [
+   "Julia Roberts",
+   "Kirsten Dunst",
+   "Julia Stiles"
+  ],
   "genres": [
    "Drama"
   ],
@@ -4909,6 +6106,11 @@
   "englishTitle": "Stranger Than Fiction",
   "year": 2006,
   "director": "Marc Forster",
+  "actors": [
+   "Will Ferrell",
+   "Emma Thompson",
+   "Dustin Hoffman"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -4929,6 +6131,11 @@
   "englishTitle": "Yes Man",
   "year": 2008,
   "director": "Peyton Reed",
+  "actors": [
+   "Jim Carrey",
+   "Zooey Deschanel",
+   "Bradley Cooper"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -4948,6 +6155,11 @@
   "englishTitle": "Road Trip",
   "year": 2000,
   "director": "Todd Phillips",
+  "actors": [
+   "Breckin Meyer",
+   "Seann William Scott",
+   "Amy Smart"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -4967,6 +6179,11 @@
   "englishTitle": "Busters verden",
   "year": 1984,
   "director": "Bille August",
+  "actors": [
+   "Mads Bugge Andersen",
+   "Katarina Stenbeck",
+   "Peter Schrøder"
+  ],
   "genres": [
    "Familie",
    "Drama"
@@ -4987,6 +6204,11 @@
   "englishTitle": "Girl, Interrupted",
   "year": 1999,
   "director": "James Mangold",
+  "actors": [
+   "Winona Ryder",
+   "Angelina Jolie",
+   "Clea DuVall"
+  ],
   "genres": [
    "Drama"
   ],
@@ -5006,6 +6228,11 @@
   "englishTitle": "Dude, Where's My Car?",
   "year": 2000,
   "director": "Danny Leiner",
+  "actors": [
+   "Ashton Kutcher",
+   "Seann William Scott",
+   "Jennifer Garner"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -5025,6 +6252,11 @@
   "englishTitle": "Bringing Up Baby",
   "year": 1938,
   "director": "Howard Hawks",
+  "actors": [
+   "Katharine Hepburn",
+   "Cary Grant",
+   "Charles Ruggles"
+  ],
   "genres": [
    "Komedie",
    "Romantik"
@@ -5045,6 +6277,11 @@
   "englishTitle": "Cat on a Hot Tin Roof",
   "year": 1958,
   "director": "Richard Brooks",
+  "actors": [
+   "Elizabeth Taylor",
+   "Paul Newman",
+   "Burl Ives"
+  ],
   "genres": [
    "Drama"
   ],
@@ -5064,6 +6301,11 @@
   "englishTitle": "Finding Nemo",
   "year": 2003,
   "director": "Andrew Stanton, Lee Unkrich",
+  "actors": [
+   "Albert Brooks",
+   "Ellen DeGeneres",
+   "Alexander Gould"
+  ],
   "genres": [
    "Animation",
    "Familie"
@@ -5084,6 +6326,11 @@
   "englishTitle": "Kundskabens træ",
   "year": 1981,
   "director": "Nils Malmros",
+  "actors": [
+   "Eva Gram Schjoldager",
+   "Jan Johansen",
+   "Line Arlien-Søborg"
+  ],
   "genres": [
    "Drama"
   ],
@@ -5103,6 +6350,11 @@
   "englishTitle": "Only Yesterday",
   "year": 1991,
   "director": "Isao Takahata",
+  "actors": [
+   "Miki Imai",
+   "Toshiro Yanagiba",
+   "Yoko Honna"
+  ],
   "genres": [
    "Animation",
    "Drama"
@@ -5123,6 +6375,11 @@
   "englishTitle": "Forrest Gump",
   "year": 1994,
   "director": "Robert Zemeckis",
+  "actors": [
+   "Tom Hanks",
+   "Robin Wright",
+   "Gary Sinise"
+  ],
   "genres": [
    "Drama",
    "Romantik"
@@ -5143,6 +6400,11 @@
   "englishTitle": "Schindler's List",
   "year": 1993,
   "director": "Steven Spielberg",
+  "actors": [
+   "Liam Neeson",
+   "Ralph Fiennes",
+   "Ben Kingsley"
+  ],
   "genres": [
    "Drama",
    "Krig"
@@ -5163,6 +6425,11 @@
   "englishTitle": "Chicago",
   "year": 2002,
   "director": "Rob Marshall",
+  "actors": [
+   "Renée Zellweger",
+   "Catherine Zeta-Jones",
+   "Richard Gere"
+  ],
   "genres": [
    "Musical",
    "Krimi"
@@ -5183,6 +6450,11 @@
   "englishTitle": "What's Love Got to Do with It",
   "year": 1993,
   "director": "Brian Gibson",
+  "actors": [
+   "Angela Bassett",
+   "Laurence Fishburne",
+   "RaéVen Kelly"
+  ],
   "genres": [
    "Drama",
    "Musical"
@@ -5203,6 +6475,11 @@
   "englishTitle": "Dig og mig",
   "year": 2008,
   "director": "Christian E. Christiansen",
+  "actors": [
+   "Laura Christensen",
+   "Neel Rønholt",
+   "Julie R. Ølgaard"
+  ],
   "genres": [
    "Drama",
    "Familie"
@@ -5223,6 +6500,11 @@
   "englishTitle": "Kung Pow: Enter the Fist",
   "year": 2002,
   "director": "Steve Oedekerk",
+  "actors": [
+   "Steve Oedekerk",
+   "Fei Lung",
+   "Leo Lee"
+  ],
   "genres": [
    "Komedie",
    "Action"
@@ -5243,6 +6525,11 @@
   "englishTitle": "The Breakfast Club",
   "year": 1985,
   "director": "John Hughes",
+  "actors": [
+   "Emilio Estevez",
+   "Judd Nelson",
+   "Molly Ringwald"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -5263,6 +6550,11 @@
   "englishTitle": "Atonement",
   "year": 2007,
   "director": "Joe Wright",
+  "actors": [
+   "Keira Knightley",
+   "James McAvoy",
+   "Brenda Blethyn"
+  ],
   "genres": [
    "Drama",
    "Romantik"
@@ -5283,6 +6575,11 @@
   "englishTitle": "Ponyo",
   "year": 2008,
   "director": "Hayao Miyazaki",
+  "actors": [
+   "Tomoko Yamaguchi",
+   "Kazushige Nagashima",
+   "Yûki Amami"
+  ],
   "genres": [
    "Animation",
    "Familie"
@@ -5303,6 +6600,11 @@
   "englishTitle": "Princess Mononoke",
   "year": 1997,
   "director": "Hayao Miyazaki",
+  "actors": [
+   "Yôji Matsuda",
+   "Yuriko Ishida",
+   "Yûko Tanaka"
+  ],
   "genres": [
    "Animation",
    "Fantasy"
@@ -5323,6 +6625,11 @@
   "englishTitle": "My Neighbor Totoro",
   "year": 1988,
   "director": "Hayao Miyazaki",
+  "actors": [
+   "Hitoshi Takagi",
+   "Noriko Hidaka",
+   "Chika Sakamoto"
+  ],
   "genres": [
    "Animation",
    "Familie"
@@ -5343,6 +6650,11 @@
   "englishTitle": "Shaun of the Dead",
   "year": 2004,
   "director": "Edgar Wright",
+  "actors": [
+   "Simon Pegg",
+   "Nick Frost",
+   "Kate Ashfield"
+  ],
   "genres": [
    "Komedie",
    "Gys"
@@ -5363,6 +6675,11 @@
   "englishTitle": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
   "year": 1991,
   "director": "Michael Pressman",
+  "actors": [
+   "Paige Turco",
+   "David Warner",
+   "Michelan Sisti"
+  ],
   "genres": [
    "Action",
    "Familie"
@@ -5383,6 +6700,11 @@
   "englishTitle": "Dick Tracy",
   "year": 1990,
   "director": "Warren Beatty",
+  "actors": [
+   "Warren Beatty",
+   "Madonna",
+   "Al Pacino"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -5403,6 +6725,11 @@
   "englishTitle": "Gangs of New York",
   "year": 2002,
   "director": "Martin Scorsese",
+  "actors": [
+   "Leonardo DiCaprio",
+   "Cameron Diaz",
+   "Daniel Day-Lewis"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -5423,6 +6750,11 @@
   "englishTitle": "The Simpsons Movie",
   "year": 2007,
   "director": "David Silverman",
+  "actors": [
+   "Dan Castellaneta",
+   "Julie Kavner",
+   "Nancy Cartwright"
+  ],
   "genres": [
    "Animation",
    "Komedie"
@@ -5443,6 +6775,11 @@
   "englishTitle": "Charlie Butterfly",
   "year": 2002,
   "director": "Dariusz Steiness",
+  "actors": [
+   "Baard Owe",
+   "Allan Vegenfeldt",
+   "Vigga Bro"
+  ],
   "genres": [
    "Drama"
   ],
@@ -5462,6 +6799,11 @@
   "englishTitle": "Pom Poko",
   "year": 1994,
   "director": "Isao Takahata",
+  "actors": [
+   "Shinchô Kokontei",
+   "Makoto Nonomura",
+   "Yuriko Ishida"
+  ],
   "genres": [
    "Animation",
    "Familie"
@@ -5482,6 +6824,11 @@
   "englishTitle": "X-Men Origins: Wolverine",
   "year": 2009,
   "director": "Gavin Hood",
+  "actors": [
+   "Hugh Jackman",
+   "Liev Schreiber",
+   "Ryan Reynolds"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -5502,6 +6849,11 @@
   "englishTitle": "Monsters, Inc.",
   "year": 2001,
   "director": "Pete Docter, David Silverman, Lee Unkrich",
+  "actors": [
+   "Billy Crystal",
+   "John Goodman",
+   "Mary Gibbs"
+  ],
   "genres": [
    "Animation",
    "Familie"
@@ -5522,6 +6874,11 @@
   "englishTitle": "Alone in the Dark",
   "year": 2005,
   "director": "Uwe Boll",
+  "actors": [
+   "Christian Slater",
+   "Tara Reid",
+   "Stephen Dorff"
+  ],
   "genres": [
    "Action",
    "Gys"
@@ -5542,6 +6899,11 @@
   "englishTitle": "March of the Penguins",
   "year": 2005,
   "director": "Luc Jacquet",
+  "actors": [
+   "Romane Bohringer",
+   "Charles Berling",
+   "Jules Sitruk"
+  ],
   "genres": [
    "Dokumentar"
   ],
@@ -5561,6 +6923,11 @@
   "englishTitle": "Despicable Me",
   "year": 2010,
   "director": "Pierre Coffin, Chris Renaud",
+  "actors": [
+   "Steve Carell",
+   "Jason Segel",
+   "Russell Brand"
+  ],
   "genres": [
    "Animation",
    "Familie"
@@ -5581,6 +6948,11 @@
   "englishTitle": "Despicable Me 2",
   "year": 2013,
   "director": "Pierre Coffin, Chris Renaud",
+  "actors": [
+   "Steve Carell",
+   "Kristen Wiig",
+   "Benjamin Bratt"
+  ],
   "genres": [
    "Animation",
    "Familie"
@@ -5601,6 +6973,11 @@
   "englishTitle": "Gremlins",
   "year": 1984,
   "director": "Joe Dante",
+  "actors": [
+   "Zach Galligan",
+   "Phoebe Cates",
+   "Hoyt Axton"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -5621,6 +6998,11 @@
   "englishTitle": "Gremlins 2: The New Batch",
   "year": 1990,
   "director": "Joe Dante",
+  "actors": [
+   "Zach Galligan",
+   "Phoebe Cates",
+   "Howie Mandel"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -5641,6 +7023,11 @@
   "englishTitle": "Grease",
   "year": 1978,
   "director": "Randal Kleiser",
+  "actors": [
+   "John Travolta",
+   "Olivia Newton-John",
+   "Stockard Channing"
+  ],
   "genres": [
    "Musical",
    "Romantik"
@@ -5661,6 +7048,11 @@
   "englishTitle": "Phantasm",
   "year": 1979,
   "director": "Don Coscarelli",
+  "actors": [
+   "A. Michael Baldwin",
+   "Bill Thornbury",
+   "Reggie Bannister"
+  ],
   "genres": [
    "Gys"
   ],
@@ -5680,6 +7072,11 @@
   "englishTitle": "Star Trek: Generations",
   "year": 1994,
   "director": "David Carson",
+  "actors": [
+   "Patrick Stewart",
+   "William Shatner",
+   "Malcolm McDowell"
+  ],
   "genres": [
    "Sci-fi",
    "Eventyr"
@@ -5700,6 +7097,11 @@
   "englishTitle": "Inseminoid",
   "year": 1981,
   "director": "Norman J. Warren",
+  "actors": [
+   "Robin Clarke",
+   "Jennifer Ashley",
+   "Stephanie Beacham"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -5720,6 +7122,11 @@
   "englishTitle": "Child's Play 3",
   "year": 1991,
   "director": "Jack Bender",
+  "actors": [
+   "Justin Whalin",
+   "Perrey Reeves",
+   "Jeremy Sylvers"
+  ],
   "genres": [
    "Gys"
   ],
@@ -5739,6 +7146,11 @@
   "englishTitle": "Xtro",
   "year": 1982,
   "director": "Harry Bromley Davenport",
+  "actors": [
+   "Philip Sayer",
+   "Bernice Stegers",
+   "Danny Brainin"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -5759,6 +7171,11 @@
   "englishTitle": "Critters 2",
   "year": 1988,
   "director": "Mick Garris",
+  "actors": [
+   "Scott Grimes",
+   "Liane Curtis",
+   "Terrence Mann"
+  ],
   "genres": [
    "Gys",
    "Komedie",
@@ -5780,6 +7197,11 @@
   "englishTitle": "Captain America",
   "year": 1990,
   "director": "Albert Pyun",
+  "actors": [
+   "Matt Salinger",
+   "Ronny Cox",
+   "Ned Beatty"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -5800,6 +7222,12 @@
   "englishTitle": "Demonic Toys",
   "year": 1992,
   "director": "Peter Manoogian",
+  "actors": [
+   "Tracy Scoggins",
+   "Bentley Mitchum",
+   "Daniel Cerny",
+   "Michael Russo"
+  ],
   "genres": [
    "Gys"
   ],
@@ -5819,6 +7247,11 @@
   "englishTitle": "Ghoulies",
   "year": 1984,
   "director": "Luca Bercovici",
+  "actors": [
+   "Peter Liapis",
+   "Lisa Pelikan",
+   "Michael Des Barres"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -5839,6 +7272,11 @@
   "englishTitle": "C.H.U.D.",
   "year": 1984,
   "director": "Douglas Cheek",
+  "actors": [
+   "John Heard",
+   "Daniel Stern",
+   "Christopher Curry"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -5859,6 +7297,11 @@
   "englishTitle": "The Karate Kid Part III",
   "year": 1989,
   "director": "John G. Avildsen",
+  "actors": [
+   "Ralph Macchio",
+   "Pat Morita",
+   "Robyn Lively"
+  ],
   "genres": [
    "Action",
    "Drama"
@@ -5879,6 +7322,11 @@
   "englishTitle": "Indiana Jones and the Last Crusade",
   "year": 1989,
   "director": "Steven Spielberg",
+  "actors": [
+   "Harrison Ford",
+   "Sean Connery",
+   "Alison Doody"
+  ],
   "genres": [
    "Eventyr",
    "Action"
@@ -5899,6 +7347,11 @@
   "englishTitle": "Street Fighter",
   "year": 1994,
   "director": "Steven E. de Souza",
+  "actors": [
+   "Jean-Claude Van Damme",
+   "Raul Julia",
+   "Ming-Na Wen"
+  ],
   "genres": [
    "Action"
   ],
@@ -5918,6 +7371,11 @@
   "englishTitle": "Nightbreed",
   "year": 1990,
   "director": "Clive Barker",
+  "actors": [
+   "Craig Sheffer",
+   "David Cronenberg",
+   "Anne Bobby"
+  ],
   "genres": [
    "Gys",
    "Fantasy"
@@ -5938,6 +7396,11 @@
   "englishTitle": "Hard Target",
   "year": 1993,
   "director": "John Woo",
+  "actors": [
+   "Jean-Claude Van Damme",
+   "Lance Henriksen",
+   "Yancy Butler"
+  ],
   "genres": [
    "Action"
   ],
@@ -5957,6 +7420,11 @@
   "englishTitle": "Stand by Me",
   "year": 1986,
   "director": "Rob Reiner",
+  "actors": [
+   "Wil Wheaton",
+   "River Phoenix",
+   "Corey Feldman"
+  ],
   "genres": [
    "Drama",
    "Eventyr"
@@ -5977,6 +7445,11 @@
   "englishTitle": "Megaforce",
   "year": 1982,
   "director": "Hal Needham",
+  "actors": [
+   "Barry Bostwick",
+   "Michael Beck",
+   "Persis Khambatta"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -5997,6 +7470,11 @@
   "englishTitle": "Halloween III: Season of the Witch",
   "year": 1982,
   "director": "Tommy Lee Wallace",
+  "actors": [
+   "Tom Atkins",
+   "Stacey Nelkin",
+   "Dan O&apos;Herlihy"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6016,6 +7494,11 @@
   "englishTitle": "National Lampoon's Vacation",
   "year": 1983,
   "director": "Harold Ramis",
+  "actors": [
+   "Chevy Chase",
+   "Beverly D&apos;Angelo",
+   "Imogene Coca"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -6035,6 +7518,11 @@
   "englishTitle": "Fight Club",
   "year": 1999,
   "director": "David Fincher",
+  "actors": [
+   "Brad Pitt",
+   "Edward Norton",
+   "Meat Loaf"
+  ],
   "genres": [
    "Drama",
    "Thriller"
@@ -6055,6 +7543,11 @@
   "englishTitle": "The Exorcist III",
   "year": 1990,
   "director": "William Peter Blatty",
+  "actors": [
+   "George C. Scott",
+   "Ed Flanders",
+   "Brad Dourif"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6074,6 +7567,11 @@
   "englishTitle": "Christine",
   "year": 1983,
   "director": "John Carpenter",
+  "actors": [
+   "Keith Gordon",
+   "John Stockwell",
+   "Alexandra Paul"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6093,6 +7591,11 @@
   "englishTitle": "The Stuff",
   "year": 1985,
   "director": "Larry Cohen",
+  "actors": [
+   "Michael Moriarty",
+   "Andrea Marcovicci",
+   "Garrett Morris"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -6113,6 +7616,11 @@
   "englishTitle": "Ticks",
   "year": 1993,
   "director": "Tony Randel",
+  "actors": [
+   "Rosalind Allen",
+   "Ami Dolenz",
+   "Seth Green"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6132,6 +7640,11 @@
   "englishTitle": "The Monster Club",
   "year": 1981,
   "director": "Roy Ward Baker",
+  "actors": [
+   "Vincent Price",
+   "John Carradine",
+   "Anthony Steel"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -6152,6 +7665,11 @@
   "englishTitle": "Critters",
   "year": 1986,
   "director": "Stephen Herek",
+  "actors": [
+   "Dee Wallace",
+   "M. Emmet Walsh",
+   "Billy Green Bush"
+  ],
   "genres": [
    "Gys",
    "Komedie",
@@ -6173,6 +7691,11 @@
   "englishTitle": "The Substitute",
   "year": 1996,
   "director": "Robert Mandel",
+  "actors": [
+   "Tom Berenger",
+   "Raymond Cruz",
+   "William Forsythe"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -6193,6 +7716,11 @@
   "englishTitle": "Beowulf",
   "year": 1999,
   "director": "Graham Baker",
+  "actors": [
+   "Christopher Lambert",
+   "Rhona Mitra",
+   "Oliver Cotton"
+  ],
   "genres": [
    "Action",
    "Fantasy",
@@ -6214,6 +7742,11 @@
   "englishTitle": "Beowulf",
   "year": 2007,
   "director": "Robert Zemeckis",
+  "actors": [
+   "Ray Winstone",
+   "Crispin Glover",
+   "Angelina Jolie"
+  ],
   "genres": [
    "Animation",
    "Fantasy",
@@ -6235,6 +7768,11 @@
   "englishTitle": "Night of the Living Dead",
   "year": 1968,
   "director": "George A. Romero",
+  "actors": [
+   "Duane Jones",
+   "Judith O&apos;Dea",
+   "Karl Hardman"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6254,6 +7792,11 @@
   "englishTitle": "Cat People",
   "year": 1982,
   "director": "Paul Schrader",
+  "actors": [
+   "Nastassja Kinski",
+   "Malcolm McDowell",
+   "John Heard"
+  ],
   "genres": [
    "Gys",
    "Fantasy"
@@ -6274,6 +7817,11 @@
   "englishTitle": "Dracula",
   "year": 1931,
   "director": "Tod Browning, Karl Freund",
+  "actors": [
+   "Bela Lugosi",
+   "Helen Chandler",
+   "David Manners"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6293,6 +7841,12 @@
   "englishTitle": "The Uninvited",
   "year": 1987,
   "director": "Greydon Clark",
+  "actors": [
+   "George Kennedy",
+   "Alex Cord",
+   "Clu Gulager",
+   "Toni Hudson"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6312,6 +7866,11 @@
   "englishTitle": "Ransom",
   "year": 1996,
   "director": "Ron Howard",
+  "actors": [
+   "Mel Gibson",
+   "Gary Sinise",
+   "Rene Russo"
+  ],
   "genres": [
    "Thriller",
    "Krimi"
@@ -6332,6 +7891,11 @@
   "englishTitle": "The Hole",
   "year": 2001,
   "director": "Nick Hamm",
+  "actors": [
+   "Thora Birch",
+   "Desmond Harrington",
+   "Daniel Brocklebank"
+  ],
   "genres": [
    "Thriller",
    "Gys"
@@ -6352,6 +7916,11 @@
   "englishTitle": "Spy Game",
   "year": 2001,
   "director": "Tony Scott",
+  "actors": [
+   "Robert Redford",
+   "Brad Pitt",
+   "Catherine McCormack"
+  ],
   "genres": [
    "Thriller",
    "Action"
@@ -6372,6 +7941,11 @@
   "englishTitle": "Switchback",
   "year": 1997,
   "director": "Jeb Stuart",
+  "actors": [
+   "Danny Glover",
+   "Dennis Quaid",
+   "Claudia Stedelin"
+  ],
   "genres": [
    "Thriller",
    "Krimi"
@@ -6392,6 +7966,11 @@
   "englishTitle": "Harry and the Hendersons",
   "year": 1987,
   "director": "William Dear",
+  "actors": [
+   "John Lithgow",
+   "Melinda Dillon",
+   "Margaret Langrick"
+  ],
   "genres": [
    "Komedie",
    "Familie"
@@ -6412,6 +7991,11 @@
   "englishTitle": "Trees Lounge",
   "year": 1996,
   "director": "Steve Buscemi",
+  "actors": [
+   "Steve Buscemi",
+   "Carol Kane",
+   "Mark Boone Junior"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -6432,6 +8016,11 @@
   "englishTitle": "The Cycle",
   "year": 2026,
   "director": "Jordan Downey",
+  "actors": [
+   "Deborah Ann Woll",
+   "Jeffrey Donovan",
+   "Gretchen Corbett"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6451,6 +8040,11 @@
   "englishTitle": "Demolition Man",
   "year": 1993,
   "director": "Marco Brambilla",
+  "actors": [
+   "Sylvester Stallone",
+   "Wesley Snipes",
+   "Sandra Bullock"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -6471,6 +8065,11 @@
   "englishTitle": "Escape Plan",
   "year": 2013,
   "director": "Mikael Håfström",
+  "actors": [
+   "Sylvester Stallone",
+   "Arnold Schwarzenegger",
+   "50 Cent"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -6491,6 +8090,11 @@
   "englishTitle": "A Simple Plan",
   "year": 1999,
   "director": "Sam Raimi",
+  "actors": [
+   "Bill Paxton",
+   "Billy Bob Thornton",
+   "Bridget Fonda"
+  ],
   "genres": [
    "Krimi",
    "Thriller",
@@ -6512,6 +8116,11 @@
   "englishTitle": "Hardware",
   "year": 1990,
   "director": "Richard Stanley",
+  "actors": [
+   "Dylan McDermott",
+   "Stacey Travis",
+   "John Lynch"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -6532,6 +8141,11 @@
   "englishTitle": "V/H/S/2",
   "year": 2013,
   "director": "Simon Barrett, Jason Eisener, Gareth Evans",
+  "actors": [
+   "Lawrence Michael Levine",
+   "Kelsy Abbott",
+   "Adam Wingard"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6551,6 +8165,11 @@
   "englishTitle": "Pick Me Up",
   "year": 2006,
   "director": "Larry Cohen",
+  "actors": [
+   "Fairuza Balk",
+   "Michael Moriarty",
+   "Warren Kole"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6570,6 +8189,11 @@
   "englishTitle": "Before Sunrise",
   "year": 1995,
   "director": "Richard Linklater",
+  "actors": [
+   "Ethan Hawke",
+   "Julie Delpy",
+   "Andrea Eckert"
+  ],
   "genres": [
    "Romantik",
    "Drama"
@@ -6590,6 +8214,11 @@
   "englishTitle": "Before Sunset",
   "year": 2004,
   "director": "Richard Linklater",
+  "actors": [
+   "Ethan Hawke",
+   "Julie Delpy",
+   "Vernon Dobtcheff"
+  ],
   "genres": [
    "Romantik",
    "Drama"
@@ -6610,6 +8239,11 @@
   "englishTitle": "Das Experiment",
   "year": 2001,
   "director": "Oliver Hirschbiegel",
+  "actors": [
+   "Moritz Bleibtreu",
+   "Christian Berkel",
+   "Oliver Stokowski"
+  ],
   "genres": [
    "Thriller",
    "Drama"
@@ -6630,6 +8264,11 @@
   "englishTitle": "Corpse Bride",
   "year": 2005,
   "director": "Tim Burton, Mike Johnson",
+  "actors": [
+   "Johnny Depp",
+   "Helena Bonham Carter",
+   "Emily Watson"
+  ],
   "genres": [
    "Animation",
    "Fantasy"
@@ -6650,6 +8289,11 @@
   "englishTitle": "Death and the Maiden",
   "year": 1994,
   "director": "Roman Polanski",
+  "actors": [
+   "Sigourney Weaver",
+   "Ben Kingsley",
+   "Stuart Wilson"
+  ],
   "genres": [
    "Drama",
    "Thriller"
@@ -6670,6 +8314,11 @@
   "englishTitle": "QT8: The First Eight",
   "year": 2019,
   "director": "Tara Wood",
+  "actors": [
+   "Zoë Bell",
+   "Louis Black",
+   "Bruce Dern"
+  ],
   "genres": [
    "Dokumentar"
   ],
@@ -6689,6 +8338,11 @@
   "englishTitle": "In the Mouth of Madness",
   "year": 1995,
   "director": "John Carpenter",
+  "actors": [
+   "Sam Neill",
+   "Jürgen Prochnow",
+   "Julie Carmen"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6708,6 +8362,12 @@
   "englishTitle": "Halloween: 25 Years of Terror",
   "year": 2006,
   "director": "Stefan Hutchinson",
+  "actors": [
+   "P.J. Soles",
+   "Irwin Yablans",
+   "Moustapha Akkad",
+   "John Carpenter"
+  ],
   "genres": [
    "Dokumentar",
    "Gys"
@@ -6728,6 +8388,11 @@
   "englishTitle": "Cigarette Burns",
   "year": 2005,
   "director": "John Carpenter",
+  "actors": [
+   "Norman Reedus",
+   "Colin Foo",
+   "Udo Kier"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6747,6 +8412,11 @@
   "englishTitle": "V for Vendetta",
   "year": 2006,
   "director": "James McTeigue",
+  "actors": [
+   "Hugo Weaving",
+   "Natalie Portman",
+   "Rupert Graves"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -6767,6 +8437,11 @@
   "englishTitle": "Source Code",
   "year": 2011,
   "director": "Duncan Jones",
+  "actors": [
+   "Jake Gyllenhaal",
+   "Michelle Monaghan",
+   "Vera Farmiga"
+  ],
   "genres": [
    "Sci-fi",
    "Thriller"
@@ -6787,6 +8462,11 @@
   "englishTitle": "Dark City",
   "year": 1998,
   "director": "Alex Proyas",
+  "actors": [
+   "Rufus Sewell",
+   "Kiefer Sutherland",
+   "Jennifer Connelly"
+  ],
   "genres": [
    "Sci-fi",
    "Mysterie"
@@ -6807,6 +8487,11 @@
   "englishTitle": "Innerspace",
   "year": 1987,
   "director": "Joe Dante",
+  "actors": [
+   "Dennis Quaid",
+   "Martin Short",
+   "Meg Ryan"
+  ],
   "genres": [
    "Komedie",
    "Sci-fi",
@@ -6828,6 +8513,11 @@
   "englishTitle": "...And Justice for All",
   "year": 1979,
   "director": "Norman Jewison",
+  "actors": [
+   "Al Pacino",
+   "Jack Warden",
+   "John Forsythe"
+  ],
   "genres": [
    "Drama",
    "Krimi"
@@ -6848,6 +8538,11 @@
   "englishTitle": "The Fog",
   "year": 1980,
   "director": "John Carpenter",
+  "actors": [
+   "Adrienne Barbeau",
+   "Jamie Lee Curtis",
+   "Janet Leigh"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6867,6 +8562,11 @@
   "englishTitle": "Shivers",
   "year": 1975,
   "director": "David Cronenberg",
+  "actors": [
+   "Paul Hampton",
+   "Joe Silver",
+   "Lynn Lowry"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -6887,6 +8587,11 @@
   "englishTitle": "Spider",
   "year": 2002,
   "director": "David Cronenberg",
+  "actors": [
+   "Ralph Fiennes",
+   "Miranda Richardson",
+   "Gabriel Byrne"
+  ],
   "genres": [
    "Drama",
    "Thriller"
@@ -6907,6 +8612,11 @@
   "englishTitle": "The Fountain",
   "year": 2006,
   "director": "Darren Aronofsky",
+  "actors": [
+   "Hugh Jackman",
+   "Rachel Weisz",
+   "Sean Patrick Thomas"
+  ],
   "genres": [
    "Drama",
    "Sci-fi"
@@ -6927,6 +8637,11 @@
   "englishTitle": "The Evil Dead",
   "year": 1983,
   "director": "Sam Raimi",
+  "actors": [
+   "Bruce Campbell",
+   "Ellen Sandweiss",
+   "Richard DeManincor"
+  ],
   "genres": [
    "Gys"
   ],
@@ -6946,6 +8661,11 @@
   "englishTitle": "Quantum of Solace",
   "year": 2008,
   "director": "Marc Forster",
+  "actors": [
+   "Daniel Craig",
+   "Olga Kurylenko",
+   "Mathieu Amalric"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -6966,6 +8686,11 @@
   "englishTitle": "Lock, Stock and Two Smoking Barrels",
   "year": 1998,
   "director": "Guy Ritchie",
+  "actors": [
+   "Jason Flemyng",
+   "Dexter Fletcher",
+   "Nick Moran"
+  ],
   "genres": [
    "Komedie",
    "Krimi"
@@ -6986,6 +8711,11 @@
   "englishTitle": "The Fugitive",
   "year": 1993,
   "director": "Andrew Davis",
+  "actors": [
+   "Harrison Ford",
+   "Tommy Lee Jones",
+   "Sela Ward"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -7006,6 +8736,11 @@
   "englishTitle": "Law Abiding Citizen",
   "year": 2009,
   "director": "F. Gary Gray",
+  "actors": [
+   "Gerard Butler",
+   "Jamie Foxx",
+   "Leslie Bibb"
+  ],
   "genres": [
    "Thriller",
    "Krimi"
@@ -7026,6 +8761,11 @@
   "englishTitle": "Frost/Nixon",
   "year": 2009,
   "director": "Ron Howard",
+  "actors": [
+   "Frank Langella",
+   "Michael Sheen",
+   "Kevin Bacon"
+  ],
   "genres": [
    "Drama"
   ],
@@ -7045,6 +8785,11 @@
   "englishTitle": "Sweeney Todd: The Demon Barber of Fleet Street",
   "year": 2007,
   "director": "Tim Burton",
+  "actors": [
+   "Johnny Depp",
+   "Helena Bonham Carter",
+   "Alan Rickman"
+  ],
   "genres": [
    "Musical",
    "Gys"
@@ -7065,6 +8810,11 @@
   "englishTitle": "Dark Shadows",
   "year": 2012,
   "director": "Tim Burton",
+  "actors": [
+   "Johnny Depp",
+   "Michelle Pfeiffer",
+   "Eva Green"
+  ],
   "genres": [
    "Komedie",
    "Fantasy"
@@ -7085,6 +8835,11 @@
   "englishTitle": "The Proposition",
   "year": 2006,
   "director": "John Hillcoat",
+  "actors": [
+   "Ray Winstone",
+   "Guy Pearce",
+   "Emily Watson"
+  ],
   "genres": [
    "Western",
    "Drama"
@@ -7105,6 +8860,11 @@
   "englishTitle": "This Is Spinal Tap",
   "year": 1984,
   "director": "Rob Reiner",
+  "actors": [
+   "Rob Reiner",
+   "Michael McKean",
+   "Christopher Guest"
+  ],
   "genres": [
    "Komedie",
    "Musical"
@@ -7125,6 +8885,11 @@
   "englishTitle": "Black Rain",
   "year": 1989,
   "director": "Ridley Scott",
+  "actors": [
+   "Michael Douglas",
+   "Andy Garcia",
+   "Ken Takakura"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -7145,6 +8910,11 @@
   "englishTitle": "The Name of the Rose",
   "year": 1986,
   "director": "Jean-Jacques Annaud",
+  "actors": [
+   "Sean Connery",
+   "Christian Slater",
+   "Helmut Qualtinger"
+  ],
   "genres": [
    "Krimi",
    "Mysterie"
@@ -7165,6 +8935,11 @@
   "englishTitle": "Sea of Love",
   "year": 1989,
   "director": "Harold Becker",
+  "actors": [
+   "Al Pacino",
+   "Ellen Barkin",
+   "John Goodman"
+  ],
   "genres": [
    "Thriller",
    "Krimi"
@@ -7185,6 +8960,11 @@
   "englishTitle": "Fortress",
   "year": 1993,
   "director": "Stuart Gordon",
+  "actors": [
+   "Christopher Lambert",
+   "Loryn Locklin",
+   "Kurtwood Smith"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -7205,6 +8985,11 @@
   "englishTitle": "Constantine",
   "year": 2005,
   "director": "Francis Lawrence",
+  "actors": [
+   "Keanu Reeves",
+   "Rachel Weisz",
+   "Djimon Hounsou"
+  ],
   "genres": [
    "Fantasy",
    "Gys"
@@ -7225,6 +9010,11 @@
   "englishTitle": "Monster House",
   "year": 2006,
   "director": "Gil Kenan",
+  "actors": [
+   "Mitchel Musso",
+   "Sam Lerner",
+   "Spencer Locke"
+  ],
   "genres": [
    "Animation",
    "Familie"
@@ -7245,6 +9035,11 @@
   "englishTitle": "In the Heat of the Night",
   "year": 1967,
   "director": "Norman Jewison",
+  "actors": [
+   "Sidney Poitier",
+   "Rod Steiger",
+   "Warren Oates"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -7265,6 +9060,11 @@
   "englishTitle": "Mad Max 2",
   "year": 1982,
   "director": "George Miller",
+  "actors": [
+   "Mel Gibson",
+   "Bruce Spence",
+   "Michael Preston"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -7285,6 +9085,11 @@
   "englishTitle": "The Addiction",
   "year": 1995,
   "director": "Abel Ferrara",
+  "actors": [
+   "Lili Taylor",
+   "Christopher Walken",
+   "Annabella Sciorra"
+  ],
   "genres": [
    "Gys",
    "Drama"
@@ -7305,6 +9110,11 @@
   "englishTitle": "Scarface",
   "year": 1983,
   "director": "Brian De Palma",
+  "actors": [
+   "Al Pacino",
+   "Michelle Pfeiffer",
+   "Steven Bauer"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -7325,6 +9135,11 @@
   "englishTitle": "The NeverEnding Story",
   "year": 1984,
   "director": "Wolfgang Petersen",
+  "actors": [
+   "Noah Hathaway",
+   "Barret Oliver",
+   "Tami Stronach"
+  ],
   "genres": [
    "Fantasy",
    "Eventyr",
@@ -7346,6 +9161,11 @@
   "englishTitle": "Dead Man",
   "year": 1996,
   "director": "Jim Jarmusch",
+  "actors": [
+   "Johnny Depp",
+   "Gary Farmer",
+   "Crispin Glover"
+  ],
   "genres": [
    "Western",
    "Drama"
@@ -7366,6 +9186,11 @@
   "englishTitle": "Spirited Away",
   "year": 2003,
   "director": "Hayao Miyazaki",
+  "actors": [
+   "Miyu Irino",
+   "Rumi Hiiragi",
+   "Mari Natsuki"
+  ],
   "genres": [
    "Animation",
    "Fantasy"
@@ -7386,6 +9211,11 @@
   "englishTitle": "The Machinist",
   "year": 2004,
   "director": "Brad Anderson",
+  "actors": [
+   "Christian Bale",
+   "Jennifer Jason Leigh",
+   "Aitana Sánchez-Gijón"
+  ],
   "genres": [
    "Thriller",
    "Drama"
@@ -7406,6 +9236,11 @@
   "englishTitle": "The Woodsman",
   "year": 2005,
   "director": "Nicole Kassell",
+  "actors": [
+   "Kevin Bacon",
+   "Kyra Sedgwick",
+   "Yasiin Bey"
+  ],
   "genres": [
    "Drama"
   ],
@@ -7425,6 +9260,11 @@
   "englishTitle": "Batman Begins",
   "year": 2005,
   "director": "Christopher Nolan",
+  "actors": [
+   "Christian Bale",
+   "Michael Caine",
+   "Ken Watanabe"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -7445,6 +9285,11 @@
   "englishTitle": "Carlito's Way",
   "year": 1993,
   "director": "Brian De Palma",
+  "actors": [
+   "Al Pacino",
+   "Sean Penn",
+   "Penelope Ann Miller"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -7465,6 +9310,11 @@
   "englishTitle": "Syriana",
   "year": 2005,
   "director": "Stephen Gaghan",
+  "actors": [
+   "George Clooney",
+   "Matt Damon",
+   "Amanda Peet"
+  ],
   "genres": [
    "Thriller",
    "Drama"
@@ -7485,6 +9335,11 @@
   "englishTitle": "Not Without My Daughter",
   "year": 1991,
   "director": "Brian Gilbert",
+  "actors": [
+   "Sally Field",
+   "Alfred Molina",
+   "Sheila Rosenthal"
+  ],
   "genres": [
    "Drama"
   ],
@@ -7504,6 +9359,11 @@
   "englishTitle": "Contagion",
   "year": 2011,
   "director": "Steven Soderbergh",
+  "actors": [
+   "Matt Damon",
+   "Kate Winslet",
+   "Jude Law"
+  ],
   "genres": [
    "Thriller",
    "Drama"
@@ -7524,6 +9384,11 @@
   "englishTitle": "Caligula",
   "year": 1980,
   "director": "Tinto Brass",
+  "actors": [
+   "Malcolm McDowell",
+   "Peter O&apos;Toole",
+   "Helen Mirren"
+  ],
   "genres": [
    "Drama"
   ],
@@ -7543,6 +9408,11 @@
   "englishTitle": "Gamer",
   "year": 2009,
   "director": "Mark Neveldine, Brian Taylor",
+  "actors": [
+   "Gerard Butler",
+   "Michael C. Hall",
+   "Ludacris"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -7563,6 +9433,11 @@
   "englishTitle": "The Time Traveler's Wife",
   "year": 2009,
   "director": "Robert Schwentke",
+  "actors": [
+   "Eric Bana",
+   "Rachel McAdams",
+   "Ron Livingston"
+  ],
   "genres": [
    "Romantik",
    "Drama"
@@ -7583,6 +9458,11 @@
   "englishTitle": "Ghost Ship",
   "year": 2002,
   "director": "Steve Beck",
+  "actors": [
+   "Julianna Margulies",
+   "Gabriel Byrne",
+   "Ron Eldard"
+  ],
   "genres": [
    "Gys"
   ],
@@ -7602,6 +9482,11 @@
   "englishTitle": "Young Adam",
   "year": 2003,
   "director": "David Mackenzie",
+  "actors": [
+   "Ewan McGregor",
+   "Tilda Swinton",
+   "Peter Mullan"
+  ],
   "genres": [
    "Drama"
   ],
@@ -7621,6 +9506,11 @@
   "englishTitle": "Centurion",
   "year": 2010,
   "director": "Neil Marshall",
+  "actors": [
+   "Michael Fassbender",
+   "Dominic West",
+   "Olga Kurylenko"
+  ],
   "genres": [
    "Action",
    "Krig"
@@ -7641,6 +9531,11 @@
   "englishTitle": "Short Circuit",
   "year": 1986,
   "director": "John Badham",
+  "actors": [
+   "Ally Sheedy",
+   "Steve Guttenberg",
+   "Fisher Stevens"
+  ],
   "genres": [
    "Komedie",
    "Sci-fi",
@@ -7662,6 +9557,11 @@
   "englishTitle": "Angels in America",
   "year": 2003,
   "director": "N/A",
+  "actors": [
+   "Al Pacino",
+   "Meryl Streep",
+   "Emma Thompson"
+  ],
   "genres": [
    "Drama"
   ],
@@ -7681,6 +9581,11 @@
   "englishTitle": "Crocodile Dundee",
   "year": 1986,
   "director": "Peter Faiman",
+  "actors": [
+   "Paul Hogan",
+   "Linda Kozlowski",
+   "John Meillon"
+  ],
   "genres": [
    "Komedie",
    "Eventyr"
@@ -7701,6 +9606,11 @@
   "englishTitle": "Crocodile Dundee II",
   "year": 1988,
   "director": "John Cornell",
+  "actors": [
+   "Paul Hogan",
+   "Linda Kozlowski",
+   "John Meillon"
+  ],
   "genres": [
    "Komedie",
    "Eventyr"
@@ -7721,6 +9631,11 @@
   "englishTitle": "48 Hrs.",
   "year": 1982,
   "director": "Walter Hill",
+  "actors": [
+   "Nick Nolte",
+   "Eddie Murphy",
+   "Annette O&apos;Toole"
+  ],
   "genres": [
    "Action",
    "Komedie"
@@ -7741,6 +9656,11 @@
   "englishTitle": "Ong-Bak: The Thai Warrior",
   "year": 2005,
   "director": "Prachya Pinkaew",
+  "actors": [
+   "Tony Jaa",
+   "Phetthai Vongkumlao",
+   "Pumwaree Yodkamol"
+  ],
   "genres": [
    "Action"
   ],
@@ -7760,6 +9680,11 @@
   "englishTitle": "Casino Royale",
   "year": 2006,
   "director": "Martin Campbell",
+  "actors": [
+   "Daniel Craig",
+   "Eva Green",
+   "Judi Dench"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -7780,6 +9705,11 @@
   "englishTitle": "Universal Soldier: Regeneration",
   "year": 2010,
   "director": "John Hyams",
+  "actors": [
+   "Dolph Lundgren",
+   "Jean-Claude Van Damme",
+   "Andrei Arlovski"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -7800,6 +9730,11 @@
   "englishTitle": "Kickboxer",
   "year": 1989,
   "director": "Mark DiSalle, David Worth",
+  "actors": [
+   "Jean-Claude Van Damme",
+   "Dennis Alexio",
+   "Dennis Chan"
+  ],
   "genres": [
    "Action"
   ],
@@ -7819,6 +9754,11 @@
   "englishTitle": "Showdown in Little Tokyo",
   "year": 1991,
   "director": "Mark L. Lester",
+  "actors": [
+   "Dolph Lundgren",
+   "Brandon Lee",
+   "Cary-Hiroyuki Tagawa"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -7839,6 +9779,11 @@
   "englishTitle": "No Retreat, No Surrender",
   "year": 1986,
   "director": "Corey Yuen",
+  "actors": [
+   "Kurt McKinney",
+   "Jean-Claude Van Damme",
+   "J.W. Fails"
+  ],
   "genres": [
    "Action"
   ],
@@ -7858,6 +9803,11 @@
   "englishTitle": "The Raid: Redemption",
   "year": 2012,
   "director": "Gareth Evans",
+  "actors": [
+   "Iko Uwais",
+   "Ananda George",
+   "Ray Sahetapy"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -7878,6 +9828,11 @@
   "englishTitle": "The Boondock Saints",
   "year": 2000,
   "director": "Troy Duffy",
+  "actors": [
+   "Willem Dafoe",
+   "Sean Patrick Flanery",
+   "Norman Reedus"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -7898,6 +9853,11 @@
   "englishTitle": "Money Train",
   "year": 1995,
   "director": "Joseph Ruben",
+  "actors": [
+   "Wesley Snipes",
+   "Woody Harrelson",
+   "Jennifer Lopez"
+  ],
   "genres": [
    "Action",
    "Komedie"
@@ -7918,6 +9878,11 @@
   "englishTitle": "Evil Dead II",
   "year": 1987,
   "director": "Sam Raimi",
+  "actors": [
+   "Bruce Campbell",
+   "Sarah Berry",
+   "Dan Hicks"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -7938,6 +9903,11 @@
   "englishTitle": "Intruder",
   "year": 1989,
   "director": "Scott Spiegel",
+  "actors": [
+   "Liz Kern",
+   "Renée Estevez",
+   "Dan Hicks"
+  ],
   "genres": [
    "Gys"
   ],
@@ -7957,6 +9927,11 @@
   "englishTitle": "Terminal Invasion",
   "year": 2002,
   "director": "Sean S. Cunningham",
+  "actors": [
+   "Bruce Campbell",
+   "Chase Masterson",
+   "C. David Johnson"
+  ],
   "genres": [
    "Sci-fi",
    "Gys"
@@ -7977,6 +9952,11 @@
   "englishTitle": "Grizzly Man",
   "year": 2005,
   "director": "Werner Herzog",
+  "actors": [
+   "Timothy Treadwell",
+   "Amie Huguenard",
+   "Werner Herzog"
+  ],
   "genres": [
    "Dokumentar"
   ],
@@ -7996,6 +9976,11 @@
   "englishTitle": "Spun",
   "year": 2003,
   "director": "Jonas Åkerlund",
+  "actors": [
+   "Jason Schwartzman",
+   "John Leguizamo",
+   "Patrick Fugit"
+  ],
   "genres": [
    "Komedie",
    "Krimi"
@@ -8016,6 +10001,11 @@
   "englishTitle": "Dark Blue",
   "year": 2003,
   "director": "Ron Shelton",
+  "actors": [
+   "Kurt Russell",
+   "Ving Rhames",
+   "Scott Speedman"
+  ],
   "genres": [
    "Krimi",
    "Thriller"
@@ -8036,6 +10026,11 @@
   "englishTitle": "Appaloosa",
   "year": 2008,
   "director": "Ed Harris",
+  "actors": [
+   "Ed Harris",
+   "Viggo Mortensen",
+   "Renée Zellweger"
+  ],
   "genres": [
    "Western"
   ],
@@ -8055,6 +10050,11 @@
   "englishTitle": "U.S. Marshals",
   "year": 1998,
   "director": "Stuart Baird",
+  "actors": [
+   "Tommy Lee Jones",
+   "Wesley Snipes",
+   "Robert Downey Jr."
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -8075,6 +10075,11 @@
   "englishTitle": "Reality Bites",
   "year": 1994,
   "director": "Ben Stiller",
+  "actors": [
+   "Winona Ryder",
+   "Ethan Hawke",
+   "Janeane Garofalo"
+  ],
   "genres": [
    "Komedie",
    "Romantik"
@@ -8095,6 +10100,11 @@
   "englishTitle": "Walk the Line",
   "year": 2005,
   "director": "James Mangold",
+  "actors": [
+   "Joaquin Phoenix",
+   "Reese Witherspoon",
+   "Ginnifer Goodwin"
+  ],
   "genres": [
    "Drama",
    "Musical"
@@ -8115,6 +10125,11 @@
   "englishTitle": "Star Wars: Episode III - Revenge of the Sith",
   "year": 2005,
   "director": "George Lucas",
+  "actors": [
+   "Hayden Christensen",
+   "Natalie Portman",
+   "Ewan McGregor"
+  ],
   "genres": [
    "Sci-fi",
    "Eventyr"
@@ -8135,6 +10150,11 @@
   "englishTitle": "A Nightmare on Elm Street",
   "year": 1984,
   "director": "Wes Craven",
+  "actors": [
+   "Heather Langenkamp",
+   "Johnny Depp",
+   "Robert Englund"
+  ],
   "genres": [
    "Gys"
   ],
@@ -8154,6 +10174,11 @@
   "englishTitle": "Ghosts of Cité Soleil",
   "year": 2006,
   "director": "Asger Leth, Milos Loncarevic",
+  "actors": [
+   "Winson '2Pac' Jean",
+   "Wyclef Jean",
+   "James 'Bily' Petit Frère"
+  ],
   "genres": [
    "Dokumentar"
   ],
@@ -8173,6 +10198,11 @@
   "englishTitle": "Murder on the Orient Express",
   "year": 1974,
   "director": "Sidney Lumet",
+  "actors": [
+   "Albert Finney",
+   "Lauren Bacall",
+   "Ingrid Bergman"
+  ],
   "genres": [
    "Krimi",
    "Mysterie"
@@ -8193,6 +10223,11 @@
   "englishTitle": "Meet the Parents",
   "year": 2000,
   "director": "Jay Roach",
+  "actors": [
+   "Ben Stiller",
+   "Robert De Niro",
+   "Teri Polo"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -8212,6 +10247,11 @@
   "englishTitle": "Collateral",
   "year": 2004,
   "director": "Michael Mann",
+  "actors": [
+   "Tom Cruise",
+   "Jamie Foxx",
+   "Jada Pinkett Smith"
+  ],
   "genres": [
    "Krimi",
    "Thriller"
@@ -8232,6 +10272,11 @@
   "englishTitle": "Garden State",
   "year": 2004,
   "director": "Zach Braff",
+  "actors": [
+   "Zach Braff",
+   "Peter Sarsgaard",
+   "Natalie Portman"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -8252,6 +10297,11 @@
   "englishTitle": "The Insider",
   "year": 1999,
   "director": "Michael Mann",
+  "actors": [
+   "Russell Crowe",
+   "Al Pacino",
+   "Christopher Plummer"
+  ],
   "genres": [
    "Drama",
    "Thriller"
@@ -8272,6 +10322,11 @@
   "englishTitle": "Knowing",
   "year": 2009,
   "director": "Alex Proyas",
+  "actors": [
+   "Nicolas Cage",
+   "Chandler Canterbury",
+   "Rose Byrne"
+  ],
   "genres": [
    "Sci-fi",
    "Thriller"
@@ -8292,6 +10347,11 @@
   "englishTitle": "Intacto",
   "year": 2001,
   "director": "Juan Carlos Fresnadillo",
+  "actors": [
+   "Max von Sydow",
+   "Eusebio Poncela",
+   "Leonardo Sbaraglia"
+  ],
   "genres": [
    "Thriller"
   ],
@@ -8311,6 +10371,11 @@
   "englishTitle": "16 Blocks",
   "year": 2006,
   "director": "Richard Donner",
+  "actors": [
+   "Bruce Willis",
+   "Yasiin Bey",
+   "David Morse"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -8331,6 +10396,11 @@
   "englishTitle": "Fracture",
   "year": 2007,
   "director": "Gregory Hoblit",
+  "actors": [
+   "Anthony Hopkins",
+   "Ryan Gosling",
+   "David Strathairn"
+  ],
   "genres": [
    "Krimi",
    "Thriller"
@@ -8351,6 +10421,11 @@
   "englishTitle": "Alpha Dog",
   "year": 2007,
   "director": "Nick Cassavetes",
+  "actors": [
+   "Emile Hirsch",
+   "Justin Timberlake",
+   "Anton Yelchin"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -8371,6 +10446,11 @@
   "englishTitle": "Ocean's Twelve",
   "year": 2004,
   "director": "Steven Soderbergh",
+  "actors": [
+   "George Clooney",
+   "Brad Pitt",
+   "Julia Roberts"
+  ],
   "genres": [
    "Krimi",
    "Komedie"
@@ -8391,6 +10471,11 @@
   "englishTitle": "The Bachelor",
   "year": 1999,
   "director": "Gary Sinyor",
+  "actors": [
+   "Chris O&apos;Donnell",
+   "Renée Zellweger",
+   "Artie Lange"
+  ],
   "genres": [
    "Komedie",
    "Romantik"
@@ -8411,6 +10496,11 @@
   "englishTitle": "Gandhi",
   "year": 1983,
   "director": "Richard Attenborough",
+  "actors": [
+   "Ben Kingsley",
+   "John Gielgud",
+   "Rohini Hattangadi"
+  ],
   "genres": [
    "Drama"
   ],
@@ -8430,6 +10520,11 @@
   "englishTitle": "The Crow",
   "year": 1994,
   "director": "Alex Proyas",
+  "actors": [
+   "Brandon Lee",
+   "Michael Wincott",
+   "Rochelle Davis"
+  ],
   "genres": [
    "Action",
    "Fantasy"
@@ -8450,6 +10545,11 @@
   "englishTitle": "Being John Malkovich",
   "year": 1999,
   "director": "Spike Jonze",
+  "actors": [
+   "John Cusack",
+   "Cameron Diaz",
+   "Catherine Keener"
+  ],
   "genres": [
    "Komedie",
    "Fantasy"
@@ -8470,6 +10570,11 @@
   "englishTitle": "The Box",
   "year": 2009,
   "director": "Richard Kelly",
+  "actors": [
+   "Cameron Diaz",
+   "James Marsden",
+   "Frank Langella"
+  ],
   "genres": [
    "Thriller",
    "Sci-fi"
@@ -8490,6 +10595,11 @@
   "englishTitle": "Crank",
   "year": 2006,
   "director": "Mark Neveldine, Brian Taylor",
+  "actors": [
+   "Jason Statham",
+   "Amy Smart",
+   "Carlos Sanz"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -8510,6 +10620,11 @@
   "englishTitle": "The Kennedys",
   "year": 2011,
   "director": "N/A",
+  "actors": [
+   "Greg Kinnear",
+   "Barry Pepper",
+   "Katie Holmes"
+  ],
   "genres": [
    "Drama"
   ],
@@ -8529,6 +10644,11 @@
   "englishTitle": "Fallen",
   "year": 1998,
   "director": "Gregory Hoblit",
+  "actors": [
+   "Denzel Washington",
+   "John Goodman",
+   "Donald Sutherland"
+  ],
   "genres": [
    "Krimi",
    "Gys"
@@ -8549,6 +10669,11 @@
   "englishTitle": "Patch Adams",
   "year": 1998,
   "director": "Tom Shadyac",
+  "actors": [
+   "Robin Williams",
+   "Daniel London",
+   "Monica Potter"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -8569,6 +10694,11 @@
   "englishTitle": "Notting Hill",
   "year": 1999,
   "director": "Roger Michell",
+  "actors": [
+   "Hugh Grant",
+   "Julia Roberts",
+   "Richard McCabe"
+  ],
   "genres": [
    "Komedie",
    "Romantik"
@@ -8589,6 +10719,11 @@
   "englishTitle": "The Sound of Music",
   "year": 1965,
   "director": "Robert Wise",
+  "actors": [
+   "Julie Andrews",
+   "Christopher Plummer",
+   "Eleanor Parker"
+  ],
   "genres": [
    "Musical",
    "Familie"
@@ -8609,6 +10744,11 @@
   "englishTitle": "The Talented Mr. Ripley",
   "year": 1999,
   "director": "Anthony Minghella",
+  "actors": [
+   "Matt Damon",
+   "Gwyneth Paltrow",
+   "Jude Law"
+  ],
   "genres": [
    "Thriller",
    "Krimi"
@@ -8629,6 +10769,11 @@
   "englishTitle": "The Descendants",
   "year": 2011,
   "director": "Alexander Payne",
+  "actors": [
+   "George Clooney",
+   "Shailene Woodley",
+   "Amara Miller"
+  ],
   "genres": [
    "Drama",
    "Komedie"
@@ -8649,6 +10794,11 @@
   "englishTitle": "Apocalypto",
   "year": 2006,
   "director": "Mel Gibson",
+  "actors": [
+   "Gerardo Taracena",
+   "Raoul Max Trujillo",
+   "Dalia Hernández"
+  ],
   "genres": [
    "Action",
    "Eventyr"
@@ -8669,6 +10819,11 @@
   "englishTitle": "I Heart Huckabees",
   "year": 2004,
   "director": "David O. Russell",
+  "actors": [
+   "Jason Schwartzman",
+   "Jude Law",
+   "Naomi Watts"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -8688,6 +10843,11 @@
   "englishTitle": "Dead Poets Society",
   "year": 1989,
   "director": "Peter Weir",
+  "actors": [
+   "Robin Williams",
+   "Robert Sean Leonard",
+   "Ethan Hawke"
+  ],
   "genres": [
    "Drama"
   ],
@@ -8707,6 +10867,11 @@
   "englishTitle": "Infernal Affairs",
   "year": 2002,
   "director": "Wai Keung Lau, Alan Mak",
+  "actors": [
+   "Andy Lau",
+   "Tony Leung Chiu-wai",
+   "Anthony Chau-Sang Wong"
+  ],
   "genres": [
    "Krimi",
    "Thriller"
@@ -8727,6 +10892,11 @@
   "englishTitle": "Legends of the Fall",
   "year": 1995,
   "director": "Edward Zwick",
+  "actors": [
+   "Brad Pitt",
+   "Anthony Hopkins",
+   "Aidan Quinn"
+  ],
   "genres": [
    "Drama",
    "Romantik"
@@ -8747,6 +10917,11 @@
   "englishTitle": "Mr. Brooks",
   "year": 2007,
   "director": "Bruce A. Evans",
+  "actors": [
+   "Kevin Costner",
+   "Demi Moore",
+   "William Hurt"
+  ],
   "genres": [
    "Krimi",
    "Thriller"
@@ -8767,6 +10942,11 @@
   "englishTitle": "Poolhall Junkies",
   "year": 2003,
   "director": "Mars Callahan",
+  "actors": [
+   "Mars Callahan",
+   "Chazz Palminteri",
+   "Michael Rosenbaum"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -8787,6 +10967,11 @@
   "englishTitle": "Bad Boys",
   "year": 1995,
   "director": "Michael Bay",
+  "actors": [
+   "Will Smith",
+   "Martin Lawrence",
+   "Lisa Boyle"
+  ],
   "genres": [
    "Action",
    "Komedie"
@@ -8807,6 +10992,11 @@
   "englishTitle": "Deathtrap",
   "year": 1982,
   "director": "Sidney Lumet",
+  "actors": [
+   "Michael Caine",
+   "Christopher Reeve",
+   "Dyan Cannon"
+  ],
   "genres": [
    "Krimi",
    "Thriller",
@@ -8828,6 +11018,11 @@
   "englishTitle": "The Last Seduction",
   "year": 1994,
   "director": "John Dahl",
+  "actors": [
+   "Linda Fiorentino",
+   "Peter Berg",
+   "Bill Pullman"
+  ],
   "genres": [
    "Krimi",
    "Thriller"
@@ -8848,6 +11043,11 @@
   "englishTitle": "Robodoc: The Creation of Robocop",
   "year": 2023,
   "director": "Chris Griffiths",
+  "actors": [
+   "Paul Verhoeven",
+   "Peter Weller",
+   "Nancy Allen"
+  ],
   "genres": [
    "Dokumentar"
   ],
@@ -8867,6 +11067,11 @@
   "englishTitle": "Pennywise: The Story of IT",
   "year": 2022,
   "director": "John Campopiano, Christopher Griffiths",
+  "actors": [
+   "Tim Curry",
+   "Tommy Lee Wallace",
+   "Seth Green"
+  ],
   "genres": [
    "Dokumentar",
    "Gys"
@@ -8887,6 +11092,11 @@
   "englishTitle": "Wolfman's Got Nards",
   "year": 2018,
   "director": "Andre Gower",
+  "actors": [
+   "Shane Black",
+   "Fred Dekker",
+   "Seth Green"
+  ],
   "genres": [
    "Dokumentar"
   ],
@@ -8906,6 +11116,11 @@
   "englishTitle": "The Dirty Dozen",
   "year": 1967,
   "director": "Robert Aldrich",
+  "actors": [
+   "Lee Marvin",
+   "Ernest Borgnine",
+   "Charles Bronson"
+  ],
   "genres": [
    "Krig",
    "Action"
@@ -8926,6 +11141,11 @@
   "englishTitle": "Murder in the First",
   "year": 1995,
   "director": "Marc Rocco",
+  "actors": [
+   "Christian Slater",
+   "Kevin Bacon",
+   "Gary Oldman"
+  ],
   "genres": [
    "Drama",
    "Krimi"
@@ -8946,6 +11166,11 @@
   "englishTitle": "Buried",
   "year": 2010,
   "director": "Rodrigo Cortés",
+  "actors": [
+   "Ryan Reynolds",
+   "José Luis García-Pérez",
+   "Robert Paterson"
+  ],
   "genres": [
    "Thriller"
   ],
@@ -8965,6 +11190,11 @@
   "englishTitle": "Scary Movie 3",
   "year": 2003,
   "director": "David Zucker",
+  "actors": [
+   "Anna Faris",
+   "Charlie Sheen",
+   "Regina Hall"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -8984,6 +11214,11 @@
   "englishTitle": "Death Wish",
   "year": 1974,
   "director": "Michael Winner",
+  "actors": [
+   "Charles Bronson",
+   "Hope Lange",
+   "Vincent Gardenia"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -9004,6 +11239,11 @@
   "englishTitle": "Postal",
   "year": 2007,
   "director": "Uwe Boll",
+  "actors": [
+   "Zack Ward",
+   "Dave Foley",
+   "Verne Troyer"
+  ],
   "genres": [
    "Komedie",
    "Action"
@@ -9024,6 +11264,11 @@
   "englishTitle": "Red Eye",
   "year": 2005,
   "director": "Wes Craven",
+  "actors": [
+   "Rachel McAdams",
+   "Cillian Murphy",
+   "Brian Cox"
+  ],
   "genres": [
    "Thriller"
   ],
@@ -9043,6 +11288,11 @@
   "englishTitle": "Gone with the Wind",
   "year": 1940,
   "director": "Victor Fleming",
+  "actors": [
+   "Clark Gable",
+   "Vivien Leigh",
+   "Thomas Mitchell"
+  ],
   "genres": [
    "Drama",
    "Romantik",
@@ -9064,6 +11314,11 @@
   "englishTitle": "Casablanca",
   "year": 1943,
   "director": "Michael Curtiz",
+  "actors": [
+   "Humphrey Bogart",
+   "Ingrid Bergman",
+   "Paul Henreid"
+  ],
   "genres": [
    "Drama",
    "Romantik"
@@ -9084,6 +11339,11 @@
   "englishTitle": "American Beauty",
   "year": 1999,
   "director": "Sam Mendes",
+  "actors": [
+   "Kevin Spacey",
+   "Annette Bening",
+   "Thora Birch"
+  ],
   "genres": [
    "Drama"
   ],
@@ -9103,6 +11363,11 @@
   "englishTitle": "The Ghost Writer",
   "year": 2010,
   "director": "Roman Polanski",
+  "actors": [
+   "Ewan McGregor",
+   "Pierce Brosnan",
+   "Olivia Williams"
+  ],
   "genres": [
    "Thriller",
    "Mysterie"
@@ -9123,6 +11388,11 @@
   "englishTitle": "War",
   "year": 2007,
   "director": "Philip G. Atwell",
+  "actors": [
+   "Jet Li",
+   "Jason Statham",
+   "Nadine Velazquez"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -9143,6 +11413,11 @@
   "englishTitle": "Evil Aliens",
   "year": 2005,
   "director": "Jake West",
+  "actors": [
+   "Emily Booth",
+   "Jamie Honeybourne",
+   "Samuel Butler"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -9163,6 +11438,11 @@
   "englishTitle": "Choke",
   "year": 2008,
   "director": "Clark Gregg",
+  "actors": [
+   "Sam Rockwell",
+   "Anjelica Huston",
+   "Kelly Macdonald"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -9183,6 +11463,11 @@
   "englishTitle": "Lifeforce",
   "year": 1985,
   "director": "Tobe Hooper",
+  "actors": [
+   "Steve Railsback",
+   "Mathilda May",
+   "Peter Firth"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -9203,6 +11488,11 @@
   "englishTitle": "The Dead Next Door",
   "year": 1989,
   "director": "J.R. Bookwalter",
+  "actors": [
+   "Pete Ferry",
+   "Bogdan Pecic",
+   "Michael Grossi"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9222,6 +11512,11 @@
   "englishTitle": "Demon Knight",
   "year": 1995,
   "director": "Ernest Dickerson",
+  "actors": [
+   "Billy Zane",
+   "William Sadler",
+   "Jada Pinkett Smith"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -9242,6 +11537,11 @@
   "englishTitle": "Aliens vs. Predator: Requiem",
   "year": 2007,
   "director": "Colin Strause, Greg Strause",
+  "actors": [
+   "Reiko Aylesworth",
+   "Steven Pasquale",
+   "Shareeka Epps"
+  ],
   "genres": [
    "Sci-fi",
    "Gys",
@@ -9263,6 +11563,11 @@
   "englishTitle": "Tales from the Darkside: The Movie",
   "year": 1990,
   "director": "John Harrison",
+  "actors": [
+   "Debbie Harry",
+   "Matthew Lawrence",
+   "Christian Slater"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9282,6 +11587,11 @@
   "englishTitle": "It",
   "year": 1990,
   "director": "N/A",
+  "actors": [
+   "Richard Thomas",
+   "Tim Reid",
+   "Annette O&apos;Toole"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9301,6 +11611,11 @@
   "englishTitle": "The Lawnmower Man",
   "year": 1992,
   "director": "Brett Leonard",
+  "actors": [
+   "Jeff Fahey",
+   "Pierce Brosnan",
+   "Jenny Wright"
+  ],
   "genres": [
    "Sci-fi",
    "Gys"
@@ -9321,6 +11636,11 @@
   "englishTitle": "Silver Bullet",
   "year": 1985,
   "director": "Daniel Attias",
+  "actors": [
+   "Gary Busey",
+   "Everett McGill",
+   "Corey Haim"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9340,6 +11660,11 @@
   "englishTitle": "Sleepwalkers",
   "year": 1992,
   "director": "Mick Garris",
+  "actors": [
+   "Brian Krause",
+   "Mädchen Amick",
+   "Alice Krige"
+  ],
   "genres": [
    "Gys",
    "Fantasy"
@@ -9360,6 +11685,11 @@
   "englishTitle": "Needful Things",
   "year": 1993,
   "director": "Fraser C. Heston",
+  "actors": [
+   "Max von Sydow",
+   "Ed Harris",
+   "Bonnie Bedelia"
+  ],
   "genres": [
    "Gys",
    "Fantasy"
@@ -9380,6 +11710,11 @@
   "englishTitle": "The Stand",
   "year": 1994,
   "director": "N/A",
+  "actors": [
+   "Gary Sinise",
+   "Molly Ringwald",
+   "Jamey Sheridan"
+  ],
   "genres": [
    "Gys",
    "Drama",
@@ -9401,6 +11736,11 @@
   "englishTitle": "Pet Sematary",
   "year": 1989,
   "director": "Mary Lambert",
+  "actors": [
+   "Dale Midkiff",
+   "Denise Crosby",
+   "Fred Gwynne"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9420,6 +11760,11 @@
   "englishTitle": "Graveyard Shift",
   "year": 1990,
   "director": "Ralph S. Singleton",
+  "actors": [
+   "David Andrews",
+   "Kelly Wolf",
+   "Stephen Macht"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9439,6 +11784,11 @@
   "englishTitle": "Children of the Corn",
   "year": 1984,
   "director": "Fritz Kiersch",
+  "actors": [
+   "Peter Horton",
+   "Linda Hamilton",
+   "R.G. Armstrong"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9458,6 +11808,11 @@
   "englishTitle": "Children of the Corn II: The Final Sacrifice",
   "year": 1993,
   "director": "David Price",
+  "actors": [
+   "Terence Knox",
+   "Paul Scherrer",
+   "Ryan Bollman"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9477,6 +11832,11 @@
   "englishTitle": "Riding the Bullet",
   "year": 2005,
   "director": "Mick Garris",
+  "actors": [
+   "Jonathan Jackson",
+   "David Arquette",
+   "Barbara Hershey"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9496,6 +11856,11 @@
   "englishTitle": "Salem's Lot",
   "year": 2004,
   "director": "N/A",
+  "actors": [
+   "Rob Lowe",
+   "Andre Braugher",
+   "Donald Sutherland"
+  ],
   "genres": [
    "Gys",
    "Drama"
@@ -9516,6 +11881,11 @@
   "englishTitle": "Nightmares & Dreamscapes: From the Stories of Stephen King",
   "year": 2006,
   "director": "N/A",
+  "actors": [
+   "Robert Mammone",
+   "Kodi Smit-McPhee",
+   "Claire Forlani"
+  ],
   "genres": [
    "Gys",
    "Fantasy"
@@ -9536,6 +11906,11 @@
   "englishTitle": "The Dead Zone",
   "year": 1983,
   "director": "David Cronenberg",
+  "actors": [
+   "Christopher Walken",
+   "Brooke Adams",
+   "Tom Skerritt"
+  ],
   "genres": [
    "Gys",
    "Sci-fi",
@@ -9557,6 +11932,11 @@
   "englishTitle": "Firestarter",
   "year": 1984,
   "director": "Mark L. Lester",
+  "actors": [
+   "Drew Barrymore",
+   "David Keith",
+   "Freddie Jones"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -9577,6 +11957,11 @@
   "englishTitle": "The Mist",
   "year": 2007,
   "director": "Frank Darabont",
+  "actors": [
+   "Thomas Jane",
+   "Marcia Gay Harden",
+   "Laurie Holden"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -9597,6 +11982,11 @@
   "englishTitle": "Dreamcatcher",
   "year": 2003,
   "director": "Lawrence Kasdan",
+  "actors": [
+   "Morgan Freeman",
+   "Thomas Jane",
+   "Jason Lee"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -9617,6 +12007,11 @@
   "englishTitle": "Jaws 2",
   "year": 1978,
   "director": "Jeannot Szwarc",
+  "actors": [
+   "Roy Scheider",
+   "Lorraine Gary",
+   "Murray Hamilton"
+  ],
   "genres": [
    "Gys",
    "Thriller"
@@ -9637,6 +12032,11 @@
   "englishTitle": "Jaws 3-D",
   "year": 1983,
   "director": "Joe Alves",
+  "actors": [
+   "Dennis Quaid",
+   "Bess Armstrong",
+   "Simon MacCorkindale"
+  ],
   "genres": [
    "Gys",
    "Thriller"
@@ -9657,6 +12057,11 @@
   "englishTitle": "Jaws: The Revenge",
   "year": 1987,
   "director": "Joseph Sargent",
+  "actors": [
+   "Lorraine Gary",
+   "Lance Guest",
+   "Mario Van Peebles"
+  ],
   "genres": [
    "Gys",
    "Thriller"
@@ -9677,6 +12082,11 @@
   "englishTitle": "The Changeling",
   "year": 1980,
   "director": "Peter Medak",
+  "actors": [
+   "George C. Scott",
+   "Trish Van Devere",
+   "Melvyn Douglas"
+  ],
   "genres": [
    "Gys",
    "Mysterie"
@@ -9697,6 +12107,11 @@
   "englishTitle": "The Gathering",
   "year": 2003,
   "director": "Brian Gilbert",
+  "actors": [
+   "Christina Ricci",
+   "Ioan Gruffudd",
+   "Stephen Dillane"
+  ],
   "genres": [
    "Gys",
    "Mysterie"
@@ -9717,6 +12132,11 @@
   "englishTitle": "Jeepers Creepers",
   "year": 2001,
   "director": "Victor Salva",
+  "actors": [
+   "Gina Philips",
+   "Justin Long",
+   "Jonathan Breck"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9736,6 +12156,11 @@
   "englishTitle": "Brainscan",
   "year": 1994,
   "director": "John Flynn",
+  "actors": [
+   "Edward Furlong",
+   "Frank Langella",
+   "T. Ryder Smith"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -9756,6 +12181,11 @@
   "englishTitle": "The Calling",
   "year": 2000,
   "director": "Richard Caesar",
+  "actors": [
+   "Laura Harris",
+   "Richard Lintern",
+   "Francis Magee"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9775,6 +12205,11 @@
   "englishTitle": "Phantoms",
   "year": 1998,
   "director": "Joe Chappelle",
+  "actors": [
+   "Peter O&apos;Toole",
+   "Rose McGowan",
+   "Joanna Going"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -9795,6 +12230,11 @@
   "englishTitle": "Mimic",
   "year": 1997,
   "director": "Guillermo del Toro",
+  "actors": [
+   "Mira Sorvino",
+   "Jeremy Northam",
+   "Alexander Goodwin"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -9815,6 +12255,11 @@
   "englishTitle": "Ghostwatch",
   "year": 1992,
   "director": "Lesley Manning",
+  "actors": [
+   "Michael Parkinson",
+   "Sarah Greene",
+   "Mike Smith"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9834,6 +12279,11 @@
   "englishTitle": "Ravenous",
   "year": 1999,
   "director": "Antonia Bird",
+  "actors": [
+   "Guy Pearce",
+   "Robert Carlyle",
+   "David Arquette"
+  ],
   "genres": [
    "Gys",
    "Western"
@@ -9854,6 +12304,11 @@
   "englishTitle": "The Frighteners",
   "year": 1996,
   "director": "Peter Jackson",
+  "actors": [
+   "Michael J. Fox",
+   "Trini Alvarado",
+   "Peter Dobson"
+  ],
   "genres": [
    "Gys",
    "Komedie",
@@ -9875,6 +12330,11 @@
   "englishTitle": "Waxwork",
   "year": 1988,
   "director": "Anthony Hickox",
+  "actors": [
+   "Zach Galligan",
+   "Deborah Foreman",
+   "Jennifer Bassey"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -9895,6 +12355,11 @@
   "englishTitle": "The Devil Rides Out",
   "year": 1968,
   "director": "Terence Fisher",
+  "actors": [
+   "Christopher Lee",
+   "Charles Gray",
+   "Nike Arrighi"
+  ],
   "genres": [
    "Gys"
   ],
@@ -9914,6 +12379,11 @@
   "englishTitle": "Disturbia",
   "year": 2007,
   "director": "D.J. Caruso",
+  "actors": [
+   "Shia LaBeouf",
+   "David Morse",
+   "Carrie-Anne Moss"
+  ],
   "genres": [
    "Thriller"
   ],
@@ -9933,6 +12403,11 @@
   "englishTitle": "Idle Hands",
   "year": 1999,
   "director": "Rodman Flender",
+  "actors": [
+   "Devon Sawa",
+   "Seth Green",
+   "Elden Henson"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -9953,6 +12428,11 @@
   "englishTitle": "High Tension",
   "year": 2005,
   "director": "Alexandre Aja",
+  "actors": [
+   "Cécile de France",
+   "Maïwenn",
+   "Philippe Nahon"
+  ],
   "genres": [
    "Gys",
    "Thriller"
@@ -9973,6 +12453,11 @@
   "englishTitle": "The Descent",
   "year": 2006,
   "director": "Neil Marshall",
+  "actors": [
+   "Shauna Macdonald",
+   "Natalie Mendoza",
+   "Alex Reid"
+  ],
   "genres": [
    "Gys",
    "Eventyr"
@@ -9993,6 +12478,11 @@
   "englishTitle": "Event Horizon",
   "year": 1997,
   "director": "Paul W.S. Anderson",
+  "actors": [
+   "Laurence Fishburne",
+   "Sam Neill",
+   "Kathleen Quinlan"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -10013,6 +12503,11 @@
   "englishTitle": "Talk to Me",
   "year": 2022,
   "director": "Julian Guerrieri, Farhan Kamdar",
+  "actors": [
+   "Julian Guerrieri",
+   "Jack Whyte",
+   "Kati Nugent"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10032,6 +12527,11 @@
   "englishTitle": "[Rec]",
   "year": 2007,
   "director": "Jaume Balagueró, Paco Plaza",
+  "actors": [
+   "Manuela Velasco",
+   "Ferran Terraza",
+   "Jorge-Yamam Serrano"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10051,6 +12551,11 @@
   "englishTitle": "The Orphanage",
   "year": 2008,
   "director": "J.A. Bayona",
+  "actors": [
+   "Belén Rueda",
+   "Fernando Cayo",
+   "Roger Príncep"
+  ],
   "genres": [
    "Gys",
    "Drama"
@@ -10071,6 +12576,11 @@
   "englishTitle": "Deep Blue Sea",
   "year": 1999,
   "director": "Renny Harlin",
+  "actors": [
+   "Thomas Jane",
+   "Saffron Burrows",
+   "Samuel L. Jackson"
+  ],
   "genres": [
    "Action",
    "Sci-fi",
@@ -10092,6 +12602,11 @@
   "englishTitle": "The Gate",
   "year": 1987,
   "director": "Tibor Takács",
+  "actors": [
+   "Stephen Dorff",
+   "Christa Denton",
+   "Louis Tripp"
+  ],
   "genres": [
    "Gys",
    "Fantasy"
@@ -10112,6 +12627,11 @@
   "englishTitle": "The Wolfman",
   "year": 2010,
   "director": "Joe Johnston",
+  "actors": [
+   "Benicio Del Toro",
+   "Anthony Hopkins",
+   "Emily Blunt"
+  ],
   "genres": [
    "Gys",
    "Drama"
@@ -10132,6 +12652,11 @@
   "englishTitle": "Paranormal Activity",
   "year": 2009,
   "director": "Oren Peli",
+  "actors": [
+   "Katie Featherston",
+   "Micah Sloat",
+   "Mark Fredrichs"
+  ],
   "genres": [
    "Gys",
    "Mysterie"
@@ -10152,6 +12677,11 @@
   "englishTitle": "The Mortuary Collection",
   "year": 2020,
   "director": "Ryan Spindell",
+  "actors": [
+   "Tristan Byon",
+   "Eden Campbell",
+   "Hannah R. Loyd"
+  ],
   "genres": [
    "Gys",
    "Fantasy"
@@ -10172,6 +12702,11 @@
   "englishTitle": "From Hell",
   "year": 2001,
   "director": "Albert Hughes, Allen Hughes",
+  "actors": [
+   "Johnny Depp",
+   "Heather Graham",
+   "Ian Holm"
+  ],
   "genres": [
    "Gys",
    "Krimi",
@@ -10193,6 +12728,11 @@
   "englishTitle": "Return of the Living Dead III",
   "year": 1994,
   "director": "Brian Yuzna",
+  "actors": [
+   "J. Trevor Edmond",
+   "Melinda Clarke",
+   "Kent McCord"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10212,6 +12752,11 @@
   "englishTitle": "Virus",
   "year": 1999,
   "director": "John Bruno",
+  "actors": [
+   "Jamie Lee Curtis",
+   "Donald Sutherland",
+   "William Baldwin"
+  ],
   "genres": [
    "Gys",
    "Sci-fi",
@@ -10233,6 +12778,11 @@
   "englishTitle": "Wolfen",
   "year": 1981,
   "director": "Michael Wadleigh",
+  "actors": [
+   "Albert Finney",
+   "Diane Venora",
+   "Edward James Olmos"
+  ],
   "genres": [
    "Gys",
    "Krimi"
@@ -10253,6 +12803,11 @@
   "englishTitle": "Damien",
   "year": 2016,
   "director": "N/A",
+  "actors": [
+   "Bradley James",
+   "Megalyn Echikunwoke",
+   "Omid Abtahi"
+  ],
   "genres": [
    "Gys",
    "Drama"
@@ -10273,6 +12828,11 @@
   "englishTitle": "28 Weeks Later",
   "year": 2007,
   "director": "Juan Carlos Fresnadillo",
+  "actors": [
+   "Jeremy Renner",
+   "Rose Byrne",
+   "Robert Carlyle"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -10293,6 +12853,11 @@
   "englishTitle": "Henry: Portrait of a Serial Killer",
   "year": 1986,
   "director": "John McNaughton",
+  "actors": [
+   "Michael Rooker",
+   "Tracy Arnold",
+   "Tom Towles"
+  ],
   "genres": [
    "Krimi",
    "Gys"
@@ -10313,6 +12878,11 @@
   "englishTitle": "The Others",
   "year": 2001,
   "director": "Alejandro Amenábar",
+  "actors": [
+   "Nicole Kidman",
+   "Christopher Eccleston",
+   "Fionnula Flanagan"
+  ],
   "genres": [
    "Gys",
    "Mysterie"
@@ -10333,6 +12903,11 @@
   "englishTitle": "Drag Me to Hell",
   "year": 2009,
   "director": "Sam Raimi",
+  "actors": [
+   "Alison Lohman",
+   "Justin Long",
+   "Ruth Livier"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10352,6 +12927,11 @@
   "englishTitle": "Silent Hill",
   "year": 2006,
   "director": "Christophe Gans",
+  "actors": [
+   "Radha Mitchell",
+   "Laurie Holden",
+   "Sean Bean"
+  ],
   "genres": [
    "Gys",
    "Mysterie"
@@ -10372,6 +12952,11 @@
   "englishTitle": "Devil",
   "year": 2010,
   "director": "John Erick Dowdle",
+  "actors": [
+   "Chris Messina",
+   "Caroline Dhavernas",
+   "Bokeem Woodbine"
+  ],
   "genres": [
    "Gys",
    "Mysterie",
@@ -10393,6 +12978,11 @@
   "englishTitle": "The Astronaut's Wife",
   "year": 1999,
   "director": "Rand Ravich",
+  "actors": [
+   "Charlize Theron",
+   "Johnny Depp",
+   "Joe Morton"
+  ],
   "genres": [
    "Sci-fi",
    "Thriller"
@@ -10413,6 +13003,11 @@
   "englishTitle": "Trick 'r Treat",
   "year": 2015,
   "director": "Michael Dougherty",
+  "actors": [
+   "Anna Paquin",
+   "Brian Cox",
+   "Dylan Baker"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -10433,6 +13028,11 @@
   "englishTitle": "The Howling",
   "year": 1981,
   "director": "Joe Dante",
+  "actors": [
+   "Dee Wallace",
+   "Patrick Macnee",
+   "Dennis Dugan"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10452,6 +13052,11 @@
   "englishTitle": "The Texas Chainsaw Massacre 2",
   "year": 1986,
   "director": "Tobe Hooper",
+  "actors": [
+   "Dennis Hopper",
+   "Caroline Williams",
+   "Jim Siedow"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -10472,6 +13077,11 @@
   "englishTitle": "Basket Case 2",
   "year": 1990,
   "director": "Frank Henenlotter",
+  "actors": [
+   "Kevin VanHentenryck",
+   "Judy Grafe",
+   "Annie Ross"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -10492,6 +13102,11 @@
   "englishTitle": "Basket Case 3: The Progeny",
   "year": 1991,
   "director": "Frank Henenlotter",
+  "actors": [
+   "Kevin VanHentenryck",
+   "Annie Ross",
+   "Gil Roper"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -10512,6 +13127,11 @@
   "englishTitle": "Puppet Master vs Demonic Toys",
   "year": 2004,
   "director": "Ted Nicolaou",
+  "actors": [
+   "Corey Feldman",
+   "Vanessa Angel",
+   "Danielle Keaton"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -10532,6 +13152,11 @@
   "englishTitle": "Pumpkinhead",
   "year": 1989,
   "director": "Stan Winston",
+  "actors": [
+   "Lance Henriksen",
+   "Jeff East",
+   "John D&apos;Aquino"
+  ],
   "genres": [
    "Gys",
    "Fantasy"
@@ -10552,6 +13177,11 @@
   "englishTitle": "Screamers",
   "year": 1996,
   "director": "Christian Duguay",
+  "actors": [
+   "Peter Weller",
+   "Roy Dupuis",
+   "Jennifer Rubin"
+  ],
   "genres": [
    "Sci-fi",
    "Gys"
@@ -10572,6 +13202,11 @@
   "englishTitle": "Squirm",
   "year": 1976,
   "director": "Jeff Lieberman",
+  "actors": [
+   "Don Scardino",
+   "Patricia Pearcy",
+   "R.A. Dow"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10591,6 +13226,11 @@
   "englishTitle": "Duel",
   "year": 1971,
   "director": "Steven Spielberg",
+  "actors": [
+   "Dennis Weaver",
+   "Jacqueline Scott",
+   "Eddie Firestone"
+  ],
   "genres": [
    "Thriller",
    "Action"
@@ -10611,6 +13251,11 @@
   "englishTitle": "Child's Play",
   "year": 1988,
   "director": "Tom Holland",
+  "actors": [
+   "Catherine Hicks",
+   "Chris Sarandon",
+   "Alex Vincent"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10630,6 +13275,11 @@
   "englishTitle": "Jason X",
   "year": 2002,
   "director": "James Isaac",
+  "actors": [
+   "Kane Hodder",
+   "Lexa Doig",
+   "Jeff Geddis"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -10650,6 +13300,11 @@
   "englishTitle": "Slither",
   "year": 2006,
   "director": "James Gunn",
+  "actors": [
+   "Nathan Fillion",
+   "Elizabeth Banks",
+   "Michael Rooker"
+  ],
   "genres": [
    "Gys",
    "Komedie",
@@ -10671,6 +13326,11 @@
   "englishTitle": "I Saw the Devil",
   "year": 2010,
   "director": "Kim Jee-woon",
+  "actors": [
+   "Lee Byung-hun",
+   "Choi Min-sik",
+   "Jeon Gook-hwan"
+  ],
   "genres": [
    "Thriller",
    "Krimi",
@@ -10692,6 +13352,11 @@
   "englishTitle": "Zombie Strippers!",
   "year": 2008,
   "director": "Jay Lee",
+  "actors": [
+   "Jenna Jameson",
+   "Robert Englund",
+   "Roxy Saint"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -10712,6 +13377,11 @@
   "englishTitle": "Cabin Fever",
   "year": 2003,
   "director": "Eli Roth",
+  "actors": [
+   "Jordan Ladd",
+   "Rider Strong",
+   "James DeBello"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10731,6 +13401,10 @@
   "englishTitle": "Teeth",
   "year": 2007,
   "director": "John Kennedy, Ruairí O'Brien",
+  "actors": [
+   "Niall O'Brien",
+   "Niall Toibin"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -10751,6 +13425,11 @@
   "englishTitle": "Daybreakers",
   "year": 2010,
   "director": "Michael Spierig, Peter Spierig",
+  "actors": [
+   "Ethan Hawke",
+   "Willem Dafoe",
+   "Sam Neill"
+  ],
   "genres": [
    "Gys",
    "Sci-fi",
@@ -10772,6 +13451,11 @@
   "englishTitle": "Land of the Dead",
   "year": 2005,
   "director": "George A. Romero",
+  "actors": [
+   "John Leguizamo",
+   "Asia Argento",
+   "Simon Baker"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10791,6 +13475,11 @@
   "englishTitle": "Day of the Dead",
   "year": 1985,
   "director": "George A. Romero",
+  "actors": [
+   "Lori Cardille",
+   "Terry Alexander",
+   "Joseph Pilato"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10810,6 +13499,11 @@
   "englishTitle": "Child's Play 2",
   "year": 1990,
   "director": "John Lafia",
+  "actors": [
+   "Alex Vincent",
+   "Jenny Agutter",
+   "Gerrit Graham"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10829,6 +13523,11 @@
   "englishTitle": "The Blob",
   "year": 1988,
   "director": "Chuck Russell",
+  "actors": [
+   "Shawnee Smith",
+   "Kevin Dillon",
+   "Donovan Leitch Jr."
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -10849,6 +13548,11 @@
   "englishTitle": "Final Destination",
   "year": 2000,
   "director": "James Wong",
+  "actors": [
+   "Devon Sawa",
+   "Ali Larter",
+   "Kerr Smith"
+  ],
   "genres": [
    "Gys",
    "Thriller"
@@ -10869,6 +13573,11 @@
   "englishTitle": "The Final Destination",
   "year": 2009,
   "director": "David R. Ellis",
+  "actors": [
+   "Nick Zano",
+   "Krista Allen",
+   "Andrew Fiscella"
+  ],
   "genres": [
    "Gys",
    "Thriller"
@@ -10889,6 +13598,11 @@
   "englishTitle": "Hellraiser",
   "year": 1987,
   "director": "Clive Barker",
+  "actors": [
+   "Andrew Robinson",
+   "Clare Higgins",
+   "Ashley Laurence"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10908,6 +13622,11 @@
   "englishTitle": "Hellbound: Hellraiser II",
   "year": 1988,
   "director": "Tony Randel",
+  "actors": [
+   "Doug Bradley",
+   "Ashley Laurence",
+   "Clare Higgins"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10927,6 +13646,11 @@
   "englishTitle": "Hellraiser III: Hell on Earth",
   "year": 1992,
   "director": "Anthony Hickox",
+  "actors": [
+   "Terry Farrell",
+   "Doug Bradley",
+   "Kevin Bernhardt"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10946,6 +13670,11 @@
   "englishTitle": "Demons",
   "year": 1986,
   "director": "Lamberto Bava",
+  "actors": [
+   "Urbano Barberini",
+   "Natasha Hovey",
+   "Karl Zinny"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10965,6 +13694,11 @@
   "englishTitle": "Demons 2",
   "year": 1987,
   "director": "Lamberto Bava",
+  "actors": [
+   "David Edwin Knight",
+   "Nancy Brilli",
+   "Coralina Cataldi-Tassoni"
+  ],
   "genres": [
    "Gys"
   ],
@@ -10984,6 +13718,11 @@
   "englishTitle": "The Amityville Horror",
   "year": 1979,
   "director": "Stuart Rosenberg",
+  "actors": [
+   "James Brolin",
+   "Margot Kidder",
+   "Rod Steiger"
+  ],
   "genres": [
    "Gys"
   ],
@@ -11003,6 +13742,11 @@
   "englishTitle": "Forgotten Silver",
   "year": 1995,
   "director": "Costa Botes, Peter Jackson",
+  "actors": [
+   "Peter Jackson",
+   "Jeffrey Thomas",
+   "Costa Botes"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -11022,6 +13766,11 @@
   "englishTitle": "Meet the Feebles",
   "year": 1989,
   "director": "Peter Jackson",
+  "actors": [
+   "Danny Mulheron",
+   "Donna Akersten",
+   "Stuart Devenie"
+  ],
   "genres": [
    "Komedie",
    "Musical"
@@ -11042,6 +13791,11 @@
   "englishTitle": "Braindead",
   "year": 1993,
   "director": "Peter Jackson",
+  "actors": [
+   "Timothy Balme",
+   "Diana Peñalver",
+   "Elizabeth Moody"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -11062,6 +13816,11 @@
   "englishTitle": "Tremors",
   "year": 1990,
   "director": "Ron Underwood",
+  "actors": [
+   "Kevin Bacon",
+   "Fred Ward",
+   "Finn Carter"
+  ],
   "genres": [
    "Gys",
    "Komedie",
@@ -11083,6 +13842,12 @@
   "englishTitle": "Tremors 2: Aftershocks",
   "year": 1996,
   "director": "S.S. Wilson",
+  "actors": [
+   "Fred Ward",
+   "Chris Gartin",
+   "Helen Shaver",
+   "Michael Gross"
+  ],
   "genres": [
    "Gys",
    "Komedie",
@@ -11104,6 +13869,12 @@
   "englishTitle": "Tremors 3: Back to Perfection",
   "year": 2001,
   "director": "Brent Maddock",
+  "actors": [
+   "Michael Gross",
+   "Shawn Christian",
+   "Susan Chuang",
+   "Charlotte Stewart"
+  ],
   "genres": [
    "Gys",
    "Komedie",
@@ -11125,6 +13896,11 @@
   "englishTitle": "The Omen",
   "year": 1976,
   "director": "Richard Donner",
+  "actors": [
+   "Gregory Peck",
+   "Lee Remick",
+   "Harvey Stephens"
+  ],
   "genres": [
    "Gys"
   ],
@@ -11144,6 +13920,11 @@
   "englishTitle": "Damien: Omen II",
   "year": 1978,
   "director": "Don Taylor, Mike Hodges",
+  "actors": [
+   "William Holden",
+   "Lee Grant",
+   "Jonathan Scott-Taylor"
+  ],
   "genres": [
    "Gys"
   ],
@@ -11163,6 +13944,11 @@
   "englishTitle": "Omen III: The Final Conflict",
   "year": 1981,
   "director": "Graham Baker",
+  "actors": [
+   "Sam Neill",
+   "Rossano Brazzi",
+   "Don Gordon"
+  ],
   "genres": [
    "Gys"
   ],
@@ -11182,6 +13968,11 @@
   "englishTitle": "Time Bandits",
   "year": 1981,
   "director": "Terry Gilliam",
+  "actors": [
+   "Sean Connery",
+   "Shelley Duvall",
+   "John Cleese"
+  ],
   "genres": [
    "Eventyr",
    "Fantasy",
@@ -11203,6 +13994,11 @@
   "englishTitle": "The Substitute 2: School's Out",
   "year": 1998,
   "director": "Steven Pearl",
+  "actors": [
+   "Owen Stadele",
+   "Edoardo Ballerini",
+   "Christopher Cousins"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -11223,6 +14019,11 @@
   "englishTitle": "The Last of the Mohicans",
   "year": 1992,
   "director": "Michael Mann",
+  "actors": [
+   "Daniel Day-Lewis",
+   "Madeleine Stowe",
+   "Russell Means"
+  ],
   "genres": [
    "Eventyr",
    "Drama"
@@ -11243,6 +14044,11 @@
   "englishTitle": "Criminal",
   "year": 2016,
   "director": "Ariel Vromen",
+  "actors": [
+   "Kevin Costner",
+   "Ryan Reynolds",
+   "Gal Gadot"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -11263,6 +14069,11 @@
   "englishTitle": "White God",
   "year": 2014,
   "director": "Kornél Mundruczó",
+  "actors": [
+   "Zsófia Psotta",
+   "Sándor Zsótér",
+   "Lili Horvát"
+  ],
   "genres": [
    "Drama"
   ],
@@ -11282,6 +14093,11 @@
   "englishTitle": "Crying Freeman",
   "year": 1996,
   "director": "Christophe Gans",
+  "actors": [
+   "Julie Condra",
+   "Kevan Ohtsji",
+   "Mark Dacascos"
+  ],
   "genres": [
    "Action",
    "Krimi"
@@ -11302,6 +14118,11 @@
   "englishTitle": "Dark Angel",
   "year": 1990,
   "director": "Craig R. Baxley",
+  "actors": [
+   "Dolph Lundgren",
+   "Brian Benben",
+   "Betsy Brantley"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -11322,6 +14143,11 @@
   "englishTitle": "Universal Soldier",
   "year": 1992,
   "director": "Roland Emmerich",
+  "actors": [
+   "Jean-Claude Van Damme",
+   "Dolph Lundgren",
+   "Ally Walker"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -11342,6 +14168,11 @@
   "englishTitle": "Step Brothers",
   "year": 2008,
   "director": "Adam McKay",
+  "actors": [
+   "Will Ferrell",
+   "John C. Reilly",
+   "Mary Steenburgen"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -11361,6 +14192,11 @@
   "englishTitle": "Eternal Sunshine of the Spotless Mind",
   "year": 2004,
   "director": "Michel Gondry",
+  "actors": [
+   "Jim Carrey",
+   "Kate Winslet",
+   "Tom Wilkinson"
+  ],
   "genres": [
    "Drama",
    "Romantik",
@@ -11382,6 +14218,11 @@
   "englishTitle": "Bad Santa",
   "year": 2003,
   "director": "Terry Zwigoff",
+  "actors": [
+   "Billy Bob Thornton",
+   "Bernie Mac",
+   "Lauren Graham"
+  ],
   "genres": [
    "Komedie",
    "Krimi"
@@ -11402,6 +14243,11 @@
   "englishTitle": "Clerks",
   "year": 1994,
   "director": "Kevin Smith",
+  "actors": [
+   "Brian O&apos;Halloran",
+   "Jeff Anderson",
+   "Marilyn Ghigliotti"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -11421,6 +14267,11 @@
   "englishTitle": "Clerks II",
   "year": 2006,
   "director": "Kevin Smith",
+  "actors": [
+   "Brian O&apos;Halloran",
+   "Jeff Anderson",
+   "Rosario Dawson"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -11440,6 +14291,11 @@
   "englishTitle": "Clerks III",
   "year": 2022,
   "director": "Kevin Smith",
+  "actors": [
+   "Brian O&apos;Halloran",
+   "Jeff Anderson",
+   "Vincent Pereira"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -11459,6 +14315,11 @@
   "englishTitle": "Crazy, Stupid, Love.",
   "year": 2011,
   "director": "Glenn Ficarra, John Requa",
+  "actors": [
+   "Steve Carell",
+   "Ryan Gosling",
+   "Julianne Moore"
+  ],
   "genres": [
    "Komedie",
    "Romantik"
@@ -11479,6 +14340,11 @@
   "englishTitle": "Dracula 3000",
   "year": 2004,
   "director": "Darrell Roodt",
+  "actors": [
+   "Casper Van Dien",
+   "Erika Eleniak",
+   "Coolio"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -11499,6 +14365,11 @@
   "englishTitle": "Frogs",
   "year": 1972,
   "director": "George McCowan",
+  "actors": [
+   "Ray Milland",
+   "Sam Elliott",
+   "Joan Van Ark"
+  ],
   "genres": [
    "Gys"
   ],
@@ -11518,6 +14389,11 @@
   "englishTitle": "Something Wild",
   "year": 1986,
   "director": "Jonathan Demme",
+  "actors": [
+   "Jeff Daniels",
+   "Melanie Griffith",
+   "George &apos;Red&apos; Schwartz"
+  ],
   "genres": [
    "Komedie",
    "Krimi"
@@ -11538,6 +14414,11 @@
   "englishTitle": "Another Round",
   "year": 2020,
   "director": "Thomas Vinterberg",
+  "actors": [
+   "Mads Mikkelsen",
+   "Thomas Bo Larsen",
+   "Magnus Millang"
+  ],
   "genres": [
    "Drama",
    "Komedie"
@@ -11558,6 +14439,11 @@
   "englishTitle": "Go",
   "year": 1999,
   "director": "Doug Liman",
+  "actors": [
+   "Sarah Polley",
+   "Jay Mohr",
+   "Scott Wolf"
+  ],
   "genres": [
    "Komedie",
    "Krimi"
@@ -11578,6 +14464,11 @@
   "englishTitle": "Night of the Creeps",
   "year": 1986,
   "director": "Fred Dekker",
+  "actors": [
+   "Jason Lively",
+   "Tom Atkins",
+   "Steve Marshall"
+  ],
   "genres": [
    "Gys",
    "Komedie",
@@ -11599,6 +14490,11 @@
   "englishTitle": "Bullitt",
   "year": 1968,
   "director": "Peter Yates",
+  "actors": [
+   "Steve McQueen",
+   "Jacqueline Bisset",
+   "Robert Vaughn"
+  ],
   "genres": [
    "Action",
    "Krimi",
@@ -11620,6 +14516,11 @@
   "englishTitle": "Office Space",
   "year": 1999,
   "director": "Mike Judge",
+  "actors": [
+   "Ron Livingston",
+   "Jennifer Aniston",
+   "David Herman"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -11639,6 +14540,11 @@
   "englishTitle": "Dogma",
   "year": 1999,
   "director": "Kevin Smith",
+  "actors": [
+   "Ben Affleck",
+   "Matt Damon",
+   "Linda Fiorentino"
+  ],
   "genres": [
    "Komedie",
    "Fantasy"
@@ -11659,6 +14565,11 @@
   "englishTitle": "Borat",
   "year": 2006,
   "director": "Larry Charles",
+  "actors": [
+   "Sacha Baron Cohen",
+   "Ken Davitian",
+   "Luenell"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -11678,6 +14589,11 @@
   "englishTitle": "Kick-Ass",
   "year": 2010,
   "director": "Matthew Vaughn",
+  "actors": [
+   "Aaron Taylor-Johnson",
+   "Nicolas Cage",
+   "Chloë Grace Moretz"
+  ],
   "genres": [
    "Action",
    "Komedie"
@@ -11698,6 +14614,11 @@
   "englishTitle": "The Beyond",
   "year": 1981,
   "director": "Lucio Fulci",
+  "actors": [
+   "Catriona MacColl",
+   "David Warbeck",
+   "Cinzia Monreale"
+  ],
   "genres": [
    "Gys"
   ],
@@ -11717,6 +14638,11 @@
   "englishTitle": "Black Sheep",
   "year": 2006,
   "director": "Jonathan King",
+  "actors": [
+   "Oliver Driver",
+   "Nathan Meister",
+   "Tammy Davis"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -11737,6 +14663,11 @@
   "englishTitle": "Mega Shark vs. Giant Octopus",
   "year": 2009,
   "director": "Jack Perez",
+  "actors": [
+   "Lorenzo Lamas",
+   "Debbie Gibson",
+   "Vic Chao"
+  ],
   "genres": [
    "Action",
    "Sci-fi",
@@ -11758,6 +14689,11 @@
   "englishTitle": "The Toxic Avenger",
   "year": 1984,
   "director": "Michael Herz, Lloyd Kaufman",
+  "actors": [
+   "Andree Maranda",
+   "Mitch Cohen",
+   "Jennifer Babtist"
+  ],
   "genres": [
    "Action",
    "Komedie",
@@ -11779,6 +14715,11 @@
   "englishTitle": "The Toxic Avenger Part II",
   "year": 1989,
   "director": "Michael Herz, Lloyd Kaufman",
+  "actors": [
+   "Ron Fazio",
+   "John Altamura",
+   "Phoebe Legere"
+  ],
   "genres": [
    "Action",
    "Komedie",
@@ -11800,6 +14741,11 @@
   "englishTitle": "Two Guys and a Girl",
   "year": 1998,
   "director": "N/A",
+  "actors": [
+   "Traylor Howard",
+   "Ryan Reynolds",
+   "Richard Ruccolo"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -11819,6 +14765,11 @@
   "englishTitle": "Submarino",
   "year": 2010,
   "director": "Thomas Vinterberg",
+  "actors": [
+   "Gustav Fischer Kjærulff",
+   "Sebastian Bull",
+   "Mads Broe Andersen"
+  ],
   "genres": [
    "Drama"
   ],
@@ -11838,6 +14789,7 @@
   "englishTitle": "Besat",
   "year": 1999,
   "director": null,
+  "actors": [],
   "genres": [
    "Gys",
    "Thriller"
@@ -11858,6 +14810,11 @@
   "englishTitle": "Den du frygter",
   "year": 2008,
   "director": "Kristian Levring",
+  "actors": [
+   "Ulrich Thomsen",
+   "Paprika Steen",
+   "Emma Sehested Høeg"
+  ],
   "genres": [
    "Thriller",
    "Drama"
@@ -11878,6 +14835,11 @@
   "englishTitle": "Kongekabale",
   "year": 2004,
   "director": "Nikolaj Arcel",
+  "actors": [
+   "Anders W. Berthelsen",
+   "Søren Pilmark",
+   "Nastja Arcel"
+  ],
   "genres": [
    "Thriller",
    "Drama"
@@ -11898,6 +14860,11 @@
   "englishTitle": "Teenage Mutant Ninja Turtles",
   "year": 1990,
   "director": "Steve Barron",
+  "actors": [
+   "Judith Hoag",
+   "Elias Koteas",
+   "Josh Pais"
+  ],
   "genres": [
    "Action",
    "Familie"
@@ -11918,6 +14885,11 @@
   "englishTitle": "Spawn",
   "year": 1997,
   "director": "Mark A.Z. Dippé",
+  "actors": [
+   "Michael Jai White",
+   "John Leguizamo",
+   "Martin Sheen"
+  ],
   "genres": [
    "Action",
    "Fantasy"
@@ -11938,6 +14910,11 @@
   "englishTitle": "Miami Vice",
   "year": 1984,
   "director": "N/A",
+  "actors": [
+   "Don Johnson",
+   "Philip Michael Thomas",
+   "Saundra Santiago"
+  ],
   "genres": [
    "Krimi",
    "Action"
@@ -11958,6 +14935,11 @@
   "englishTitle": "Gladiator Cop",
   "year": 1995,
   "director": "Nick Rotundo",
+  "actors": [
+   "Frank Anderson",
+   "Dan Carter",
+   "Eugene Clark"
+  ],
   "genres": [
    "Action"
   ],
@@ -11977,6 +14959,11 @@
   "englishTitle": "Plan 9 from Outer Space",
   "year": 1959,
   "director": "Edward D. Wood Jr.",
+  "actors": [
+   "Gregory Walcott",
+   "Tom Keene",
+   "Mona McKinnon"
+  ],
   "genres": [
    "Sci-fi",
    "Gys"
@@ -11997,6 +14984,12 @@
   "englishTitle": "Leprechaun in the Hood",
   "year": 2000,
   "director": "Rob Spera",
+  "actors": [
+   "Warwick Davis",
+   "Ice-T",
+   "Anthony Montgomery",
+   "Rashaan Nall"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -12017,6 +15010,11 @@
   "englishTitle": "Magnolia",
   "year": 2000,
   "director": "Paul Thomas Anderson",
+  "actors": [
+   "Tom Cruise",
+   "Jason Robards",
+   "Julianne Moore"
+  ],
   "genres": [
    "Drama"
   ],
@@ -12036,6 +15034,11 @@
   "englishTitle": "Santa Claus: The Movie",
   "year": 1985,
   "director": "Jeannot Szwarc",
+  "actors": [
+   "Dudley Moore",
+   "John Lithgow",
+   "David Huddleston"
+  ],
   "genres": [
    "Familie",
    "Fantasy"
@@ -12056,6 +15059,11 @@
   "englishTitle": "American Ninja V",
   "year": 1993,
   "director": "Bob Bralver",
+  "actors": [
+   "David Bradley",
+   "Lee Reyes",
+   "Anne Dupont"
+  ],
   "genres": [
    "Action"
   ],
@@ -12075,6 +15083,11 @@
   "englishTitle": "Adam's Apples",
   "year": 2005,
   "director": "Anders Thomas Jensen",
+  "actors": [
+   "Ulrich Thomsen",
+   "Mads Mikkelsen",
+   "Nicolas Bro"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -12095,6 +15108,11 @@
   "englishTitle": "In China They Eat Dogs",
   "year": 1999,
   "director": "Lasse Spang Olsen",
+  "actors": [
+   "Kim Bodnia",
+   "Dejan Cukic",
+   "Nikolaj Lie Kaas"
+  ],
   "genres": [
    "Komedie",
    "Krimi",
@@ -12116,6 +15134,11 @@
   "englishTitle": "Home Alone",
   "year": 1990,
   "director": "Chris Columbus",
+  "actors": [
+   "Macaulay Culkin",
+   "Joe Pesci",
+   "Daniel Stern"
+  ],
   "genres": [
    "Komedie",
    "Familie"
@@ -12136,6 +15159,11 @@
   "englishTitle": "The Siege",
   "year": 1998,
   "director": "Edward Zwick",
+  "actors": [
+   "Denzel Washington",
+   "Bruce Willis",
+   "Annette Bening"
+  ],
   "genres": [
    "Action",
    "Thriller"
@@ -12156,6 +15184,11 @@
   "englishTitle": "The Truman Show",
   "year": 1998,
   "director": "Peter Weir",
+  "actors": [
+   "Jim Carrey",
+   "Ed Harris",
+   "Laura Linney"
+  ],
   "genres": [
    "Komedie",
    "Drama"
@@ -12176,6 +15209,11 @@
   "englishTitle": "Tropic Thunder",
   "year": 2008,
   "director": "Ben Stiller",
+  "actors": [
+   "Ben Stiller",
+   "Jack Black",
+   "Robert Downey Jr."
+  ],
   "genres": [
    "Komedie",
    "Action"
@@ -12196,6 +15234,11 @@
   "englishTitle": "An American Werewolf in Paris",
   "year": 1997,
   "director": "Anthony Waller",
+  "actors": [
+   "Tom Everett Scott",
+   "Julie Delpy",
+   "Vince Vieluf"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -12216,6 +15259,11 @@
   "englishTitle": "Casper",
   "year": 1995,
   "director": "Rob Letterman, Brad Silberling",
+  "actors": [
+   "Bill Pullman",
+   "Christina Ricci",
+   "Cathy Moriarty"
+  ],
   "genres": [
    "Familie",
    "Fantasy",
@@ -12237,6 +15285,11 @@
   "englishTitle": "Critters 3",
   "year": 1991,
   "director": "Kristine Peterson",
+  "actors": [
+   "John Calvin",
+   "Aimee Brooks",
+   "Christian Cousins"
+  ],
   "genres": [
    "Gys",
    "Komedie",
@@ -12258,6 +15311,11 @@
   "englishTitle": "Bordello of Blood",
   "year": 1996,
   "director": "Gilbert Adler",
+  "actors": [
+   "Dennis Miller",
+   "Erika Eleniak",
+   "Angie Everhart"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -12278,6 +15336,11 @@
   "englishTitle": "Twilight Zone: The Movie",
   "year": 1983,
   "director": "Joe Dante, John Landis, George Miller",
+  "actors": [
+   "Dan Aykroyd",
+   "Albert Brooks",
+   "Vic Morrow"
+  ],
   "genres": [
    "Gys",
    "Fantasy",
@@ -12299,6 +15362,11 @@
   "englishTitle": "Life",
   "year": 2017,
   "director": "Daniel Espinosa",
+  "actors": [
+   "Jake Gyllenhaal",
+   "Rebecca Ferguson",
+   "Ryan Reynolds"
+  ],
   "genres": [
    "Sci-fi",
    "Gys"
@@ -12319,6 +15387,11 @@
   "englishTitle": "Cemetery Man",
   "year": 1996,
   "director": "Michele Soavi",
+  "actors": [
+   "Rupert Everett",
+   "François Hadji-Lazaro",
+   "Anna Falchi"
+  ],
   "genres": [
    "Komedie",
    "Gys"
@@ -12339,6 +15412,11 @@
   "englishTitle": "Silent Rage",
   "year": 1982,
   "director": "Michael Miller",
+  "actors": [
+   "Chuck Norris",
+   "Ron Silver",
+   "Steven Keats"
+  ],
   "genres": [
    "Action",
    "Gys"
@@ -12359,6 +15437,11 @@
   "englishTitle": "Explorers",
   "year": 1985,
   "director": "Joe Dante",
+  "actors": [
+   "Ethan Hawke",
+   "River Phoenix",
+   "Bobby Fite"
+  ],
   "genres": [
    "Eventyr",
    "Familie",
@@ -12380,6 +15463,11 @@
   "englishTitle": "Witness",
   "year": 1985,
   "director": "Peter Weir",
+  "actors": [
+   "Harrison Ford",
+   "Kelly McGillis",
+   "Lukas Haas"
+  ],
   "genres": [
    "Krimi",
    "Thriller",
@@ -12401,6 +15489,11 @@
   "englishTitle": "Strange Days",
   "year": 1995,
   "director": "Kathryn Bigelow",
+  "actors": [
+   "Ralph Fiennes",
+   "Angela Bassett",
+   "Juliette Lewis"
+  ],
   "genres": [
    "Sci-fi",
    "Krimi",
@@ -12422,6 +15515,11 @@
   "englishTitle": "Ghost Dog: The Way of the Samurai",
   "year": 2000,
   "director": "Jim Jarmusch",
+  "actors": [
+   "Forest Whitaker",
+   "Henry Silva",
+   "John Tormey"
+  ],
   "genres": [
    "Krimi",
    "Drama"
@@ -12442,6 +15540,11 @@
   "englishTitle": "The Autopsy of Jane Doe",
   "year": 2016,
   "director": "André Øvredal",
+  "actors": [
+   "Brian Cox",
+   "Emile Hirsch",
+   "Ophelia Lovibond"
+  ],
   "genres": [
    "Gys",
    "Mysterie"
@@ -12462,6 +15565,11 @@
   "englishTitle": "Tales from the Hood",
   "year": 1995,
   "director": "Rusty Cundieff",
+  "actors": [
+   "Clarence Williams III",
+   "Corbin Bernsen",
+   "Joe Torry"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -12482,6 +15590,12 @@
   "englishTitle": "Tales from the Hood 2",
   "year": 2018,
   "director": "Rusty Cundieff, Darin Scott",
+  "actors": [
+   "Keith David",
+   "Bryan Batt",
+   "Lou Beatty Jr.",
+   "Alexandria DeBerry"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -12502,6 +15616,11 @@
   "englishTitle": "Revenge",
   "year": 1990,
   "director": "Tony Scott",
+  "actors": [
+   "Kevin Costner",
+   "Anthony Quinn",
+   "Madeleine Stowe"
+  ],
   "genres": [
    "Thriller",
    "Romantik"
@@ -12522,6 +15641,11 @@
   "englishTitle": "Crash",
   "year": 2005,
   "director": "Paul Haggis",
+  "actors": [
+   "Don Cheadle",
+   "Sandra Bullock",
+   "Thandiwe Newton"
+  ],
   "genres": [
    "Drama",
    "Krimi"
@@ -12542,6 +15666,11 @@
   "englishTitle": "Invasion of the Body Snatchers",
   "year": 1978,
   "director": "Philip Kaufman",
+  "actors": [
+   "Donald Sutherland",
+   "Brooke Adams",
+   "Jeff Goldblum"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -12562,6 +15691,11 @@
   "englishTitle": "Dawn of the Dead",
   "year": 2004,
   "director": "Zack Snyder",
+  "actors": [
+   "Sarah Polley",
+   "Ving Rhames",
+   "Mekhi Phifer"
+  ],
   "genres": [
    "Gys",
    "Action"
@@ -12582,6 +15716,11 @@
   "englishTitle": "Black Christmas",
   "year": 1974,
   "director": "Bob Clark",
+  "actors": [
+   "Olivia Hussey",
+   "Keir Dullea",
+   "Margot Kidder"
+  ],
   "genres": [
    "Gys",
    "Mysterie"
@@ -12602,6 +15741,11 @@
   "englishTitle": "The Last House on the Left",
   "year": 1972,
   "director": "Wes Craven",
+  "actors": [
+   "Sandra Peabody",
+   "Lucy Grantham",
+   "David Hess"
+  ],
   "genres": [
    "Gys",
    "Thriller"
@@ -12622,6 +15766,11 @@
   "englishTitle": "Lord of the Flies",
   "year": 1990,
   "director": "Harry Hook",
+  "actors": [
+   "Balthazar Getty",
+   "Chris Furrh",
+   "Danuel Pipoly"
+  ],
   "genres": [
    "Drama",
    "Eventyr"
@@ -12642,6 +15791,11 @@
   "englishTitle": "Piranha 3D",
   "year": 2010,
   "director": "Alexandre Aja",
+  "actors": [
+   "Elisabeth Shue",
+   "Jerry O&apos;Connell",
+   "Richard Dreyfuss"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -12662,6 +15816,11 @@
   "englishTitle": "Halloween",
   "year": 2007,
   "director": "Rob Zombie",
+  "actors": [
+   "Scout Taylor-Compton",
+   "Malcolm McDowell",
+   "Tyler Mane"
+  ],
   "genres": [
    "Gys"
   ],
@@ -12681,6 +15840,11 @@
   "englishTitle": "Halloween 4: The Return of Michael Myers",
   "year": 1988,
   "director": "Dwight H. Little",
+  "actors": [
+   "Donald Pleasence",
+   "Ellie Cornell",
+   "Danielle Harris"
+  ],
   "genres": [
    "Gys",
    "Thriller"
@@ -12701,6 +15865,11 @@
   "englishTitle": "Death Race 2000",
   "year": 1975,
   "director": "Paul Bartel",
+  "actors": [
+   "David Carradine",
+   "Sylvester Stallone",
+   "Simone Griffeth"
+  ],
   "genres": [
    "Action",
    "Sci-fi",
@@ -12722,6 +15891,11 @@
   "englishTitle": "House",
   "year": 1986,
   "director": "Steve Miner",
+  "actors": [
+   "William Katt",
+   "Kay Lenz",
+   "George Wendt"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -12742,6 +15916,11 @@
   "englishTitle": "House II: The Second Story",
   "year": 1987,
   "director": "Ethan Wiley",
+  "actors": [
+   "Arye Gross",
+   "Jonathan Stark",
+   "Royal Dano"
+  ],
   "genres": [
    "Gys",
    "Komedie"
@@ -12762,6 +15941,11 @@
   "englishTitle": "House III: The Horror Show",
   "year": 1989,
   "director": "James Isaac, David Blyth",
+  "actors": [
+   "Lance Henriksen",
+   "Brion James",
+   "Rita Taggart"
+  ],
   "genres": [
    "Gys"
   ],
@@ -12781,6 +15965,12 @@
   "englishTitle": "House IV",
   "year": 1992,
   "director": "Lewis Abernathy",
+  "actors": [
+   "Terri Treas",
+   "William Katt",
+   "Scott Burkholder",
+   "Denny Dillon"
+  ],
   "genres": [
    "Gys"
   ],
@@ -12800,6 +15990,11 @@
   "englishTitle": "Zombie Flesh Eaters",
   "year": 1979,
   "director": "Lucio Fulci",
+  "actors": [
+   "Tisa Farrow",
+   "Ian McCulloch",
+   "Richard Johnson"
+  ],
   "genres": [
    "Gys"
   ],
@@ -12819,6 +16014,11 @@
   "englishTitle": "Flatliners",
   "year": 1990,
   "director": "Joel Schumacher",
+  "actors": [
+   "Kiefer Sutherland",
+   "Kevin Bacon",
+   "Julia Roberts"
+  ],
   "genres": [
    "Thriller",
    "Sci-fi",
@@ -12840,6 +16040,11 @@
   "englishTitle": "Pacific Heights",
   "year": 1990,
   "director": "John Schlesinger",
+  "actors": [
+   "Melanie Griffith",
+   "Matthew Modine",
+   "Michael Keaton"
+  ],
   "genres": [
    "Thriller"
   ],
@@ -12859,6 +16064,11 @@
   "englishTitle": "Rocket Brothers",
   "year": 2003,
   "director": "Kasper Torsting",
+  "actors": [
+   "Kasper Eistrup",
+   "Mads Tunebjerg",
+   "Henrik Lindstrand"
+  ],
   "genres": [
    "Dokumentar"
   ],
@@ -12878,6 +16088,11 @@
   "englishTitle": "He-Man and She-Ra: A Christmas Special",
   "year": 1985,
   "director": "Bill Reed, Ernie Schmidt",
+  "actors": [
+   "John Erwin",
+   "Alan Oppenheimer",
+   "Linda Gary"
+  ],
   "genres": [
    "Animation",
    "Børn",
@@ -12899,6 +16114,11 @@
   "englishTitle": "Friday the 13th",
   "year": 1980,
   "director": "Sean S. Cunningham",
+  "actors": [
+   "Betsy Palmer",
+   "Adrienne King",
+   "Jeannine Taylor"
+  ],
   "genres": [
    "Gys"
   ],
@@ -12918,6 +16138,11 @@
   "englishTitle": "Friday the 13th: Part 2",
   "year": 1981,
   "director": "Steve Miner",
+  "actors": [
+   "Betsy Palmer",
+   "Amy Steel",
+   "John Furey"
+  ],
   "genres": [
    "Gys"
   ],
@@ -12937,6 +16162,11 @@
   "englishTitle": "Friday the 13th: A New Beginning",
   "year": 1985,
   "director": "Danny Steinmann",
+  "actors": [
+   "Melanie Kinnaman",
+   "John Shepherd",
+   "Anthony Barrile"
+  ],
   "genres": [
    "Gys"
   ],
@@ -12956,6 +16186,11 @@
   "englishTitle": "Friday the 13th Part VI: Jason Lives",
   "year": 1986,
   "director": "Tom McLoughlin",
+  "actors": [
+   "Thom Mathews",
+   "Jennifer Cooke",
+   "David Kagen"
+  ],
   "genres": [
    "Gys"
   ],
@@ -12975,6 +16210,11 @@
   "englishTitle": "Friday the 13th Part VIII: Jason Takes Manhattan",
   "year": 1989,
   "director": "Rob Hedden",
+  "actors": [
+   "Jensen Daggett",
+   "Kane Hodder",
+   "Todd Caldecott"
+  ],
   "genres": [
    "Gys"
   ],
@@ -12994,6 +16234,11 @@
   "englishTitle": "CSI: Crime Scene Investigation - Grave Danger",
   "year": 2005,
   "director": "Quentin Tarantino",
+  "actors": [
+   "William Petersen",
+   "Marg Helgenberger",
+   "Gary Dourdan"
+  ],
   "genres": [
    "Krimi",
    "Drama",
@@ -13015,6 +16260,11 @@
   "englishTitle": "The Usual Suspects",
   "year": 1995,
   "director": "Bryan Singer",
+  "actors": [
+   "Kevin Spacey",
+   "Gabriel Byrne",
+   "Chazz Palminteri"
+  ],
   "genres": [
    "Krimi",
    "Thriller",
@@ -13036,6 +16286,11 @@
   "englishTitle": "Hot Fuzz",
   "year": 2007,
   "director": "Edgar Wright",
+  "actors": [
+   "Simon Pegg",
+   "Nick Frost",
+   "Martin Freeman"
+  ],
   "genres": [
    "Komedie",
    "Action",
@@ -13057,6 +16312,11 @@
   "englishTitle": "The 'Burbs",
   "year": 1989,
   "director": "Joe Dante",
+  "actors": [
+   "Tom Hanks",
+   "Bruce Dern",
+   "Carrie Fisher"
+  ],
   "genres": [
    "Komedie",
    "Gys"
@@ -13077,6 +16337,11 @@
   "englishTitle": "Kickboxer 2: The Road Back",
   "year": 1991,
   "director": "Albert Pyun",
+  "actors": [
+   "Sasha Mitchell",
+   "Peter Boyle",
+   "Dennis Chan"
+  ],
   "genres": [
    "Action"
   ],
@@ -13096,6 +16361,11 @@
   "englishTitle": "Kickboxer 3: The Art of War",
   "year": 1992,
   "director": "Rick King",
+  "actors": [
+   "Sasha Mitchell",
+   "Dennis Chan",
+   "Richard Comar"
+  ],
   "genres": [
    "Action"
   ],
@@ -13115,6 +16385,11 @@
   "englishTitle": "Kickboxer 4: The Aggressor",
   "year": 1994,
   "director": "Albert Pyun",
+  "actors": [
+   "Sasha Mitchell",
+   "Kamel Krifa",
+   "Brad Thornton"
+  ],
   "genres": [
    "Action"
   ],
@@ -13134,6 +16409,11 @@
   "englishTitle": "Flickering Lights",
   "year": 2000,
   "director": "Anders Thomas Jensen",
+  "actors": [
+   "Søren Pilmark",
+   "Ulrich Thomsen",
+   "Mads Mikkelsen"
+  ],
   "genres": [
    "Komedie",
    "Krimi"
@@ -13154,6 +16434,11 @@
   "englishTitle": "Oldboy",
   "year": 2003,
   "director": "Park Chan-wook",
+  "actors": [
+   "Choi Min-sik",
+   "Yoo Ji-tae",
+   "Kang Hye-jeong"
+  ],
   "genres": [
    "Thriller",
    "Mysterie",
@@ -13175,6 +16460,11 @@
   "englishTitle": "Magic",
   "year": 1978,
   "director": "Richard Attenborough",
+  "actors": [
+   "Anthony Hopkins",
+   "Ann-Margret",
+   "Burgess Meredith"
+  ],
   "genres": [
    "Gys",
    "Thriller",
@@ -13196,6 +16486,11 @@
   "englishTitle": "Riddick",
   "year": 2013,
   "director": "David Twohy",
+  "actors": [
+   "Vin Diesel",
+   "Karl Urban",
+   "Katee Sackhoff"
+  ],
   "genres": [
    "Sci-fi",
    "Action",
@@ -13217,6 +16512,11 @@
   "englishTitle": "Wolf Creek",
   "year": 2005,
   "director": "Greg McLean",
+  "actors": [
+   "Nathan Phillips",
+   "Cassandra Magrath",
+   "Kestie Morassi"
+  ],
   "genres": [
    "Gys",
    "Thriller"
@@ -13237,6 +16537,11 @@
   "englishTitle": "Frantic",
   "year": 1988,
   "director": "Roman Polanski",
+  "actors": [
+   "Harrison Ford",
+   "Betty Buckley",
+   "Emmanuelle Seigner"
+  ],
   "genres": [
    "Thriller",
    "Mysterie"
@@ -13257,6 +16562,11 @@
   "englishTitle": "The Room",
   "year": 2003,
   "director": "Tommy Wiseau",
+  "actors": [
+   "Tommy Wiseau",
+   "Juliette Danielle",
+   "Greg Sestero"
+  ],
   "genres": [
    "Drama"
   ],
@@ -13276,6 +16586,11 @@
   "englishTitle": "Chairman of the Board",
   "year": 1997,
   "director": "Alex Zamm",
+  "actors": [
+   "Scott 'Carrot Top' Thompson",
+   "Courtney Thorne-Smith",
+   "Larry Miller"
+  ],
   "genres": [
    "Komedie"
   ],
@@ -13295,6 +16610,11 @@
   "englishTitle": "Nick Fury: Agent of Shield",
   "year": 1998,
   "director": "Rod Hardy",
+  "actors": [
+   "David Hasselhoff",
+   "Lisa Rinna",
+   "Sandra Hess"
+  ],
   "genres": [
    "Action",
    "Sci-fi"
@@ -13315,6 +16635,11 @@
   "englishTitle": "Maniac Cop 2",
   "year": 1990,
   "director": "William Lustig",
+  "actors": [
+   "Robert Davi",
+   "Claudia Christian",
+   "Michael Lerner"
+  ],
   "genres": [
    "Gys",
    "Action",
@@ -13336,6 +16661,11 @@
   "englishTitle": "Sputnik",
   "year": 2020,
   "director": "Egor Abramenko",
+  "actors": [
+   "Oksana Akinshina",
+   "Fedor Bondarchuk",
+   "Pyotr Fyodorov"
+  ],
   "genres": [
    "Gys",
    "Sci-fi"
@@ -13356,6 +16686,11 @@
   "englishTitle": "Nocturnal Animals",
   "year": 2016,
   "director": "Tom Ford",
+  "actors": [
+   "Amy Adams",
+   "Jake Gyllenhaal",
+   "Michael Shannon"
+  ],
   "genres": [
    "Drama",
    "Thriller"
@@ -13376,6 +16711,11 @@
   "englishTitle": "Perfect Days",
   "year": 2023,
   "director": "Wim Wenders",
+  "actors": [
+   "Koji Yakusho",
+   "Tokio Emoto",
+   "Arisa Nakano"
+  ],
   "genres": [
    "Drama"
   ],
@@ -13395,6 +16735,11 @@
   "englishTitle": "The Elephant Man",
   "year": 1980,
   "director": "David Lynch",
+  "actors": [
+   "Anthony Hopkins",
+   "John Hurt",
+   "Anne Bancroft"
+  ],
   "genres": [
    "Drama"
   ],
@@ -13414,6 +16759,12 @@
   "englishTitle": "Ankle Biters",
   "year": 2002,
   "director": "Adam Minarovich",
+  "actors": [
+   "Adam Minarovich",
+   "Jeremy Busbee",
+   "Michael Moore",
+   "Catherine Minarovich"
+  ],
   "genres": [
    "Gys"
   ],
@@ -13433,6 +16784,11 @@
   "englishTitle": "Cool as Ice",
   "year": 1991,
   "director": "David Kellogg",
+  "actors": [
+   "Vanilla Ice",
+   "Kristin Minter",
+   "Naomi Campbell"
+  ],
   "genres": [
    "Drama",
    "Romantik",

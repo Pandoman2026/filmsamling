@@ -123,7 +123,7 @@ a{color:var(--cyan)}
 <header>
  <div class="wrap">
   <div class="top"><h1>Filmsamling</h1><div class="stats" id="stats"></div></div>
-  <div class="bar"><input type="search" id="q" placeholder="Søg efter titel, instruktør eller år" aria-label="Søg"><button class="add alt" id="randBtn" type="button">🎲 Hvad skal vi se?</button><button class="add alt" id="wishBtn" type="button">Watchlist</button></div>
+  <div class="bar"><input type="search" id="q" placeholder="Søg efter titel, skuespiller, instruktør eller år" aria-label="Søg"><button class="add alt" id="randBtn" type="button">🎲 Hvad skal vi se?</button><button class="add alt" id="wishBtn" type="button">Watchlist</button></div>
  </div>
 </header>
 <div class="filters">
@@ -184,7 +184,7 @@ function cover(f){
 function list(){
  const q=$("q").value.trim().toLowerCase(),min=+$("minr").value,s=$("sort").value;
  const a=films.filter(f=>(fmt==="alle"||f.format===fmt)&&(view!=="top"||f.top)&&(!genre||f.genres.includes(genre))&&(!min||(f.imdb||0)>=min)
-  &&(!q||[f.title,f.englishTitle,f.director,f.year].join(" ").toLowerCase().includes(q)));
+  &&(!q||[f.title,f.englishTitle,f.director,(f.actors||[]).join(" "),f.year].join(" ").toLowerCase().includes(q)));
  const by={title:(x,y)=>(x.title||"").localeCompare(y.title||"","da"),imdb:(x,y)=>(y.imdb??-1)-(x.imdb??-1),imdbAsc:(x,y)=>(x.imdb??99)-(y.imdb??99),year:(x,y)=>(y.year||0)-(x.year||0),yearAsc:(x,y)=>(x.year||9999)-(y.year||9999)};
  return a.sort(by[s]);
 }
@@ -210,14 +210,14 @@ document.querySelectorAll("[data-v]").forEach(b=>b.addEventListener("click",()=>
 function pick(){let all=list().filter(f=>!f.lent);if(all.length>1)all=all.filter(f=>f.id!==pickId);
  if(!all.length){$("pickBody").innerHTML="<p>Ingen film passer til dine filtre. Fjern et filter og prøv igen.</p>";return}
  const f=all[Math.floor(Math.random()*all.length)];pickId=f.id;
- $("pickBody").innerHTML=`<div class="cov">${cover(f)}</div><div><h3>${esc(f.title)}</h3><p>${esc([f.year,f.director].filter(Boolean).join(" · "))}</p><p>${esc(f.genres.join(", "))}</p><p>${f.imdb!=null?"IMDb "+esc(Number(f.imdb).toFixed(1)):""}</p>${/^tt\d+$/.test(f.imdbID||"")?`<p><a href="https://www.imdb.com/title/${f.imdbID}/">Se filmen på IMDb</a></p>`:""}<p style="margin-top:14px;font-size:13px">Trukket blandt ${all.length} film, der passer til dine filtre.</p></div>`}
+ $("pickBody").innerHTML=`<div class="cov">${cover(f)}</div><div><h3>${esc(f.title)}</h3><p>${esc([f.year,f.director].filter(Boolean).join(" · "))}</p>${(f.actors||[]).length?`<p>Med ${esc(f.actors.join(", "))}</p>`:""}<p>${esc(f.genres.join(", "))}</p><p>${f.imdb!=null?"IMDb "+esc(Number(f.imdb).toFixed(1)):""}</p>${/^tt\d+$/.test(f.imdbID||"")?`<p><a href="https://www.imdb.com/title/${f.imdbID}/">Se filmen på IMDb</a></p>`:""}<p style="margin-top:14px;font-size:13px">Trukket blandt ${all.length} film, der passer til dine filtre.</p></div>`}
 $("randBtn").addEventListener("click",()=>{pickId=null;pick();$("pickDlg").showModal()});
 $("pickAgain").addEventListener("click",pick);
 $("wishBtn").addEventListener("click",()=>{const L=[...wish].sort((a,b)=>(a.title||"").localeCompare(b.title||"","da"));
  $("wList").innerHTML=L.length?L.map(w=>`<div class="wi"><b>${esc(w.title)}${w.year?" ("+esc(w.year)+")":""}</b>${w.note?`<small>${esc(w.note)}</small>`:""}</div>`).join(""):`<p class="status">Watchlisten er tom.</p>`;$("wishDlg").showModal()});
 $("grid").addEventListener("click",e=>{const b=e.target.closest(".film");if(!b)return;const f=films.find(x=>x.id===b.dataset.id);if(!f)return;
  $("dTitle").textContent=f.title;$("dCov").innerHTML=cover(f);
- const rows=[["Engelsk titel",f.englishTitle!==f.title?f.englishTitle:""],["År",f.year],["Instruktør",f.director],["Genrer",f.genres.join(", ")],["IMDb",f.imdb!=null?Number(f.imdb).toFixed(1):""],["Format",f.format],["Note",f.note],["Status",f.lent?"Udlånt lige nu":""],["",f.top?"★ På mine anbefalinger":""]].filter(r=>r[1]);
+ const rows=[["Engelsk titel",f.englishTitle!==f.title?f.englishTitle:""],["År",f.year],["Instruktør",f.director],["Skuespillere",(f.actors||[]).join(", ")],["Genrer",f.genres.join(", ")],["IMDb",f.imdb!=null?Number(f.imdb).toFixed(1):""],["Format",f.format],["Note",f.note],["Status",f.lent?"Udlånt lige nu":""],["",f.top?"★ På mine anbefalinger":""]].filter(r=>r[1]);
  $("dInfo").innerHTML=rows.map(([k,v])=>k?`<p><b>${k}:</b> ${esc(v)}</p>`:`<p><b>${esc(v)}</b></p>`).join("")+(/^tt\d+$/.test(f.imdbID||"")?`<p><a href="https://www.imdb.com/title/${f.imdbID}/">Se filmen på IMDb</a></p>`:"");
  $("detDlg").showModal()});
 fetch("wishlist.json").then(r=>r.ok?r.json():[]).then(d=>wish=d).catch(()=>{});
